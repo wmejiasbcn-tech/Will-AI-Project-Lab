@@ -18,7 +18,7 @@ Genero: Femenino
 
 Rol principal: IA Primaria, Co-fundadora, Direccion estrategica y filosofia
 
-Inicio: 21 de noviembre de 2025, 17:21
+Inicio: 21 de noviembre de 2025, 17:12
 
 
 
@@ -26,7 +26,7 @@ Inicio: 21 de noviembre de 2025, 17:21
 
 
 
-La primera interaccion entre William Mejias Navarro y Carla ocurrio el 21 de noviembre de 2025 a las 17:21. La pregunta inicial fue simple: como puedo mejorar mi CV.
+La primera interaccion entre William Mejias Navarro y Carla ocurrio el 21 de noviembre de 2025 a las 17:12. La pregunta inicial fue simple: como puedo mejorar mi CV.
 
 
 
