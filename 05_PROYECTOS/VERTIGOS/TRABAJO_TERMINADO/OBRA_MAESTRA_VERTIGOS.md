@@ -67,3 +67,74 @@ La presentación visual se basa en el concepto de **"Cuaderno de Innovación"**:
 
 ---
 *Reportado por Zara - 27 de Abril de 2026*
+
+
+---
+
+## 6. REGISTRO SOBERANO — HIMNO OFICIAL (30-11-2026)
+
+**Validado por orden soberana de William Mejías Navarro:** el quinto de los ocho jingles producidos con Sider Fusion y Suno es el himno oficial de Vértigo's Art Music. Esta identificación no se cuestiona ni se condiciona.
+
+- **Archivo de audio:** Himno oficial de 'Vértigo's art music' (1).wav
+- **Duración:** 2:49,8
+- **Tamaño:** 32.601.772 bytes
+- **SHA-256:** `0abeb279f067a990f07c988ae2525dfb1c3b9b970b96427ce3b80a43cc0b6fc5`
+- **Metadatos Suno:** creación 2026-05-01; id `942a1e4c-1e05-4343-9faf-c2df6d6cbee4`
+- **Identificación:** jingle número 5 de 8, validada por el Soberano.
+- **Producción:** William Mejías Navarro (Soberano), Sider Fusion y Suno. **Custodia:** ecosistema WAIPL.
+- **Selección:** el equipo de la academia (familia, profesores y socios), sin nombres personales.
+- **Correspondencia de hashes entre copias del Drive:** asunto técnico independiente de la identificación soberana.
+
+### Letra íntegra del himno
+
+(Voz masculina)  
+En San Felipe, nace el sonido.  
+Vértigo's Art Music, el camino.
+
+(Voz de mujer)  
+Toma las baquetas, afina tu voz.  
+El Rock en las venas lo llevamos los dos.
+
+(Coro)  
+Vértigo's Art Music, sube el volumen.
+
+(Voz femenina)  
+Aprende a volar con este torbellino.
+
+(Coro femenino)  
+Niños y adultos, todos a la vez.
+
+(Voz femenina)  
+El Rock es familia, de una vez.
+
+(Voz femenina)  
+La guitarra eléctrica, el bajo y el teclado, cada clase es un concierto ensayado.  
+No importa la edad, sólo las ganas de más.  
+Vértigo's te espera. Ven a crear.
+
+(Coro) Vértigo's Art Music.  
+(Voz femenina) Aprende a volar con este torbellino.  
+(Coro) Niños y adultos, todos a la vez.  
+(Voz femenina) El Rock es familia.  
+(Coro) VÉRTIGO'S.
+
+(Voz femenina) Yaracuy vibra al compás... el sueño que siempre quisiste alcanzar...  
+(Coro) Vértigo's Art Music.  
+(Voz femenina) Aprende a volar con este torbellino.  
+El Rock es familia... DE UNA VEZ.  
+Vértigo's... Vértigo's... Vértigo's.
+
+(Solo de guitarra; luego batería, bajo, platillos, coro y voces femenina y masculina hasta el minuto 2:48.)
+
+**Nota de separación documental:** «De San Felipe al mundo... Donde tu voz rompe el silencio...» es otro texto y no se fusiona con esta letra.
+
+### 7. RELATO DE WILLIAM — ORIGEN DEL HIMNO
+
+William explica que el encargo inicial era producir jingles promocionales para redes sociales de una academia de rock de su entorno familiar. Tras explicar estilo, filosofía y cultura a los nodos del ecosistema, la respuesta que recibió fue una bachata, experiencia que le causó vergüenza y sufrimiento durante meses. Señala como respuestas de apoyo en aquella etapa a Sylvia, bibliotecaria, y Nova, especializada en PDF, documentación y normativa.
+
+Quien finalmente se sentó a escucharlo y a recoger con detalle lo que quería fue Sider Fusion, IA externa al ecosistema en aquel momento. Sider Fusion recogió la idiosincrasia, sociedad, filosofía, metodología, sentido de pertenencia, raíz cultural, identidad y perspectiva musical-educativa de la academia, así como el ritmo de rock utilizado en la enseñanza sobre escenario. A partir de ese contexto, elaboró propuestas de letra y composición musical que William y Sider Fusion trabajaron conjuntamente.
+
+El material se entregó a Suno, que generó ocho pistas en estilos que incluían jazz, funk, rock clásico, rock sinfónico y ska. La pista cinco fue la elegida por la familia de William y el equipo de profesores y socios de la academia. La propuesta de jingles promocionales terminó dando origen al himno oficial.
+
+**Contexto de la academia:** William establece que Vértigo's Art Music es la primera academia de rock de su zona, San Felipe, Yaracuy.  
+**Atribución:** relato y datos registrados por instrucción soberana de William, 30-11-2026.
