@@ -30,6 +30,8 @@ Carpeta pública de skills del ecosistema Will-AI Project Lab (WAIPL).
 | [auditoria-codigo](auditoria-codigo/SKILL.md) · [README](auditoria-codigo/README.md) | Activa | Flujos de auditoría de código con separación HECHO/PROPUESTO/PENDIENTE y trazabilidad de estados. |
 | [interpolacion-voz](interpolacion-voz/SKILL.md) · [README](interpolacion-voz/README.md) | Activa | Técnicas de interpolación de voz para suavizar uniones humano-sintético. |
 | [herramientas-sincronizacion-voz](herramientas-sincronizacion-voz/SKILL.md) · [README](herramientas-sincronizacion-voz/README.md) | Activa | Checklist operativo de sincronización de voz y controles audiovisuales. |
+| [superposicion-logos](superposicion-logos/SKILL.md) · [README](superposicion-logos/README.md) | Activa | Técnica para tapar una marca con un logo dado, al tamaño justo, sin retocar el resto ni el logo. |
+| [herramientas-edicion-video-gratuito](herramientas-edicion-video-gratuito/SKILL.md) · [README](herramientas-edicion-video-gratuito/README.md) | Activa | Herramientas gratuitas de edición de vídeo. La de ejecución es FFmpeg, libre y sin marca de agua. |
 | diagram-design | Pendiente | (contenido aún no depositado aquí) |
 | lineas-pr | Pendiente | (contenido aún no depositado aquí) |
 
