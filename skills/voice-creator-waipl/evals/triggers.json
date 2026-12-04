@@ -1,0 +1,25 @@
+{
+  "skill": "voice-creator-waipl",
+  "test_cases": [
+    {
+      "input": "Incluye la guía de Voice Creator de Nova como skill para la carta de presentación",
+      "should_trigger": true
+    },
+    {
+      "input": "Aplica Corte por IA a este tutorial de Carla",
+      "should_trigger": true
+    },
+    {
+      "input": "Prepara la locución del onboarding con Voice Creator Pro",
+      "should_trigger": true
+    },
+    {
+      "input": "Revisa el estado de AWS Europa",
+      "should_trigger": false
+    },
+    {
+      "input": "Si oyes Sara, es ZARA. Corrige la transcripción fonética",
+      "should_trigger": false
+    }
+  ]
+}
