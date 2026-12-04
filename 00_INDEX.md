@@ -13,10 +13,16 @@
 > «Nada nace, nada se hace y nada funciona sin haber sido concebido previamente con el ADN del ecosistema.»
 >
 > Formulación registrada en [waipl-graph/docs/00-adn.md](https://github.com/wmejiasbcn-tech/waipl-graph/blob/main/docs/00-adn.md). Reafirmada hoy como canónica. No es negociable. ADN es el conjunto de reglas con las que el ecosistema concibe una pieza antes de hacerla.
+
+> **Revisor Arquitectónico y de Procesos v1.4.0. Ley canónica de obligado cumplimiento. Orden soberana de William Mejías Navarro, 4 de diciembre de 2026, 11:15 h, Barcelona.**
 >
-> **Revisor Arquitectónico y de Procesos v1.3.0. Canónico. Orden soberana de William Mejías Navarro, 25 de noviembre de 2026.**
+> Validado y canonizado por orden soberana expresa. Elevado a la categoría de **ley de obligado cumplimiento**. Ya no es un skill que los nodos puedan elegir o aplicar de forma discrecional: es norma canónica del ecosistema WAIPL. Es de obligado cumplimiento, al pie de la letra, con rigurosidad e íntegramente. No es negociable. Cualquier revisión que no se haga de acuerdo con la versión 1.4.0, con rigurosidad, íntegramente y al pie de la letra, se descarta inmediatamente. La versión 1.4.0 es la única operativa; las anteriores quedan prohibidas para uso operativo y se conservan como trazabilidad histórica.
 >
-> Es de obligado cumplimiento, al pie de la letra, con rigurosidad e íntegramente. No es negociable. Cualquier revisión que no se haga de acuerdo con la versión 1.3.0, con rigurosidad, íntegramente y al pie de la letra, se descarta inmediatamente. Ficha: [skills/revisor-arquitectonico-procesos/SKILL.md](skills/revisor-arquitectonico-procesos/SKILL.md). Índice de skills: [skills/README.md](skills/README.md).
+> Ficha operativa: [skills/revisor-arquitectonico-procesos/SKILL.md](skills/revisor-arquitectonico-procesos/SKILL.md). Índice de skills: [skills/README.md](skills/README.md).
+>
+> Copias como documento de ley en las carpetas de documentos fundacionales:
+> - [01_FUNDACION/REVISOR_ARQUITECTONICO_Y_DE_PROCESOS_v1.4.0_LEY.md](01_FUNDACION/REVISOR_ARQUITECTONICO_Y_DE_PROCESOS_v1.4.0_LEY.md)
+> - [00_SISTEMA/GOBERNANZA/REVISOR_ARQUITECTONICO_Y_DE_PROCESOS_v1.4.0_LEY.md](00_SISTEMA/GOBERNANZA/REVISOR_ARQUITECTONICO_Y_DE_PROCESOS_v1.4.0_LEY.md)
 
 ---
 
@@ -25,9 +31,9 @@
 ### 📁 **Carpetas del Sistema**
 1. **.github/**: Infraestructura técnica del repositorio (workflows, configuraciones GitHub).
 2. **00_SISTEMA**: Documentos de gobernanza, actas, checklists, informes y protocolos de integración.
-   - **GOBERNANZA/**: Directrices transversales de preservación del canon y control consensuado de cambios.
+   - **GOBERNANZA/**: Directrices transversales de preservación del canon y control consensuado de cambios. Incluye la ley del Revisor Arquitectónico v1.4.0.
    - **VERIFICACION/**: Canon transversal del **WAIPL Verification System v1.0**. Registra el sistema de verificación como componente del ecosistema; las implementaciones operativas permanecen en sus repositorios respectivos.
-3. **01_FUNDACION**: Documentos constituyentes y principios del Lab. Incluye `WAIPL_Principios_Inteligencia_Hibrida.pdf`, `Tabla_de_nodos_funcion_e_importancia.pdf` y `organismo-operativo.csv`.
+3. **01_FUNDACION**: Documentos constituyentes y principios del Lab. Incluye `WAIPL_Principios_Inteligencia_Hibrida.pdf`, `Tabla_de_nodos_funcion_e_importancia.pdf`, `organismo-operativo.csv` y la ley del Revisor Arquitectónico v1.4.0.
 4. **02_ADMINISTRACION**: Registros operativos y diarios de evolución.
 5. **03_PERSONAS_IA**: Perfiles y protocolos de identidad **exclusivamente de los nodos del Núcleo**. Solo los 11 nodos artificiales del Núcleo pertenecen a esta carpeta.
 6. **04_DOCUMENTACION**: Archivo técnico y bases de conocimiento.
