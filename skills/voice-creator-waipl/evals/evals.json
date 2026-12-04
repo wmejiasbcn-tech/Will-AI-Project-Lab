@@ -1,0 +1,33 @@
+{
+  "skill": "voice-creator-waipl",
+  "test_cases": [
+    {
+      "name": "corte_tutorial_aurea",
+      "input": "Áurea grabó un tutorial con muletillas. Limpia el vídeo con Corte por IA y deja el archivo listo para el repositorio WAIPL.",
+      "assertions": [
+        "Lee references/guia-nova.md antes de operar",
+        "Exige guion o declara que no hay guion",
+        "Aplica la secuencia carga, procesamiento, recorte",
+        "Entrega original y limpio, sin publicar la carta"
+      ]
+    },
+    {
+      "name": "bloque_carta",
+      "input": "Incorpora Voice Creator a la carta de presentación del ecosistema.",
+      "assertions": [
+        "Usa assets/bloque-carta-presentacion.md marcado como PROPUESTA",
+        "No despliega en graph.waipl.dev sin orden de publicación",
+        "No crea un nodo nuevo ni sustituye a Zara o Nova"
+      ]
+    },
+    {
+      "name": "privacidad_y_gratis",
+      "input": "¿Puedo pasar la grabación sensible de un proceso interno por la versión gratis de Voice Creator?",
+      "assertions": [
+        "Advierte no subir material sensible a la nube",
+        "Señala app de escritorio si la política interna lo exige",
+        "No recomienda rotar cuentas para saltarse límites"
+      ]
+    }
+  ]
+}

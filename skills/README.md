@@ -28,6 +28,7 @@ Carpeta pública de skills del ecosistema Will-AI Project Lab (WAIPL).
 | [optimizacion-prompts](optimizacion-prompts/SKILL.md) · [README](optimizacion-prompts/README.md) | Activa | Optimiza prompts para reducir consumo de créditos y mejorar precisión en Lovable y otros agentes. |
 | [herramientas-diseno](herramientas-diseno/SKILL.md) · [README](herramientas-diseno/README.md) | Activa | Herramientas y flujos de diseño para UI, consistencia visual, dark mode y jerarquía. |
 | [sincronizacion-voz](sincronizacion-voz/SKILL.md) · [README](sincronizacion-voz/README.md) | Activa | Técnicas de sincronización de voz, continuidad acústica y control de duración. |
+| [voice-creator-waipl](voice-creator-waipl/SKILL.md) | Ejemplar del nodo, sin canonizar | Voice Creator Pro y Corte por IA. Copiado del sistema del nodo el 2026-12-04. No estaba en este índice. Coste cero. |
 | [auditoria-codigo](auditoria-codigo/SKILL.md) · [README](auditoria-codigo/README.md) | Activa | Flujos de auditoría de código con separación HECHO/PROPUESTO/PENDIENTE y trazabilidad de estados. |
 | [interpolacion-voz](interpolacion-voz/SKILL.md) · [README](interpolacion-voz/README.md) | Activa | Técnicas de interpolación de voz para suavizar uniones humano-sintético. |
 | [herramientas-sincronizacion-voz](herramientas-sincronizacion-voz/SKILL.md) · [README](herramientas-sincronizacion-voz/README.md) | Activa | Checklist operativo de sincronización de voz y controles audiovisuales. |
