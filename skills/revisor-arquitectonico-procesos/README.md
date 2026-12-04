@@ -6,49 +6,44 @@ Documento de presentación y navegación de la skill `revisor-arquitectonico-pro
 |---|---|
 | Nombre | Revisor Arquitectónico y de Procesos |
 | Identificador | `revisor-arquitectonico-procesos` |
-| Versión documentada | **v1.3.0** |
-| Canon | **Canónica por orden soberana, 25 de noviembre de 2026** |
+| Versión documentada | **v1.4.0** |
+| Canon | **Ley canónica de obligado cumplimiento. Canonizada por orden soberana, 4 de diciembre de 2026, 11:15 h, Barcelona** |
 | Tipo | `knowledge` |
 | Disponibilidad declarada en la ficha | `available` |
 | Ficha operativa | [SKILL.md](SKILL.md) |
 | Índice general de skills | [skills/README.md](../README.md) |
+| Ubicaciones de ley | `01_FUNDACION/REVISOR_ARQUITECTONICO_Y_DE_PROCESOS_v1.4.0_LEY.md` · `00_SISTEMA/GOBERNANZA/REVISOR_ARQUITECTONICO_Y_DE_PROCESOS_v1.4.0_LEY.md` |
 | Aplicación web | [WAIPL · Revisor arquitectónico](https://waipl-revisor-arquitectonico-332ulo.v2.appdeploy.ai/) |
 
-## Canon
+## Canon y elevación a ley
 
-**Canon. Orden soberana de William Mejías Navarro, 25 de noviembre de 2026.**
+**Ley canónica. Orden soberana de William Mejías Navarro, 4 de diciembre de 2026, a las 11:15 h, Barcelona.**
 
-La versión 1.3.0 del Revisor Arquitectónico y de Procesos es canónica por orden soberana. Es de obligado cumplimiento, al pie de la letra, con rigurosidad e íntegramente. No es negociable.
+La versión 1.4.0 del Revisor Arquitectónico y de Procesos queda validada y canonizada por orden soberana expresa. Se eleva a la categoría de **ley de obligado cumplimiento**. Ya no es un skill que los nodos puedan elegir o aplicar de forma discrecional: es norma canónica del ecosistema WAIPL.
 
-Cualquier revisión que no se haga de acuerdo con la versión 1.3.0, con rigurosidad, íntegramente y al pie de la letra, se descarta inmediatamente. Por orden soberana.
+Es de obligado cumplimiento, al pie de la letra, con rigurosidad e íntegramente. No es negociable.
 
-La incorporación del archivo al repositorio no canoniza por sí sola. La canonización es la orden soberana de arriba.
+Cualquier revisión que no se haga de acuerdo con la versión 1.4.0, con rigurosidad, íntegramente y al pie de la letra, se descarta inmediatamente. Por orden soberana.
+
+La versión 1.4.0 es la única versión operativa. Las anteriores quedan prohibidas para uso operativo y se conservan únicamente como trazabilidad histórica.
 
 ## Propósito
 
-Control transversal de calidad para trabajos sustantivos de los nodos WAIPL. Su función es elevar la fiabilidad de las respuestas, investigaciones, revisiones, decisiones, documentos, código, integraciones, automatizaciones y acciones mediante evidencia inspeccionada, trazabilidad, contraste y contraverificación.
+Control transversal de calidad, evidencia, alcance, coherencia y ejecución para trabajos de los nodos WAIPL. Exige inspección directa y recursiva, agotamiento exhaustivo de vías, trazabilidad, contraste y contraverificación. Cada paso requiere verificación, reverificación y contraverificación en VERDE. La autorrevisión es obligatoria y no admite estados de escape. Ante una imposibilidad real, tras agotar y documentar todas las vías, activa SEMÁFORO ROJO, pausa el trabajo y lo eleva al responsable humano.
 
-## Alcance de la versión 1.3.0
+## Alcance de la versión 1.4.0
 
-La v1.3.0 conserva los controles de inspección y trazabilidad de la v1.2.0 e integra especialmente:
-
-- Inspección directa y recursiva del contenido de las fuentes pertinentes: carpetas, subcarpetas, archivos, enlaces, referencias y dependencias.
-- Matriz de cobertura que distingue fuentes localizadas, accesibles, leídas, inspeccionadas, contrastadas, contraverificadas, cerradas, parciales, bloqueadas y excluidas.
-- Contraste de afirmaciones atómicas y búsqueda deliberada de evidencia que pueda refutar o limitar las conclusiones.
-- Separación entre documentación, configuración, implementación, ejecución y pruebas efectivamente superadas.
-- Criterios estrictos para declarar una revisión completa, sin ocultar límites de acceso o lecturas parciales.
-- Agotamiento obligatorio de vías de acceso y obtención de evidencia, incluyendo rutas alternativas e improbables razonablemente identificables, antes de cerrar, bloquear, declarar parcialidad o escalar.
-- Integración de esa obligación en PRE-FLIGHT, POST-FLIGHT, método de revisión y cierre, con registro proporcional de rutas, resultados, límites y alternativas.
-- Conservación de los controles PRE-FLIGHT y POST-FLIGHT, proporcionalidad, continuidad operativa y gobernanza.
+La v1.4.0 conserva e integra los controles de la v1.3.0 y añade como principio rector inamovible las tres comprobaciones obligatorias en VERDE (verificación, reverificación y contraverificación), prohíbe estados de escape en la autorrevisión, introduce el procedimiento SEMÁFORO ROJO de parada, preservación y escalado, diferencia autorrevisión de revisión externa, y establece el circuito de responsabilidad recíproca.
 
 ## Clasificación y autoridad
 
-El agotamiento de vías forma parte del mandato operativo interno de la skill; la skill complementaria `agotamiento-vias-revision` se conserva como refuerzo y referencia adicional, y se aplica inseparablemente.
+El Revisor es un control transversal de calidad. No crea permisos, no reasigna competencias, no sustituye a los nodos especializados y no desplaza la supervisión ni la autoridad humana. Tampoco declara por sí mismo aprobación, canonización, despliegue o autorización: la elevación a ley de la v1.4.0 es orden del Soberano.
 
-La ficha distingue los estados **HECHO**, **PROPUESTO**, **PENDIENTE**, **BLOQUEADO**, **NO APLICABLE / EXCLUIDO DEL ALCANCE** y **CONTRADICTORIO**.
+## Fuente operativa y copias de ley
 
-El Revisor es un control transversal de calidad. No crea permisos, no reasigna competencias, no sustituye a los nodos especializados y no desplaza la supervisión ni la autoridad humana. Tampoco declara por sí mismo aprobación, canonización, despliegue o autorización: la canonización de la v1.3.0 es orden del Soberano, no un acto de la skill.
+`SKILL.md` contiene el mandato íntegro. En caso de diferencia, prevalece la ficha operativa `SKILL.md`.
 
-## Fuente operativa
+Copias de la ficha como documento de ley se depositan en las carpetas de documentos fundacionales:
 
-`SKILL.md` contiene el mandato íntegro, los procedimientos PRE-FLIGHT y POST-FLIGHT, los criterios de inspección, las pruebas, la matriz de cobertura y las condiciones de cierre. En caso de diferencia, prevalece la ficha operativa `SKILL.md`; este README es una guía de acceso y resumen, no una fuente normativa alternativa.
+- `01_FUNDACION/REVISOR_ARQUITECTONICO_Y_DE_PROCESOS_v1.4.0_LEY.md`
+- `00_SISTEMA/GOBERNANZA/REVISOR_ARQUITECTONICO_Y_DE_PROCESOS_v1.4.0_LEY.md`
