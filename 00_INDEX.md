@@ -71,6 +71,13 @@
 - **Protocolo de Ejecución de Proyectos Ariadna GITHUB.txt**: Protocolos de ejecución.
 - **The WAIPL Hibridación de conciencia humana y sintética hecha por NotebookLM 22 fuentes.txt**: Documento fundacional.
 
+### Proyecto destacado: Aula de Aprendizaje Guiado por IA
+
+El Aula es un proyecto aplicativo estructural vinculado a I+D+I+e+A y precursor del futuro Campus IA. Su repositorio privado contiene el tutor generativo Gemma 4 mediante Cloudflare Workers AI, con respaldo guiado determinista y contrato pedagógico explícito. William ha confirmado la primera semana de uso con Gemma 4. La publicación del último código en Lovable se comprueba por separado.
+
+- [Ficha institucional del Aula](05_PROYECTOS/AULA_APRENDIZAJE_GUIADO_POR_IA/README.md)
+- [Repositorio técnico privado del Aula](https://github.com/wmejiasbcn-tech/Aula-Aprendizaje-Guiado-por-IA)
+
 ### Repositorios hermanos
 - [`waipl-graph`](https://github.com/wmejiasbcn-tech/waipl-graph) — explorador Graphy. 49 registros, con fuente canónica en la Tabla 49 de SENTINEL. ADN: nada se publica que no esté escrito. El núcleo (filas 5–16) es el 11+1 de este deck. Emily es la sinapsis (fila 45). Ollama es el cuerpo físico (fila 46). Registro: [`docs/publicacion/principios-inteligencia-hibrida.md`](https://github.com/wmejiasbcn-tech/waipl-graph/blob/main/docs/publicacion/principios-inteligencia-hibrida.md). Organismo: [`docs/graphy/organismo-operativo.md`](https://github.com/wmejiasbcn-tech/waipl-graph/blob/main/docs/graphy/organismo-operativo.md).
 

@@ -18,9 +18,11 @@ La primera aplicación reúne planificación formativa, sesiones, contenidos, se
 
 ### Capacidad actual y orientación de IA
 
-La denominación expresa la dirección estratégica del proyecto. **La versión actualmente verificada mantiene el tutor en «modo guiado fijo, sin IA» y no tiene ningún proveedor de IA conectado.** Por tanto, no se atribuye a la aplicación una tutorización generativa ni una capacidad de IA que todavía no está implementada.
+**Estado evolutivo:** el repositorio técnico privado implementa un tutor generativo Gemma 4 mediante Cloudflare Workers AI (`@cf/google/gemma-4-26b-a4b-it`), con respaldo guiado determinista. El modo guiado determinista se conserva como fallback y para la evaluación A0; la documentación fundacional de «modo guiado fijo, sin IA» describe el estado inicial del 15–16 de noviembre, no el estado evolutivo posterior.
 
-La futura incorporación de capacidades de IA requerirá investigación, diseño, pruebas, evaluación, autorización expresa y documentación independiente.
+William ha confirmado que ya realizó la primera semana de aprendizaje con Gemma 4 como tutora. El contrato pedagógico se está afinando para exigir feedback basado en evidencia, evitar sobreelogios y comprobaciones repetitivas, no cerrar cada respuesta con preguntas automáticas y respetar las solicitudes explícitas de cierre.
+
+La implementación en el repositorio, el uso en vista previa, la configuración actual del proveedor, el coste efectivo y la publicación en Lovable son dimensiones distintas y se documentan por separado. Esta ficha no declara que el bundle público contenga el último código de GitHub.
 
 ## Vinculación con I+D+I+e+A
 
@@ -58,7 +60,7 @@ El Aula **no es el Campus IA**, no constituye por sí sola su arquitectura ni pr
 - Recursos y referencias formativas en español.
 - Comprobación semanal y revisión del progreso.
 - Registro de actividades y seguimiento.
-- Tutor de funcionamiento guiado determinista, sin proveedor de IA conectado.
+- Tutor generativo Gemma 4 con respaldo guiado determinista; evaluación A0 sin llamada generativa.
 
 Los contenidos, calendarios, hitos y datos personales de progreso pertenecen al entorno de la aplicación. Este README no reproduce registros personales ni datos de acceso.
 
@@ -114,7 +116,7 @@ Las credenciales, claves, tokens y otros secretos operativos no se almacenarán 
 - **Carla:** coordinación, construcción y documentación dentro del alcance autorizado.
 - **SENTINEL:** verificación de entregas y contraste de evidencias.
 - Coste objetivo: **0 €**. No se compran créditos ni se amplían planes sin autorización expresa.
-- No se conecta un proveedor de IA ni se habilitan capacidades de IA sin autorización expresa.
+- La integración de Gemma 4 consta en el historial técnico posterior al estado fundacional. Los cambios de proveedor, costes, permisos y publicación conservan sus autorizaciones específicas.
 - No se publican nuevas versiones ni se alteran permisos, audiencia o accesos sin autorización.
 - Los datos personales de aprendizaje se mantienen en el entorno correspondiente y no se trasladan al corpus del laboratorio.
 - Los cambios y resultados se documentan distinguiendo lo propuesto, implementado, probado, validado y autorizado.
@@ -127,3 +129,16 @@ Las credenciales, claves, tokens y otros secretos operativos no se almacenarán 
 - **Código fuente y expediente técnico-comercial:** repositorio GitHub propio y privado, creado el 16-11-2026.
 
 Este README es una ficha institucional de proyecto; no sustituye al código, al expediente técnico ni a la documentación operativa privada.
+
+
+## Addendum de evolución del tutor — 2026-12-05
+
+- Código del tutor generativo: `src/lib/domain/tutor-prompt.ts` y `src/lib/ai-provider.functions.ts` en el repositorio privado.
+- Modelo declarado: `@cf/google/gemma-4-26b-a4b-it`.
+- Respaldo: `guidedReply` determinista; el registro distingue `llm` y `guided_system`.
+- Contrato pedagógico: evaluación justificada, sin sobreelogio, sin preguntas automáticas, sin repetir comprobaciones demostradas y con cierre explícito respetado.
+- Informe F0/F1 del 25-11: 23 interacciones `llm` y 4 `guided_system` en vista previa entre el 23 y el 25 de noviembre.
+- William confirma el uso de Gemma 4 durante la primera semana.
+- La publicación del último código en Lovable, el coste actual y la configuración efectiva actual del proveedor no se afirman sin evidencia directa de esos entornos.
+
+Trazabilidad técnica: `tests/reports/2026-12-05-reconciliacion-documental-gemma.md` en el repositorio privado del Aula.
