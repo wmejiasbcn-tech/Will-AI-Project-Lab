@@ -4,6 +4,8 @@ Normas de gobernanza del ecosistema Will-AI Project Lab (WAIPL).
 
 ## Leyes canónicas transversales
 
+Las dos son leyes de obligado cumplimiento por orden soberana. El CÓDEX FIEL lleva integrado el Revisor v1.4.0; el Revisor sigue siendo ley independiente.
+
 | Documento | Versión | Canonización | Fuente rectora |
 |---|---|---|---|
 | [REVISOR ARQUITECTÓNICO Y DE PROCESOS — ley](REVISOR_ARQUITECTONICO_Y_DE_PROCESOS_v1.4.0_LEY.md) | v1.4.0 | Orden soberana, 4-12-2026, 11:15 h, Barcelona | `skills/revisor-arquitectonico-procesos/SKILL.md` |
