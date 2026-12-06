@@ -2,6 +2,10 @@
 
 Documentos constituyentes y principios del Lab.
 
+## ADN y Super Plantilla Maestra
+
+- [SUPER PLANTILLA MAESTRA CANÓNICA v3.0 — copia íntegra](SUPER_PLANTILLA_MAESTRA_CANONICA_v3.0.txt). Copia literal de la fuente canónica conservada en SENTINEL; 18.132 caracteres, 318 líneas.
+
 ## Inteligencia híbrida colaborativa
 
 - `WAIPL_Principios_Inteligencia_Hibrida.pdf` — documento fundacional (seis principios).
