@@ -9,9 +9,14 @@ se detiene.
 from __future__ import annotations
 
 import argparse
+import json
 import math
+import os
 import subprocess
+import stat
 import sys
+import tempfile
+from fractions import Fraction
 from pathlib import Path
 
 try:
@@ -26,44 +31,54 @@ def run(cmd: list[str]) -> subprocess.CompletedProcess:
 
 
 def sonda(path: Path) -> dict:
-    """Lee tamaño, duración e imágenes por segundo. No modifica el archivo."""
-    proc = run(["ffmpeg", "-hide_banner", "-i", str(path)])
-    text = proc.stderr
-    info = {"ruta": str(path), "texto": text}
-    for line in text.splitlines():
-        line = line.strip()
-        if line.startswith("Duration:"):
-            # Duration: 00:00:41.80, start: ...
-            dur = line.split("Duration:", 1)[1].split(",", 1)[0].strip()
-            h, m, s = dur.split(":")
-            info["duracion_s"] = int(h) * 3600 + int(m) * 60 + float(s)
-            info["duracion"] = dur
-        if "Video:" in line and "fps" in line:
-            # ... 720x720 ... 25 fps
-            if "x" in line:
-                for token in line.replace(",", " ").split():
-                    if "x" in token and token.replace("x", "").isdigit():
-                        w, h = token.split("x")
-                        info["ancho"] = int(w)
-                        info["alto"] = int(h)
-                        break
-            for token in line.split(","):
-                token = token.strip()
-                if token.endswith(" fps"):
-                    info["fps"] = float(token.split()[0])
-                if token.startswith("Video:"):
-                    info["video"] = token
-        if "Audio:" in line:
-            info["audio"] = line
-    return info
+    """Lee metadatos mediante ffprobe; dimensiones son las mostradas tras autorrotación."""
+    proc = run(["ffprobe", "-v", "error", "-show_streams", "-show_format", "-of", "json", str(path)])
+    if proc.returncode:
+        raise SystemExit(f"PARADA. No se pudo analizar el vídeo: {proc.stderr[-400:]}")
+    try:
+        data = json.loads(proc.stdout)
+        video = next(x for x in data["streams"] if x.get("codec_type") == "video")
+        duration = float(data["format"]["duration"])
+        fps = float(Fraction(video.get("avg_frame_rate", "0/1")))
+        rotation = next((float(x["rotation"]) for x in video.get("side_data_list", []) if "rotation" in x),
+                        float(video.get("tags", {}).get("rotate", 0)))
+        if rotation % 90:
+            raise ValueError("rotación distinta de múltiplos de 90 grados")
+        width, height = int(video["width"]), int(video["height"])
+        if rotation % 180:
+            width, height = height, width
+        return {"ruta": str(path), "ancho": width, "alto": height, "duracion_s": duration,
+                "duracion": f"{duration:.3f}s", "fps": fps, "rotation": rotation,
+                "video_stream": video, "audio_count": sum(x.get("codec_type") == "audio" for x in data["streams"])}
+    except (KeyError, StopIteration, ValueError, TypeError, ZeroDivisionError) as exc:
+        raise SystemExit(f"PARADA. Metadatos insuficientes o no compatibles: {exc}")
 
 
-def huella_audio(path: Path) -> str:
-    """Huella del sonido copiado, sin volver a comprimirlo."""
-    proc = run(["ffmpeg", "-v", "error", "-i", str(path), "-map", "0:a:0", "-c", "copy", "-f", "md5", "-"])
-    if proc.returncode != 0 or "MD5=" not in proc.stdout:
-        return ""
-    return proc.stdout.strip()
+def huellas_audio(path: Path, count: int) -> list[str]:
+    """Huella de cada pista; sin audio el resultado es una lista vacía válida."""
+    result = []
+    for n in range(count):
+        proc = run(["ffmpeg", "-v", "error", "-i", str(path), "-map", f"0:a:{n}", "-c", "copy", "-f", "md5", "-"])
+        if proc.returncode or "MD5=" not in proc.stdout:
+            raise SystemExit(f"PARADA. No se pudo obtener la huella de la pista {n}: {proc.stderr[-400:]}")
+        result.append(proc.stdout.strip())
+    return result
+
+
+def formato_seguro(info: dict) -> bool:
+    """Rechaza formatos que no pueden conservarse con el codificador elegido."""
+    v = info["video_stream"]
+    return (v.get("pix_fmt") == "yuv420p" and
+            all(v.get(k) in (None, "unknown", "bt709") for k in
+                ("color_space", "color_transfer", "color_primaries")))
+
+
+def segundo_valido(info: dict, segundo: float) -> float:
+    if segundo < 0 or info["duracion_s"] <= 0:
+        raise SystemExit("PARADA. Tiempo o duración no válidos.")
+    # El último fotograma empieza antes de la duración total.
+    margen = max(1 / info["fps"], 0.04) if info["fps"] else 0.1
+    return min(segundo, max(0, info["duracion_s"] - margen))
 
 
 def cruz(o, a, b) -> float:
@@ -206,6 +221,7 @@ def geometria(logo_path: Path, centro, radio: float, margen: float) -> dict:
 
 
 def fotograma(video: Path, segundo: float, destino: Path) -> None:
+    segundo = segundo_valido(sonda(video), segundo)
     proc = run([
         "ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
         "-ss", str(segundo), "-i", str(video), "-frames:v", "1", str(destino),
@@ -294,27 +310,61 @@ def cmd_aplicar(args) -> int:
         if alto and geo["y"] < alto * 0.45:
             print("PARADA. El logo entra en la mitad superior. Repetir con --forzar solo si hay orden.")
             return 1
-        if geo["x"] < 0 or geo["y"] < 0 or geo["x"] + geo["ancho"] > ancho or geo["y"] + geo["alto"] > alto:
-            print("PARADA. El logo se saldría del cuadro. No se recorta el emblema.")
-            return 1
+    if geo["x"] < 0 or geo["y"] < 0 or geo["x"] + geo["ancho"] > ancho or geo["y"] + geo["alto"] > alto:
+        print("PARADA. El logo se saldría del cuadro. No se recorta el emblema.")
+        return 1
+    if not formato_seguro(info):
+        print("PARADA. El formato o color de origen no se puede preservar de forma segura.")
+        return 1
+    logo = Path(args.logo)
+    aliases_input = salida.resolve() in (video.resolve(), logo.resolve())
+    if salida.exists():
+        for input_path in (video, logo):
+            try:
+                aliases_input = aliases_input or os.path.samefile(salida, input_path)
+            except OSError:
+                pass
+    if aliases_input:
+        print("PARADA. La salida no puede sobrescribir el vídeo ni el archivo del logo.")
+        return 1
     filtro = (
         f"[1:v]scale={geo['ancho']}:{geo['alto']}:flags=lanczos,format=rgba[lg];"
         f"[0:v][lg]overlay={geo['x']}:{geo['y']}:format=auto:eof_action=repeat[v]"
     )
-    cmd = ["ffmpeg", "-y", "-hide_banner", "-loglevel", "error"]
-    if args.segundos:
-        cmd += ["-t", str(args.segundos)]
-    cmd += ["-i", str(video), "-i", str(args.logo), "-filter_complex", filtro,
-            "-map", "[v]", "-map", "0:a:0",
-            "-c:v", "libx264", "-crf", str(args.crf), "-preset", "slow",
-            "-pix_fmt", "yuv420p", "-profile:v", "high",
-            "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
-            "-c:a", "copy", "-movflags", "+faststart", str(salida)]
-    print(f"aplicando {geo['ancho']}x{geo['alto']} en {geo['x']},{geo['y']} margen {args.margen}")
-    proc = subprocess.run(cmd)
-    if proc.returncode != 0:
-        print("PARADA. La herramienta no pudo escribir el vídeo.", file=sys.stderr)
-        return proc.returncode
+    # Temporal en el directorio de destino: nunca se destruye la salida anterior si falla.
+    fd, temp_name = tempfile.mkstemp(prefix=".waipl-logo-", suffix=salida.suffix, dir=salida.parent)
+    os.close(fd)
+    try:
+        if salida.exists():
+            output_mode = stat.S_IMODE(salida.stat().st_mode)
+        else:
+            current_umask = os.umask(0)
+            os.umask(current_umask)
+            output_mode = 0o666 & ~current_umask
+        cmd = ["ffmpeg", "-y", "-hide_banner", "-loglevel", "error"]
+        if args.segundos:
+            cmd += ["-t", str(args.segundos)]
+        cmd += ["-i", str(video), "-i", str(args.logo), "-filter_complex", filtro,
+                "-map", "[v]", "-map", "0:a?",
+                "-c:v", "libx264", "-crf", str(args.crf), "-preset", "slow",
+                "-pix_fmt", "yuv420p", "-profile:v", "high"]
+        # Copia solo etiquetas existentes; no atribuye BT.709 a un origen sin etiquetar.
+        for key, option in (("color_space", "-colorspace"), ("color_primaries", "-color_primaries"),
+                            ("color_transfer", "-color_trc")):
+            value = info["video_stream"].get(key)
+            if value and value != "unknown":
+                cmd += [option, value]
+        cmd += ["-c:a", "copy", "-movflags", "+faststart", temp_name]
+        print(f"aplicando {geo['ancho']}x{geo['alto']} en {geo['x']},{geo['y']} margen {args.margen}")
+        proc = subprocess.run(cmd)
+        if proc.returncode != 0:
+            print("PARADA. La herramienta no pudo escribir el vídeo.", file=sys.stderr)
+            return proc.returncode
+        os.chmod(temp_name, output_mode)
+        os.replace(temp_name, salida)
+    finally:
+        if os.path.exists(temp_name):
+            os.unlink(temp_name)
     print(f"escrito {salida}")
     return 0
 
@@ -331,9 +381,9 @@ def cmd_verificar(args) -> int:
         fallos.append(f"duración {a.get('duracion')} frente a {b.get('duracion')}")
     if abs(a.get("fps", -1) - b.get("fps", -2)) > 0.01:
         fallos.append(f"imágenes por segundo {a.get('fps')} frente a {b.get('fps')}")
-    ha = huella_audio(original)
-    hb = huella_audio(resultado)
-    audio_ok = bool(ha) and ha == hb
+    ha = huellas_audio(original, a["audio_count"])
+    hb = huellas_audio(resultado, b["audio_count"])
+    audio_ok = ha == hb
     if not audio_ok:
         fallos.append("el sonido no es el mismo")
     marca = "no medida"
@@ -352,6 +402,8 @@ def cmd_verificar(args) -> int:
     print(f"resultado {b.get('ancho')}x{b.get('alto')} {b.get('duracion')} {b.get('fps')} fps")
     print(f"audio {'IGUAL' if audio_ok else 'DISTINTO'} {ha}")
     print(marca)
+    # Una muestra aislada nunca demuestra cobertura durante todos los cuadros.
+    fallos.append("la cobertura completa requiere revisión de todos los cuadros; una muestra no la acredita")
     if fallos:
         print("PENDIENTE")
         for f in fallos:
