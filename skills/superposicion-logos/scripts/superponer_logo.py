@@ -13,6 +13,7 @@ import json
 import math
 import os
 import subprocess
+import stat
 import sys
 import tempfile
 from fractions import Fraction
@@ -315,8 +316,16 @@ def cmd_aplicar(args) -> int:
     if not formato_seguro(info):
         print("PARADA. El formato o color de origen no se puede preservar de forma segura.")
         return 1
-    if video.resolve() == salida.resolve():
-        print("PARADA. La salida no puede ser el archivo original.")
+    logo = Path(args.logo)
+    aliases_input = salida.resolve() in (video.resolve(), logo.resolve())
+    if salida.exists():
+        for input_path in (video, logo):
+            try:
+                aliases_input = aliases_input or os.path.samefile(salida, input_path)
+            except OSError:
+                pass
+    if aliases_input:
+        print("PARADA. La salida no puede sobrescribir el vídeo ni el archivo del logo.")
         return 1
     filtro = (
         f"[1:v]scale={geo['ancho']}:{geo['alto']}:flags=lanczos,format=rgba[lg];"
@@ -326,6 +335,12 @@ def cmd_aplicar(args) -> int:
     fd, temp_name = tempfile.mkstemp(prefix=".waipl-logo-", suffix=salida.suffix, dir=salida.parent)
     os.close(fd)
     try:
+        if salida.exists():
+            output_mode = stat.S_IMODE(salida.stat().st_mode)
+        else:
+            current_umask = os.umask(0)
+            os.umask(current_umask)
+            output_mode = 0o666 & ~current_umask
         cmd = ["ffmpeg", "-y", "-hide_banner", "-loglevel", "error"]
         if args.segundos:
             cmd += ["-t", str(args.segundos)]
@@ -345,6 +360,7 @@ def cmd_aplicar(args) -> int:
         if proc.returncode != 0:
             print("PARADA. La herramienta no pudo escribir el vídeo.", file=sys.stderr)
             return proc.returncode
+        os.chmod(temp_name, output_mode)
         os.replace(temp_name, salida)
     finally:
         if os.path.exists(temp_name):
