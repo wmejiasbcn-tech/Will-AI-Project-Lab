@@ -17,6 +17,8 @@ Carpeta pública de skills del ecosistema Will-AI Project Lab (WAIPL).
 
 Copias como documento de ley en: `01_FUNDACION/REVISOR_ARQUITECTONICO_Y_DE_PROCESOS_v1.4.0_LEY.md` y `00_SISTEMA/GOBERNANZA/REVISOR_ARQUITECTONICO_Y_DE_PROCESOS_v1.4.0_LEY.md`.
 
+**Ley canónica CÓDEX FIEL — CFIPM v1.3.0.** Por orden soberana de William Mejías Navarro, 6 de diciembre de 2026, a las 21:59 h, Barcelona, la versión 1.3.0 queda validada y canonizada. Principio rector: libertad creativa plena en la forma; fidelidad estricta en el contenido factual. Se somete íntegramente al Revisor v1.4.0. Copias como documento de ley en: `01_FUNDACION/CODEX_FIEL_CFIPM_v1.3.0_LEY.md` y `00_SISTEMA/GOBERNANZA/CODEX_FIEL_CFIPM_v1.3.0_LEY.md`.
+
 | Skill | Estado | Descripción breve |
 |---|---|---|
 | [fondo-oscuro-canonico](fondo-oscuro-canonico/SKILL.md) | Activa | Orden permanente: documentos para William con fondo `#121212` hasta el borde; método Chromium/WeasyPrint. |
@@ -25,7 +27,8 @@ Copias como documento de ley en: `01_FUNDACION/REVISOR_ARQUITECTONICO_Y_DE_PROCE
 | [escritura-creativa](escritura-creativa/SKILL.md) | Canonizada | Didáctica y educativa de técnicas de escritura creativa para Aether: estructura, voz, inmersión, transmedia y restricción. Canonizada por orden soberana 17-11-2026. |
 | [creative-technologist-transmedia](creative-technologist-transmedia/SKILL.md) | Ejemplar del nodo, sin canonizar | Dirección creativa y transmedia. Skill armonizada en castellano; original inglés preservado en `references/`. |
 | [revisor-arquitectonico-procesos](revisor-arquitectonico-procesos/SKILL.md) · [README](revisor-arquitectonico-procesos/README.md) | **Ley canónica · v1.4.0** | Control transversal de calidad con tres comprobaciones en VERDE (verificación, reverificación, contraverificación), autorrevisión obligatoria sin estados de escape, SEMÁFORO ROJO, inspección recursiva, agotamiento de vías, contraste y contraverificación. Elevado a ley de obligado cumplimiento por orden soberana de William Mejías Navarro, 4-12-2026, 11:15 h, Barcelona. [Aplicación web](https://waipl-revisor-arquitectonico-332ulo.v2.appdeploy.ai/). **Integra y supera v1.3.0.** |
-| [agotamiento-vias-revision](agotamiento-vias-revision/SKILL.md) | Activa | Obliga a agotar todas las vías posibles e improbables antes de declarar BLOQUEADO o parar una revisión del Revisor. **Refuerzo adicional inseparable del Revisor. El agotamiento de vías está integrado en el núcleo del Revisor v1.4.0.** |
+| [codex-fiel](codex-fiel/SKILL.md) · [README](codex-fiel/README.md) | **Ley canónica · v1.3.0** | Fidelidad e integridad en la producción multimodal: libertad creativa en la forma, fidelidad estricta en el contenido factual. Canonizada por orden soberana de William Mejías Navarro, 6-12-2026, 21:59 h, Barcelona. Se somete íntegramente al Revisor v1.4.0. |
+| [agotamiento-vias-revision](agotamiento-vias-revision/SKILL.md) | Activa · v2.0.0 | Desarrolla el agotamiento y la documentación de vías del §8.2 del Revisor v1.4.0 antes de activar SEMÁFORO ROJO. Refuerzo inseparable del Revisor; alineada con la v1.4.0 el 6-12-2026. |
 | [co-director-waipl](co-director-waipl/SKILL.md) | Canónica | Dirección de vídeo narrativo por fases. Adaptación de Co-Director (Song et al., Google, arXiv:2604.24842, CC BY 4.0). Declarada el 19-11-2026, 17:39 h, Barcelona. No es un nodo. |
 | [optimizacion-prompts](optimizacion-prompts/SKILL.md) · [README](optimizacion-prompts/README.md) | Activa | Optimiza prompts para reducir consumo de créditos y mejorar precisión en Lovable y otros agentes. |
 | [herramientas-diseno](herramientas-diseno/SKILL.md) · [README](herramientas-diseno/README.md) | Activa | Herramientas y flujos de diseño para UI, consistencia visual, dark mode y jerarquía. |
