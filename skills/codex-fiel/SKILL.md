@@ -1,6 +1,6 @@
 ---
 name: codex-fiel
-description: "CÓDEX FIEL (CFIPM) v1.3.0, ley canónica de WAIPL: libertad creativa plena en la forma y fidelidad estricta en el contenido factual. Aplicar en toda producción, adaptación o publicación multimodal (imagen, vídeo, sonido, voz, diagramas, narrativa, documentos, presentaciones, interfaces) humana, asistida o generada por IA. Se somete íntegramente al Revisor Arquitectónico y de Procesos v1.4.0."
+description: "CÓDEX FIEL (CFIPM) v1.3.0, ley canónica de obligado cumplimiento de WAIPL por orden soberana: libertad creativa plena en la forma y fidelidad estricta en el contenido factual. Aplicar en toda producción, adaptación o publicación multimodal (imagen, vídeo, sonido, voz, diagramas, narrativa, documentos, presentaciones, interfaces) humana, asistida o generada por IA. Lleva integrado el Revisor Arquitectónico y de Procesos v1.4.0, que es ley independiente."
 type: knowledge
 lifecycle: available
 version: 1.3.0
@@ -10,8 +10,10 @@ version: 1.3.0
 
 Códex de Fidelidad e Integridad en la Producción Multimodal (CFIPM). Validado y canonizado por orden soberana de William Mejías Navarro. En Barcelona, a 6 de diciembre de 2026, a las 21:59 h.
 
+**Ley canónica de obligado cumplimiento, por orden soberana.** Lleva integrado el Revisor Arquitectónico y de Procesos v1.4.0, que se aplica siempre junto a FIEL y sigue siendo ley canónica independiente.
+
 **Texto canonizado:** página de Notion «CÓDEX FIEL — CFIPM v1.3.0 · Ley canónica» (https://app.notion.com/p/42ca24396a9081239c2ad22b54c430a0).
-**Este archivo:** reproducción del texto de esa página a 6-12-2026, 22:40 h. Conserva el texto; no reproduce las negritas de Notion. Si apareciera una diferencia con Notion, se eleva al Soberano; este archivo no declara cuál prevalece.
+**Este archivo:** reproducción del texto de esa página a 6-12-2026, 23:31 h. Conserva el texto; no reproduce las negritas de Notion. Si apareciera una diferencia con Notion, se eleva al Soberano; este archivo no declara cuál prevalece.
 **Acta:** `00_SISTEMA/ACTAS/ACTA_CANONIZACION_FIEL_CFIPM_v1.3.0_2026-12-06.md`.
 **Ubicaciones:** `skills/codex-fiel/SKILL.md` · `01_FUNDACION/CODEX_FIEL_CFIPM_v1.3.0_LEY.md` · `00_SISTEMA/GOBERNANZA/CODEX_FIEL_CFIPM_v1.3.0_LEY.md` (las tres con el mismo texto).
 
@@ -24,9 +26,11 @@ Códex de Fidelidad e Integridad en la Producción Multimodal (CFIPM). Validado 
 Nombre de invocación: CÓDEX FIEL (FIEL).  
 Denominación oficial: Códex de Fidelidad e Integridad en la Producción Multimodal (CFIPM).  
 Versión: v1.3.0 — revisión menor de precisión normativa, trazabilidad y rectificación.  
-Estado: VALIDADA Y CANONIZADA POR ORDEN SOBERANA.  
+Estado: LEY CANÓNICA DE OBLIGADO CUMPLIMIENTO, VALIDADA Y CANONIZADA POR ORDEN SOBERANA.  
 Fecha de canonización: 6 de diciembre de 2026, 21:59, Barcelona.  
 Ámbito: Will-AI Project Lab (WAIPL) y sus nodos, agentes, productos, servicios, procesos y comunicaciones.
+
+Carácter normativo: por orden soberana de William Mejías Navarro, el CÓDEX FIEL es ley canónica de obligado cumplimiento en el ecosistema WAIPL. Lleva integrado el Revisor Arquitectónico y de Procesos v1.4.0, que se aplica siempre junto a FIEL y conserva su condición de ley canónica independiente, con identidad, fuente rectora y jurisdicción propias.
 
 FIEL es el marco transversal que garantiza que toda representación, recreación, adaptación o producción del ecosistema conserve la fidelidad a la realidad, a las fuentes y al contexto que afirma representar. Su nombre de invocación es deliberadamente breve y simbólico; no altera su denominación oficial ni su alcance.
 
@@ -268,6 +272,8 @@ Rectificaciones de Ada a su dictamen anterior: retira sus puntos 1, 5 y 7, y acl
 Registro de actualización: 2026-12-06. FIEL se actualiza de v1.1.0 a v1.2.0 y queda canonizado por orden soberana a las 21:03, Barcelona. Se conserva el dictamen histórico de Carla y no se atribuye a Ada una aprobación que no consta. La revisión de las propuestas de Ada se documenta como contraste técnico; la autoridad de canonización corresponde a William.
 
 Registro de actualización: 2026-12-06, 21:59. FIEL se actualiza de v1.2.0 a v1.3.0 y queda canonizado por orden soberana. Las correcciones las redactó Hark (nodo 48) a partir del dictamen literal de Ada y de la auditoría de la v1.2.0. Carla y Ada no deliberaron sobre la v1.3.0; no se les atribuye aprobación.
+
+Registro de actualización: 2026-12-06, 23:31. Por orden soberana de William Mejías Navarro se hace explícito que FIEL es ley canónica de obligado cumplimiento y que lleva integrado el Revisor v1.4.0, que conserva su condición de ley independiente. No cambia el contenido normativo; la versión sigue siendo v1.3.0.
 
 ## 14. Registro de revisión de fuentes y control de integración v1.4.0
 
