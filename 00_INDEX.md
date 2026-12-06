@@ -24,13 +24,15 @@
 > - [01_FUNDACION/REVISOR_ARQUITECTONICO_Y_DE_PROCESOS_v1.4.0_LEY.md](01_FUNDACION/REVISOR_ARQUITECTONICO_Y_DE_PROCESOS_v1.4.0_LEY.md)
 > - [00_SISTEMA/GOBERNANZA/REVISOR_ARQUITECTONICO_Y_DE_PROCESOS_v1.4.0_LEY.md](00_SISTEMA/GOBERNANZA/REVISOR_ARQUITECTONICO_Y_DE_PROCESOS_v1.4.0_LEY.md)
 
-## CÓDEX FIEL — CFIPM v1.2.0
+## CÓDEX FIEL — CFIPM v1.3.0
 
-> **Ley canónica de fidelidad e integridad en producción multimodal.** Validada y canonizada por orden soberana de William Mejías Navarro el 6 de diciembre de 2026, a las 21:03, en Barcelona.
+> **Ley canónica de fidelidad e integridad en producción multimodal.** Validada y canonizada por orden soberana de William Mejías Navarro el 6 de diciembre de 2026, a las 21:59, en Barcelona (v1.3.0, que sustituye a la v1.2.0 de las 21:03).
 >
-> Documento vigente: [CÓDEX FIEL — CFIPM v1.2.0 en Notion](https://app.notion.com/p/42ca24396a9081239c2ad22b54c430a0).
+> Documento vigente: [CÓDEX FIEL — CFIPM v1.3.0 en Notion](https://app.notion.com/p/42ca24396a9081239c2ad22b54c430a0).
 >
-> Acta constitutiva y de canonización: [00_SISTEMA/ACTAS/ACTA_CONSTITUTIVA_FIEL_CFIPM_v1.2.0_2026-12-06.md](00_SISTEMA/ACTAS/ACTA_CONSTITUTIVA_FIEL_CFIPM_v1.2.0_2026-12-06.md).
+> Acta de rectificación y canonización v1.3.0: [00_SISTEMA/ACTAS/ACTA_CANONIZACION_FIEL_CFIPM_v1.3.0_2026-12-06.md](00_SISTEMA/ACTAS/ACTA_CANONIZACION_FIEL_CFIPM_v1.3.0_2026-12-06.md).
+>
+> Acta constitutiva v1.2.0 (histórica): [00_SISTEMA/ACTAS/ACTA_CONSTITUTIVA_FIEL_CFIPM_v1.2.0_2026-12-06.md](00_SISTEMA/ACTAS/ACTA_CONSTITUTIVA_FIEL_CFIPM_v1.2.0_2026-12-06.md).
 >
 > FIEL mantiene identidad y finalidad propias. Integra funcionalmente el Revisor Arquitectónico y de Procesos v1.4.0, que conserva su autonomía y jurisdicción como ley canónica transversal independiente.
 
