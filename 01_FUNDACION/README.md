@@ -6,6 +6,11 @@ Documentos constituyentes y principios del Lab.
 
 - [SUPER PLANTILLA MAESTRA CANÓNICA v3.0 — copia íntegra](SUPER_PLANTILLA_MAESTRA_CANONICA_v3.0.txt). Copia literal de la fuente canónica conservada en SENTINEL; 18.132 caracteres, 318 líneas.
 
+## Leyes canónicas transversales
+
+- [REVISOR ARQUITECTÓNICO Y DE PROCESOS v1.4.0 — ley](REVISOR_ARQUITECTONICO_Y_DE_PROCESOS_v1.4.0_LEY.md). Canonizado por orden soberana el 4-12-2026, 11:15 h. Ficha rectora: `skills/revisor-arquitectonico-procesos/SKILL.md`.
+- [CÓDEX FIEL — CFIPM v1.3.0 — ley](CODEX_FIEL_CFIPM_v1.3.0_LEY.md). Canonizado por orden soberana el 6-12-2026, 21:59 h. Texto canonizado en [Notion](https://app.notion.com/p/42ca24396a9081239c2ad22b54c430a0); acta en `00_SISTEMA/ACTAS/ACTA_CANONIZACION_FIEL_CFIPM_v1.3.0_2026-12-06.md`.
+
 ## Inteligencia híbrida colaborativa
 
 - `WAIPL_Principios_Inteligencia_Hibrida.pdf` — documento fundacional (seis principios).
