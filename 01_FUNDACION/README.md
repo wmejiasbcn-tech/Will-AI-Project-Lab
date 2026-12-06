@@ -4,7 +4,7 @@ Documentos constituyentes y principios del Lab.
 
 ## ADN y Super Plantilla Maestra
 
-- [SUPER PLANTILLA MAESTRA CANÓNICA v3.0 — copia íntegra](SUPER_PLANTILLA_MAESTRA_CANONICA_v3.0.txt). Copia literal de la fuente canónica conservada en SENTINEL; 18.132 caracteres, 318 líneas.
+- [SUPER PLANTILLA MAESTRA CANÓNICA v3.0 — copia íntegra](SUPER_PLANTILLA_MAESTRA_CANONICA_v3.0.txt). Copia de la fuente canónica conservada en SENTINEL (18.132 caracteres, 318 líneas), con una modificación soberana del 7-12-2026, 00:10 h, Barcelona: en el §8 se añade el estado «Archivado» (proceso ya finiquitado, que se archiva y no requiere más acción), que ya figuraba en el §4.1, y «ocho estados» pasa a «nueve estados». Resultado: 18.304 caracteres, 321 líneas. Fuera de ese cambio, el texto es idéntico a la fuente.
 
 ## Leyes canónicas transversales
 

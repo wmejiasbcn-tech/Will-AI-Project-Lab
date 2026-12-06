@@ -257,7 +257,7 @@ DE CONTINGENCIA
 8. CICLO DE VIDA DEL CONOCIMIENTO, RAG Y
 ESTADOS DE CONTROL
 Cada unidad de información procesada en el RAG o archivo en el nodo central debe mantener
-registrado uno de los ocho estados de control del ecosistema:
+registrado uno de los nueve estados de control del ecosistema:
 
  Estado                                        Significado y Condición de Operación
 
@@ -286,6 +286,10 @@ registrado uno de los ocho estados de control del ecosistema:
 
  Rechazado                                      Descartado por no cumplir los criterios del
                                                 ADN del ecosistema.
+
+
+ Archivado                                      Proceso ya finiquitado y terminado: se
+                                                archiva y no requiere más acción.
 
 
  Eliminado lógicamente                          Excluido de los índices activos del RAG,
