@@ -106,7 +106,7 @@
   - **Proyecto Hepatitis C:** 4 años realizando cribado de VHC en población LGTBI+ y diseño de protocolos.
   - **Teléfono de Autotest:** Responsable del servicio. Generó el 25% de los ingresos totales del proyecto.
   - **European Testing Week:** Coordinador y enlace con la iniciativa europea.
-- **Técnico en Salud Afectivo-Sexual y Reducción de Riesgos — Gais Positius:** Atención directa (salud sexual, ITS, chemsex), intervención comunitaria y consejería personalizada.
+- **Técnico en Salud Afectivo-Sexual y Reducción de Riesgos — Gais Positius:** Atención directa (salud sexual, ITS, chemsex), intervención comunitaria y asesoramiento personalizado.
 
 ### II. Activismo Institucional y Redes Nacionales
 - **Miembro Fundador — FEAT (Foro Español de Activistas en Tratamientos del VIH):** Plataforma nacional que articuló el activismo en tratamientos VIH a nivel estatal y referente ante la administración e industria.
