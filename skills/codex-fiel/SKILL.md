@@ -1,36 +1,36 @@
 ---
 name: codex-fiel
-description: "CÓDEX FIEL (CFIPM) v1.3.0, ley canónica de obligado cumplimiento de WAIPL por orden soberana: libertad creativa plena en la forma y fidelidad estricta en el contenido factual. Aplicar en toda producción, adaptación o publicación multimodal (imagen, vídeo, sonido, voz, diagramas, narrativa, documentos, presentaciones, interfaces) humana, asistida o generada por IA. Lleva integrado el Revisor Arquitectónico y de Procesos v1.4.0, que es ley independiente."
+description: "CÓDEX FIEL (CFIPM) v1.4.0, ley canónica de obligado cumplimiento de WAIPL por orden soberana: libertad creativa plena en la forma y fidelidad estricta en el contenido factual. Aplicar en toda producción, adaptación o publicación multimodal (imagen, vídeo, sonido, voz, diagramas, narrativa, documentos, presentaciones, interfaces) humana, asistida o generada por IA. Lleva integrado el Revisor Arquitectónico y de Procesos v1.5.0, que es ley independiente."
 type: knowledge
 lifecycle: available
-version: 1.3.0
+version: 1.4.0
 ---
 
-# CÓDEX FIEL — CFIPM v1.3.0 · Ley canónica
+# CÓDEX FIEL — CFIPM v1.4.0 · Ley canónica
 
-Códex de Fidelidad e Integridad en la Producción Multimodal (CFIPM). Validado y canonizado por orden soberana de William Mejías Navarro. En Barcelona, a 6 de diciembre de 2026, a las 21:59 h.
+Códex de Fidelidad e Integridad en la Producción Multimodal (CFIPM). Validado y canonizado por orden soberana de William Mejías Navarro. En Barcelona, a 24 de diciembre de 2026.
 
-**Ley canónica de obligado cumplimiento, por orden soberana.** Lleva integrado el Revisor Arquitectónico y de Procesos v1.4.0, que se aplica siempre junto a FIEL y sigue siendo ley canónica independiente.
+**Ley canónica de obligado cumplimiento, por orden soberana.** Lleva integrado el Revisor Arquitectónico y de Procesos v1.5.0, que se aplica siempre junto a FIEL y sigue siendo ley canónica independiente.
 
-**Texto canonizado:** página de Notion «CÓDEX FIEL — CFIPM v1.3.0 · Ley canónica» (https://app.notion.com/p/42ca24396a9081239c2ad22b54c430a0).
-**Este archivo:** reproducción del texto de esa página a 6-12-2026, 23:31 h. Conserva el texto; no reproduce las negritas de Notion. Si apareciera una diferencia con Notion, se eleva al Soberano; este archivo no declara cuál prevalece.
-**Acta:** `00_SISTEMA/ACTAS/ACTA_CANONIZACION_FIEL_CFIPM_v1.3.0_2026-12-06.md`.
-**Ubicaciones:** `skills/codex-fiel/SKILL.md` · `01_FUNDACION/CODEX_FIEL_CFIPM_v1.3.0_LEY.md` · `00_SISTEMA/GOBERNANZA/CODEX_FIEL_CFIPM_v1.3.0_LEY.md` (las tres con el mismo texto).
+**Texto canonizado:** página de Notion «CÓDEX FIEL — CFIPM v1.4.0 · Ley canónica» (https://app.notion.com/p/42ca24396a9081239c2ad22b54c430a0).
+**Este archivo:** reproducción del texto de esa página a 24-12-2026. Conserva el texto; no reproduce las negritas de Notion. Si apareciera una diferencia con Notion, se eleva al Soberano; este archivo no declara cuál prevalece.
+**Acta:** `00_SISTEMA/ACTAS/ACTA_CANONIZACION_FIEL_CFIPM_v1.4.0_2026-12-06.md`.
+**Ubicaciones:** `skills/codex-fiel/SKILL.md` · `01_FUNDACION/CODEX_FIEL_CFIPM_v1.4.0_LEY.md` · `00_SISTEMA/GOBERNANZA/CODEX_FIEL_CFIPM_v1.4.0_LEY.md` (las tres con el mismo texto).
 
 ---
 
-> Criterio de revisión: FIEL se somete al Revisor Arquitectónico y de Procesos v1.4.0, ley canónica de obligado cumplimiento, en su integridad: el principio rector 0 y los 21 apartados numerados (1–21). Ficha operativa rectora: skills/revisor-arquitectonico-procesos/SKILL.md. Esta edición parte de la revisión externa de Ada sobre la v1.1.0 y de la auditoría de Hark sobre la v1.2.0; la autorrevisión no se presenta como certificación independiente (§6.4). La versión v1.3.0 queda validada y canonizada por orden soberana de William Mejías Navarro, de 6 de diciembre de 2026, a las 21:59, en Barcelona. El Revisor v1.4.0 conserva identidad, corpus, fuente rectora y jurisdicción propios.
+> Criterio de revisión: FIEL se somete al Revisor Arquitectónico y de Procesos v1.5.0, ley canónica de obligado cumplimiento, en su integridad: el principio rector 0 y los 21 apartados numerados (1–21). Ficha operativa rectora: skills/revisor-arquitectonico-procesos/SKILL.md. Esta edición parte de la revisión externa de Ada sobre la v1.1.0 y de la auditoría de Hark sobre la v1.2.0; la autorrevisión no se presenta como certificación independiente (§6.4). La versión v1.4.0 queda validada y canonizada por orden soberana de William Mejías Navarro, de 6 de diciembre de 2026, a las 21:59, en Barcelona. El Revisor v1.5.0 conserva identidad, corpus, fuente rectora y jurisdicción propios.
 
 ## Identidad y naturaleza
 
 Nombre de invocación: CÓDEX FIEL (FIEL).  
 Denominación oficial: Códex de Fidelidad e Integridad en la Producción Multimodal (CFIPM).  
-Versión: v1.3.0 — revisión menor de precisión normativa, trazabilidad y rectificación.  
+Versión: v1.4.0 — revisión menor de precisión normativa, trazabilidad y rectificación.  
 Estado: LEY CANÓNICA DE OBLIGADO CUMPLIMIENTO, VALIDADA Y CANONIZADA POR ORDEN SOBERANA.  
 Fecha de canonización: 6 de diciembre de 2026, 21:59, Barcelona.  
 Ámbito: Will-AI Project Lab (WAIPL) y sus nodos, agentes, productos, servicios, procesos y comunicaciones.
 
-Carácter normativo: por orden soberana de William Mejías Navarro, el CÓDEX FIEL es ley canónica de obligado cumplimiento en el ecosistema WAIPL. Lleva integrado el Revisor Arquitectónico y de Procesos v1.4.0, que se aplica siempre junto a FIEL y conserva su condición de ley canónica independiente, con identidad, fuente rectora y jurisdicción propias.
+Carácter normativo: por orden soberana de William Mejías Navarro, el CÓDEX FIEL es ley canónica de obligado cumplimiento en el ecosistema WAIPL. Lleva integrado el Revisor Arquitectónico y de Procesos v1.5.0, que se aplica siempre junto a FIEL y conserva su condición de ley canónica independiente, con identidad, fuente rectora y jurisdicción propias.
 
 FIEL es el marco transversal que garantiza que toda representación, recreación, adaptación o producción del ecosistema conserve la fidelidad a la realidad, a las fuentes y al contexto que afirma representar. Su nombre de invocación es deliberadamente breve y simbólico; no altera su denominación oficial ni su alcance.
 
@@ -87,6 +87,7 @@ No se permite que esas operaciones induzcan a creer que una representación fict
 
 ### 5.1 Antes de producir
 
+- Aplicar la Puerta de especificación verificable del Revisor Arquitectónico y de Procesos v1.5.0 (§7.4 bis): identificar el objetivo observable, los invariantes que deben preservarse —incluidos el canon aplicable y los fallos registrados pertinentes— y las definiciones o referencias canónicas necesarias, distinguiéndolos de los aspectos sujetos a libertad creativa. El registro previo cita literalmente la orden y no puede sustituirla. Si falta una condición imprescindible, no iniciar la producción sustantiva y aplicar el agotamiento de vías y, cuando concurran sus condiciones, SEMÁFORO ROJO (§8 del Revisor).
 - Definir qué realidad, fuente, sistema, persona, proceso o decisión se va a representar.
 - Identificar el propósito, audiencia y grado de literalidad requerido.
 - Reunir las fuentes disponibles y determinar su autoridad, vigencia y límites.
@@ -104,6 +105,7 @@ No se permite que esas operaciones induzcan a creer que una representación fict
 
 ### 5.3 Antes de entregar o publicar
 
+- Contrastar el resultado final contra el objetivo verificable y todos los invariantes definidos conforme al Revisor v1.5.0 (§7.4 bis y §13.1 bis). Un criterio incumplido o un invariante roto impide declarar el trabajo hecho. Antes de declarar un trabajo hecho, cumplir también la Puerta del hecho del Revisor (§13, punto 1 ter) y la puerta del tipo de tarea que corresponda (Anexo A). Incorporar el contraste a la evidencia de cierre y a las tres comprobaciones en VERDE.
 - Contrastar el resultado con las fuentes y con el contexto original.
 - Comprobar que la estética no introduce afirmaciones implícitas falsas.
 - Revisar escalas, proporciones, cronologías, etiquetas, leyendas, citas, atribuciones y estados.
@@ -111,17 +113,21 @@ No se permite que esas operaciones induzcan a creer que una representación fict
 - Corregir o retirar cualquier elemento que distorsione la realidad.
 - Conservar el artefacto final, sus fuentes y el registro de revisión conforme a las reglas de custodia de WAIPL.
 
-## 6. Integración del Revisor Arquitectónico y de Procesos v1.4.0
+## 6. Integración del Revisor Arquitectónico y de Procesos v1.5.0
 
 ### 6.1 Norma rectora y fuente operativa
 
-FIEL integra el Revisor Arquitectónico y de Procesos v1.4.0 como ley canónica transversal de WAIPL. La ficha operativa íntegra y rectora es skills/revisor-arquitectonico-procesos/SKILL.md del repositorio madre wmejiasbcn-tech/Will-AI-Project-Lab. La referencia de gobernanza se encuentra en 00_SISTEMA/GOBERNANZA/REVISOR_ARQUITECTONICO_Y_DE_PROCESOS_v1.4.0_LEY.md.
+FIEL integra el Revisor Arquitectónico y de Procesos v1.5.0 como ley canónica transversal de WAIPL. La ficha operativa íntegra y rectora es skills/revisor-arquitectonico-procesos/SKILL.md del repositorio madre wmejiasbcn-tech/Will-AI-Project-Lab. La referencia de gobernanza se encuentra en 00_SISTEMA/GOBERNANZA/REVISOR_ARQUITECTONICO_Y_DE_PROCESOS_v1.5.0_LEY.md.
 
-FIEL no copia ni redefine la ficha: la incorpora por referencia normativa directa y queda sometido a sus 21 apartados numerados (1–21), además del principio rector 0, sin selección discrecional ni sustitución por este resumen operativo. Si existe diferencia entre una síntesis de FIEL y la ficha rectora, prevalece la ficha operativa canónica v1.4.0 y la jerarquía normativa WAIPL.
+FIEL no copia ni redefine la ficha: la incorpora por referencia normativa directa y queda sometido a sus 21 apartados numerados (1–21), además del principio rector 0, sin selección discrecional ni sustitución por este resumen operativo. Si existe diferencia entre una síntesis de FIEL y la ficha rectora, prevalece la ficha operativa canónica v1.5.0 y la jerarquía normativa WAIPL.
+
+El Anexo A forma parte del Revisor, obliga igual que sus apartados numerados y se aplica sin selección discrecional.
 
 ### 6.2 Aplicación íntegra
 
 El Revisor se aplica al encargo, las instrucciones, las fuentes, la selección y transformación del material, la producción, el artefacto final, la revisión, la publicación y la propia actuación del agente. Comprende, sin limitarse a ello:
+
+El Anexo A forma parte del Revisor, obliga igual que sus apartados numerados y se aplica sin selección discrecional. La enumeración del principio rector 0 y los 21 apartados numerados no limita ni excluye el Anexo A.
 
 - Principio rector de tres comprobaciones en VERDE por cada paso: VERIFICACIÓN, REVERIFICACIÓN y CONTRAVERIFICACIÓN.
 - Mandato, activación, objetivo, libertad creativa y límites de fidelidad, idioma y comunicación.
@@ -158,7 +164,7 @@ Cuando, tras agotar las vías pertinentes, disponibles, seguras y autorizadas, u
 
 La proporcionalidad ajusta la extensión del expediente, no la fidelidad ni las comprobaciones exigidas. FIEL no sustituye procedimientos especializados ni validaciones técnicas, científicas, jurídicas, de seguridad, privacidad o derechos de autor. Tampoco crea permisos, reasigna competencias ni desplaza la autoridad soberana.
 
-La versión vigente del Revisor, identificada en esta edición como v1.4.0, es la única versión operativa. Las versiones anteriores se conservan exclusivamente como trazabilidad histórica y documental. Cualquier actualización futura del Revisor requerirá su propio procedimiento de validación y canonización soberana.
+La versión vigente del Revisor, identificada en esta edición como v1.5.0, es la única versión operativa. Las versiones anteriores se conservan exclusivamente como trazabilidad histórica y documental. Cualquier actualización futura del Revisor requerirá su propio procedimiento de validación y canonización soberana.
 
 ## 7. Niveles de riesgo y control
 
@@ -207,13 +213,16 @@ FIEL se presenta a la Tríada de Gobernanza Ejecutiva: William (Soberano Human),
 - Carla aporta revisión de arquitectura, coherencia, método y aplicación operativa.
 - Ada aporta contraste independiente, verificación y observaciones.
 - La deliberación debe recoger acuerdos, discrepancias, reservas y cambios solicitados. No se presumirá unanimidad por silencio.
-- La versión v1.3.0 queda validada y canonizada por orden soberana expresa de William Mejías Navarro, registrada el 6 de diciembre de 2026 a las 21:59 en Barcelona, sin deliberación previa de Carla ni de Ada sobre esta versión. Esta decisión no atribuye a Carla ni a Ada una aprobación que no conste ni presupone unanimidad por silencio.
+- La versión v1.4.0 queda validada y canonizada por orden soberana expresa de William Mejías Navarro, de 24 de diciembre de 2026. Esta decisión no atribuye a Carla ni a Ada una aprobación que no conste ni presupone unanimidad por silencio.
 
-FIEL se subordina a los principios fundacionales del ADN WAIPL, a la Super Plantilla Maestra Canónica v3.0, a la Directiva Transversal v1.0 y a las demás normas canónicas aplicables. La Super Plantilla v3.0 contiene y desarrolla el ADN normativo del ecosistema; no se presentan como dos fuentes independientes o duplicadas. La Directiva Transversal concreta principios operativos de aplicación general. El Revisor Arquitectónico y de Procesos v1.4.0 es una ley canónica transversal autónoma: gobierna el método de verificación, revisión, ejecución y cierre de los trabajos, sin sustituir ni reescribir el contenido sustantivo de la Super Plantilla o de la Directiva. FIEL queda sometido a los tres instrumentos dentro de sus respectivas jurisdicciones. El Revisor no se absorbe en FIEL ni se declara una precedencia no establecida entre normas; ante un conflicto normativo, se aplica el apartado 19 del Revisor y se eleva a la autoridad soberana.
+FIEL se subordina a los principios fundacionales del ADN WAIPL, a la Super Plantilla Maestra Canónica v3.0, a la Directiva Transversal v1.0 y a las demás normas canónicas aplicables. La Super Plantilla v3.0 contiene y desarrolla el ADN normativo del ecosistema; no se presentan como dos fuentes independientes o duplicadas. La Directiva Transversal concreta principios operativos de aplicación general. El Revisor Arquitectónico y de Procesos v1.5.0 es una ley canónica transversal autónoma: gobierna el método de verificación, revisión, ejecución y cierre de los trabajos, sin sustituir ni reescribir el contenido sustantivo de la Super Plantilla o de la Directiva. FIEL queda sometido a los instrumentos dentro de sus respectivas jurisdicciones. El Revisor no se absorbe en FIEL ni se declara una precedencia no establecida entre normas; ante un conflicto normativo, se aplica el apartado 19 del Revisor y se eleva a la autoridad soberana. Agotamiento de vías v3.0.0 es una tercera ley canónica distinta: desarrolla §8.2 del Revisor y se aplica siempre junto a él, sin subordinación ni fusión de identidades. Las tres leyes se aplican coordinadamente.
 
 ## 11. Versionado y cambios
 
-- v1.3.0: revisión menor. Extiende a todas las categorías epistémicas la salvaguarda de la regla 4 de la sección 3 con el texto literal de Ada y refuerza la regla 9; sustituye en la cabecera «aplicando íntegramente» por «se somete a»; registra aparte el dictamen de Ada (§13.3); incorpora al §8 los estados de producción del Código Operativo v0.2, separados de los estados de publicación; y rectifica tres afirmaciones de la v1.2.0 (§14.6). Canonizada por orden soberana de William Mejías Navarro el 6 de diciembre de 2026, a las 21:59, en Barcelona.
+
+
+- v1.4.0: actualización menor canonizada por orden soberana de William Mejías Navarro el 24 de diciembre de 2026. Actualiza la integración normativa al Revisor v1.5.0; incorpora en §5.1 la Puerta de especificación verificable (§7.4 bis), en §5.3 el contraste final con objetivo e invariantes y las puertas de cierre §13.1 ter y Anexo A; actualiza §6.1, §6.2, §6.5 y las referencias operativas; mantiene la incorporación por referencia normativa directa y la fuerza vinculante del Anexo A sin duplicarlo. Incluye la atribución de inspiración LIDR del comentario definitivo #8024454553. La v1.3.0 queda como versión histórica.
+- v1.3.0: revisión menor (versión histórica). Extiende a todas las categorías epistémicas la salvaguarda de la regla 4 de la sección 3 con el texto literal de Ada y refuerza la regla 9; sustituye en la cabecera «aplicando íntegramente» por «se somete a»; registra aparte el dictamen de Ada (§13.3); incorpora al §8 los estados de producción del Código Operativo v0.2, separados de los estados de publicación; y rectifica tres afirmaciones de la v1.2.0 (§14.6). Canonizada por orden soberana de William Mejías Navarro el 6 de diciembre de 2026, a las 21:59, en Barcelona.
 - v1.2.0: actualización menor de precisión normativa y gobernanza. Incorpora la salvaguarda de DESCONOCIDO como categoría epistemológica que no cierra ni sustituye las comprobaciones; aclara la relación entre ADN WAIPL y Super Plantilla v3.0; precisa la jurisdicción transversal autónoma del Revisor v1.4.0 frente a la Super Plantilla y la Directiva; corrige la referencia cuantitativa a los 21 apartados numerados (1–21), además del principio rector 0; identifica el dictamen histórico de Carla sin inventar su hora de emisión; y actualiza la referencia a la versión vigente del Revisor. No incorpora una supuesta cadena de gobernanza de estados que no ha podido localizarse en las fuentes inspeccionadas. Canonizada por orden soberana de William Mejías Navarro el 6 de diciembre de 2026, a las 21:03, en Barcelona. Afirmaciones rectificadas en v1.3.0 (§14.6).
 - v1.1.0: revisión menor de la propuesta v1.0.0. Actualizó la integración normativa al Revisor Arquitectónico y de Procesos v1.4.0, incorporó sus tres comprobaciones obligatorias por paso, la autorrevisión y revisión externa, la inspección directa y recursiva, la contraverificación, la matriz de cobertura, el agotamiento de vías y el procedimiento SEMÁFORO ROJO. Se presentó a deliberación de la Tríada.
 - v1.0.0: propuesta inicial completa para deliberación de la Tríada.
