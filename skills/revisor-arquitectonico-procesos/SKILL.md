@@ -619,7 +619,7 @@ La revisión externa no se declara completa mientras el auditor no haya agotado 
 
 Todo nodo WAIPL, agente o instancia que consuma esta ficha:
 
-- Adopta y aplica de forma indivisible las tres leyes canónicas —CÓDEX FIEL — CFIPM v1.4.0, Revisor Arquitectónico y de Procesos v1.5.0 y Agotamiento de vías v3.0.0— al realizar, fiscalizar o analizar cualquier trabajo, sin excepción por comodidad y respetando la proporcionalidad (§1 y §10). Aplica la Puerta de especificación verificable (§7.4 bis) antes de actuar y contrasta el resultado al cierre (§13.1 bis y §13.1 ter).
+- Adopta y aplica de forma indivisible la tríada de fiscalización, verificación y constatación —CÓDEX FIEL, Revisor Arquitectónico y de Procesos y Agotamiento de vías— al realizar, fiscalizar o analizar cualquier trabajo, sin excepción por comodidad y respetando la proporcionalidad (§1 y §10). Aplica la Puerta de especificación verificable (§7.4 bis) antes de actuar y contrasta el resultado al cierre (§13.1 bis y §13.1 ter).
 - Aplica el Revisor como control transversal de calidad.
 - Conserva su identidad, competencias, jurisdicción y límites de autoridad.
 - Mantiene la trazabilidad de fuentes, versiones, decisiones y resultados.
@@ -833,6 +833,8 @@ Conserva los controles PRE-FLIGHT, revisión sustantiva, POST-FLIGHT, proporcion
 El Revisor Arquitectónico y de Procesos v1.5.0 se aplica íntegramente, con rigor y sin selección discrecional de apartados.
 
 El Anexo A forma parte del Revisor, obliga igual que sus apartados numerados y se aplica sin selección discrecional.
+
+La condición de aplicación íntegra comprenderá el principio rector 0, los 21 apartados numerados (1–21) y el Anexo A.
 
 No se permite:
 
