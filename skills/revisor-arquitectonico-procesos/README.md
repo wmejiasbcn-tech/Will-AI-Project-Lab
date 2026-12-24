@@ -1,49 +1,24 @@
 # Revisor Arquitectónico y de Procesos
 
-Documento de presentación y navegación de la skill `revisor-arquitectonico-procesos`. No sustituye su ficha operativa ni constituye un nodo WAIPL.
+Documento de navegación de la ficha operativa de una ley canónica WAIPL. La ruta `SKILL.md` es un localizador documental; la norma no es un plugin ni una capacidad opcional.
 
 | Campo | Referencia |
 |---|---|
 | Nombre | Revisor Arquitectónico y de Procesos |
-| Identificador | `revisor-arquitectonico-procesos` |
-| Versión documentada | **v1.4.0** |
-| Canon | **Ley canónica de obligado cumplimiento. Canonizada por orden soberana, 4 de diciembre de 2026, 11:15 h, Barcelona** |
-| Tipo | `knowledge` |
-| Disponibilidad declarada en la ficha | `available` |
+| Identificador técnico | `revisor-arquitectonico-procesos` |
+| Versión vigente canonizada | **v1.5.0** |
+| Canon | Ley canónica de obligado cumplimiento. Orden soberana, 24-12-2026 |
 | Ficha operativa | [SKILL.md](SKILL.md) |
-| Índice general de skills | [skills/README.md](../README.md) |
-| Ubicaciones de ley | `01_FUNDACION/REVISOR_ARQUITECTONICO_Y_DE_PROCESOS_v1.4.0_LEY.md` · `00_SISTEMA/GOBERNANZA/REVISOR_ARQUITECTONICO_Y_DE_PROCESOS_v1.4.0_LEY.md` |
-| Aplicación web | [WAIPL · Revisor arquitectónico](https://waipl-revisor-arquitectonico-332ulo.v2.appdeploy.ai/) |
+| Índice general | [skills/README.md](../README.md) |
+| Copia fundacional | `01_FUNDACION/REVISOR_ARQUITECTONICO_Y_DE_PROCESOS_v1.5.0_LEY.md` |
+| Copia de gobernanza | `00_SISTEMA/GOBERNANZA/REVISOR_ARQUITECTONICO_Y_DE_PROCESOS_v1.5.0_LEY.md` |
 
-## Canon y elevación a ley
+La v1.5.0 es la única versión operativa. Las versiones anteriores se conservan como trazabilidad histórica. Requiere VERIFICACIÓN, REVERIFICACIÓN y CONTRAVERIFICACIÓN en VERDE por cada paso; autorrevisión íntegra; agotamiento de vías y SEMÁFORO ROJO cuando concurran sus condiciones.
 
-**Ley canónica. Orden soberana de William Mejías Navarro, 4 de diciembre de 2026, a las 11:15 h, Barcelona.**
+La v1.5.0 incorpora §7.4 bis (Puerta de especificación verificable), §13.1 bis (contraste contra objetivo e invariantes), §13.1 ter (Puerta del hecho) y el Anexo A — Puertas por tipo de tarea.
 
-La versión 1.4.0 del Revisor Arquitectónico y de Procesos queda validada y canonizada por orden soberana expresa. Se eleva a la categoría de **ley de obligado cumplimiento**. Ya no es un skill que los nodos puedan elegir o aplicar de forma discrecional: es norma canónica del ecosistema WAIPL.
+**El Anexo A forma parte integrante del Revisor, obliga igual que sus apartados numerados y se aplica sin selección discrecional.**
 
-Es de obligado cumplimiento, al pie de la letra, con rigurosidad e íntegramente. No es negociable.
+El CÓDEX FIEL — CFIPM v1.4.0 integra el Revisor por referencia normativa directa y mantiene su identidad y jurisdicción propias. Agotamiento de vías v3.0.0 es una tercera ley distinta que desarrolla §8.2 y se aplica junto al Revisor.
 
-Cualquier revisión que no se haga de acuerdo con la versión 1.4.0, con rigurosidad, íntegramente y al pie de la letra, se descarta inmediatamente. Por orden soberana.
-
-La versión 1.4.0 es la única versión operativa. Las anteriores quedan prohibidas para uso operativo y se conservan únicamente como trazabilidad histórica.
-
-## Propósito
-
-Control transversal de calidad, evidencia, alcance, coherencia y ejecución para trabajos de los nodos WAIPL. Exige inspección directa y recursiva, agotamiento exhaustivo de vías, trazabilidad, contraste y contraverificación. Cada paso requiere verificación, reverificación y contraverificación en VERDE. La autorrevisión es obligatoria y no admite estados de escape. Ante una imposibilidad real, tras agotar y documentar todas las vías, activa SEMÁFORO ROJO, pausa el trabajo y lo eleva al responsable humano.
-
-## Alcance de la versión 1.4.0
-
-La v1.4.0 conserva e integra los controles de la v1.3.0 y añade como principio rector inamovible las tres comprobaciones obligatorias en VERDE (verificación, reverificación y contraverificación), prohíbe estados de escape en la autorrevisión, introduce el procedimiento SEMÁFORO ROJO de parada, preservación y escalado, diferencia autorrevisión de revisión externa, y establece el circuito de responsabilidad recíproca.
-
-## Clasificación y autoridad
-
-El Revisor es un control transversal de calidad. No crea permisos, no reasigna competencias, no sustituye a los nodos especializados y no desplaza la supervisión ni la autoridad humana. Tampoco declara por sí mismo aprobación, canonización, despliegue o autorización: la elevación a ley de la v1.4.0 es orden del Soberano.
-
-## Fuente operativa y copias de ley
-
-`SKILL.md` contiene el mandato íntegro. En caso de diferencia, prevalece la ficha operativa `SKILL.md`.
-
-Copias de la ficha como documento de ley se depositan en las carpetas de documentos fundacionales:
-
-- `01_FUNDACION/REVISOR_ARQUITECTONICO_Y_DE_PROCESOS_v1.4.0_LEY.md`
-- `00_SISTEMA/GOBERNANZA/REVISOR_ARQUITECTONICO_Y_DE_PROCESOS_v1.4.0_LEY.md`
+Acta: [Canonización de las tres leyes](../../00_SISTEMA/ACTAS/ACTA_CANONIZACION_TRES_LEYES_v1.0.0_2026-12-24.md).
