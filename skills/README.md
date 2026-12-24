@@ -13,11 +13,15 @@ Carpeta pública de skills del ecosistema Will-AI Project Lab (WAIPL).
 
 ## Índice
 
-**Ley canónica del Revisor Arquitectónico y de Procesos v1.4.0.** Por orden soberana de William Mejías Navarro, 4 de diciembre de 2026, a las 11:15 h, Barcelona, la versión 1.4.0 queda validada y canonizada y se eleva a la categoría de **ley de obligado cumplimiento**. Ya no es un skill que los nodos puedan elegir: es norma canónica del ecosistema. Es de obligado cumplimiento, al pie de la letra, con rigurosidad e íntegramente. No es negociable. Cualquier revisión que no se haga de acuerdo con la versión 1.4.0, con rigurosidad, íntegramente y al pie de la letra, se descarta inmediatamente. Por orden soberana. La versión 1.4.0 es la única operativa; las anteriores quedan prohibidas para uso operativo y se conservan como trazabilidad histórica.
+### Tres leyes canónicas transversales — 24-12-2026
 
-Copias como documento de ley en: `01_FUNDACION/REVISOR_ARQUITECTONICO_Y_DE_PROCESOS_v1.4.0_LEY.md` y `00_SISTEMA/GOBERNANZA/REVISOR_ARQUITECTONICO_Y_DE_PROCESOS_v1.4.0_LEY.md`.
+Por SÍ soberano de William Mejías Navarro, las tres normas siguientes son leyes canónicas de obligado cumplimiento, diferenciadas y coordinadas. No son plugins ni capacidades opcionales.
 
-**Ley canónica CÓDEX FIEL — CFIPM v1.3.0.** Por orden soberana de William Mejías Navarro, 6 de diciembre de 2026, a las 21:59 h, Barcelona, la versión 1.3.0 queda validada y canonizada como **ley de obligado cumplimiento**. Ya no es un skill opcional: es norma canónica del ecosistema. Principio rector: libertad creativa plena en la forma; fidelidad estricta en el contenido factual. Lleva integrado el Revisor v1.4.0, que se aplica siempre junto a FIEL y sigue siendo ley canónica independiente. Copias como documento de ley en: `01_FUNDACION/CODEX_FIEL_CFIPM_v1.3.0_LEY.md` y `00_SISTEMA/GOBERNANZA/CODEX_FIEL_CFIPM_v1.3.0_LEY.md`.
+- **Revisor Arquitectónico y de Procesos v1.5.0:** §7.4 bis, §13.1 bis, §13.1 ter y Anexo A vinculante. Ficha: [SKILL.md](revisor-arquitectonico-procesos/SKILL.md).
+- **CÓDEX FIEL — CFIPM v1.4.0:** libertad creativa plena en la forma y fidelidad estricta en el contenido factual. Ficha: [SKILL.md](codex-fiel/SKILL.md) · [página documental de Notion](https://app.notion.com/p/42ca24396a9081239c2ad22b54c430a0).
+- **Agotamiento de vías v3.0.0:** tercera ley canónica; desarrolla §8.2 del Revisor y se aplica junto a él sin subordinación ni fusión de identidades. Ficha: [SKILL.md](agotamiento-vias-revision/SKILL.md).
+
+La regla general de precedencia entre copias de GitHub, Notion y Google Drive queda reservada a una decisión soberana separada. Las versiones anteriores se preservan como histórico y no se reescriben.
 
 | Skill | Estado | Descripción breve |
 |---|---|---|
@@ -26,9 +30,9 @@ Copias como documento de ley en: `01_FUNDACION/REVISOR_ARQUITECTONICO_Y_DE_PROCE
 | [monitoreo-web](monitoreo-web/SKILL.md) | Activa | Mira páginas públicas: respuesta, tiempo, cambios y días de candado; aplica umbrales configurables. |
 | [escritura-creativa](escritura-creativa/SKILL.md) | Canonizada | Didáctica y educativa de técnicas de escritura creativa para Aether: estructura, voz, inmersión, transmedia y restricción. Canonizada por orden soberana 17-11-2026. |
 | [creative-technologist-transmedia](creative-technologist-transmedia/SKILL.md) | Ejemplar del nodo, sin canonizar | Dirección creativa y transmedia. Skill armonizada en castellano; original inglés preservado en `references/`. |
-| [revisor-arquitectonico-procesos](revisor-arquitectonico-procesos/SKILL.md) · [README](revisor-arquitectonico-procesos/README.md) | **Ley canónica · v1.4.0** | Control transversal de calidad con tres comprobaciones en VERDE (verificación, reverificación, contraverificación), autorrevisión obligatoria sin estados de escape, SEMÁFORO ROJO, inspección recursiva, agotamiento de vías, contraste y contraverificación. Elevado a ley de obligado cumplimiento por orden soberana de William Mejías Navarro, 4-12-2026, 11:15 h, Barcelona. [Aplicación web](https://waipl-revisor-arquitectonico-332ulo.v2.appdeploy.ai/). **Integra y supera v1.3.0.** |
-| [codex-fiel](codex-fiel/SKILL.md) · [README](codex-fiel/README.md) | **Ley canónica · v1.3.0** | Fidelidad e integridad en la producción multimodal: libertad creativa en la forma, fidelidad estricta en el contenido factual. Ley de obligado cumplimiento por orden soberana de William Mejías Navarro, 6-12-2026, 21:59 h, Barcelona. Lleva integrado el Revisor v1.4.0, que es ley independiente. |
-| [agotamiento-vias-revision](agotamiento-vias-revision/SKILL.md) | Activa · v2.0.0 | Desarrolla el agotamiento y la documentación de vías del §8.2 del Revisor v1.4.0 antes de activar SEMÁFORO ROJO. Refuerzo inseparable del Revisor; alineada con la v1.4.0 el 6-12-2026. |
+| [revisor-arquitectonico-procesos](revisor-arquitectonico-procesos/SKILL.md) · [README](revisor-arquitectonico-procesos/README.md) | **Ley canónica · v1.5.0** | Control transversal con tres comprobaciones en VERDE, PRE-FLIGHT/POST-FLIGHT, §7.4 bis, §13.1 bis, §13.1 ter y Anexo A vinculante. |
+| [codex-fiel](codex-fiel/SKILL.md) · [README](codex-fiel/README.md) | **Ley canónica · v1.4.0** | Fidelidad e integridad en producción multimodal. Integra por referencia el Revisor v1.5.0, ley independiente. |
+| [agotamiento-vias-revision](agotamiento-vias-revision/SKILL.md) · [README](agotamiento-vias-revision/README.md) | **Ley canónica · v3.0.0** | Tercera ley WAIPL; desarrolla §8.2 del Revisor v1.5.0 y se aplica junto a él sin subordinación. No es plugin. |
 | [co-director-waipl](co-director-waipl/SKILL.md) | Canónica | Dirección de vídeo narrativo por fases. Adaptación de Co-Director (Song et al., Google, arXiv:2604.24842, CC BY 4.0). Declarada el 19-11-2026, 17:39 h, Barcelona. No es un nodo. |
 | [optimizacion-prompts](optimizacion-prompts/SKILL.md) · [README](optimizacion-prompts/README.md) | Activa | Optimiza prompts para reducir consumo de créditos y mejorar precisión en Lovable y otros agentes. |
 | [herramientas-diseno](herramientas-diseno/SKILL.md) · [README](herramientas-diseno/README.md) | Activa | Herramientas y flujos de diseño para UI, consistencia visual, dark mode y jerarquía. |

@@ -8,8 +8,11 @@ Documentos constituyentes y principios del Lab.
 
 ## Leyes canónicas transversales
 
-- [REVISOR ARQUITECTÓNICO Y DE PROCESOS v1.4.0 — ley](REVISOR_ARQUITECTONICO_Y_DE_PROCESOS_v1.4.0_LEY.md). Ley de obligado cumplimiento, canonizada por orden soberana el 4-12-2026, 11:15 h. Ficha rectora: `skills/revisor-arquitectonico-procesos/SKILL.md`.
-- [CÓDEX FIEL — CFIPM v1.3.0 — ley](CODEX_FIEL_CFIPM_v1.3.0_LEY.md). Ley de obligado cumplimiento, canonizada por orden soberana el 6-12-2026, 21:59 h. Lleva integrado el Revisor v1.4.0, que es ley independiente. Texto canonizado en [Notion](https://app.notion.com/p/42ca24396a9081239c2ad22b54c430a0); acta en `00_SISTEMA/ACTAS/ACTA_CANONIZACION_FIEL_CFIPM_v1.3.0_2026-12-06.md`.
+- [REVISOR ARQUITECTÓNICO Y DE PROCESOS v1.5.0 — ley](REVISOR_ARQUITECTONICO_Y_DE_PROCESOS_v1.5.0_LEY.md). Ley canónica de obligado cumplimiento, canonizada por orden soberana el 24-12-2026. Incluye §7.4 bis, §13.1 bis, §13.1 ter y Anexo A vinculante. Ficha: skills/revisor-arquitectonico-procesos/SKILL.md.
+- [CÓDEX FIEL — CFIPM v1.4.0 — ley](CODEX_FIEL_CFIPM_v1.4.0_LEY.md). Ley canónica de obligado cumplimiento, canonizada por orden soberana el 24-12-2026. Integra el Revisor v1.5.0 por referencia normativa directa. Página de Notion y ficha espejo en skills/codex-fiel/SKILL.md.
+- [AGOTAMIENTO DE VÍAS v3.0.0 — ley](AGOTAMIENTO_DE_VIAS_v3.0.0_LEY.md). Tercera ley canónica de obligado cumplimiento, canonizada por orden soberana el 24-12-2026. Desarrolla §8.2 del Revisor v1.5.0 y se aplica junto a él. Ficha: skills/agotamiento-vias-revision/SKILL.md.
+
+Las versiones anteriores se conservan como trazabilidad histórica y no se reescriben.
 
 ## Inteligencia híbrida colaborativa
 
