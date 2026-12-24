@@ -1,9 +1,11 @@
+> **ESTADO: HISTÓRICO / TRAZABILIDAD — NO VIGENTE.** Sustituida el 24-12-2026 por ACTA_CANONIZACION_TRES_LEYES_v1.0.0_2026-12-24.md (CÓDEX FIEL v1.4.0) (`00_SISTEMA/ACTAS/ACTA_CANONIZACION_TRES_LEYES_v1.0.0_2026-12-24.md`). No aplicar como canon activo.
+
 # ACTA CONSTITUTIVA Y DE CANONIZACIÓN — CÓDEX FIEL CFIPM v1.2.0
 
 **Instrumento:** Códex de Fidelidad e Integridad en la Producción Multimodal (CFIPM) — FIEL  
 **Versión:** v1.2.0  
 **Naturaleza:** marco normativo transversal para fidelidad e integridad en producción multimodal WAIPL  
-**Estado:** VALIDADO Y CANONIZADO POR ORDEN SOBERANA  
+**Estado:** HISTÓRICO / TRAZABILIDAD — NO VIGENTE (sustituida el 24-12-2026 por ACTA_CANONIZACION_TRES_LEYES_v1.0.0_2026-12-24.md (CÓDEX FIEL v1.4.0))  
 **Autoridad:** William Mejías Navarro — Soberano Human  
 **Fecha:** 6 de diciembre de 2026  
 **Hora:** 21:03 (Europe/Madrid)  
