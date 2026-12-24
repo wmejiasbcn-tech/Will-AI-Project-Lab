@@ -14,31 +14,20 @@
 >
 > Formulación registrada en [waipl-graph/docs/00-adn.md](https://github.com/wmejiasbcn-tech/waipl-graph/blob/main/docs/00-adn.md). Reafirmada hoy como canónica. No es negociable. ADN es el conjunto de reglas con las que el ecosistema concibe una pieza antes de hacerla.
 
-> **Revisor Arquitectónico y de Procesos v1.4.0. Ley canónica de obligado cumplimiento. Orden soberana de William Mejías Navarro, 4 de diciembre de 2026, 11:15 h, Barcelona.**
+> **LAS TRES LEYES CANÓNICAS TRANSVERSALES DE WAIPL — 24-12-2026**
 >
-> Validado y canonizado por orden soberana expresa. Elevado a la categoría de **ley de obligado cumplimiento**. Ya no es un skill que los nodos puedan elegir o aplicar de forma discrecional: es norma canónica del ecosistema WAIPL. Es de obligado cumplimiento, al pie de la letra, con rigurosidad e íntegramente. No es negociable. Cualquier revisión que no se haga de acuerdo con la versión 1.4.0, con rigurosidad, íntegramente y al pie de la letra, se descarta inmediatamente. La versión 1.4.0 es la única operativa; las anteriores quedan prohibidas para uso operativo y se conservan como trazabilidad histórica.
+> Por SÍ soberano de William Mejías Navarro quedan canonizadas íntegramente tres leyes distintas, de obligado cumplimiento y aplicación coordinada:
 >
-> Ficha operativa: [skills/revisor-arquitectonico-procesos/SKILL.md](skills/revisor-arquitectonico-procesos/SKILL.md). Índice de skills: [skills/README.md](skills/README.md).
+> 1. **Revisor Arquitectónico y de Procesos v1.5.0** — §7.4 bis, §13.1 bis, §13.1 ter y Anexo A vinculante. Ficha: [skills/revisor-arquitectonico-procesos/SKILL.md](skills/revisor-arquitectonico-procesos/SKILL.md). Copias: [Fundación](01_FUNDACION/REVISOR_ARQUITECTONICO_Y_DE_PROCESOS_v1.5.0_LEY.md) · [Gobernanza](00_SISTEMA/GOBERNANZA/REVISOR_ARQUITECTONICO_Y_DE_PROCESOS_v1.5.0_LEY.md).
+> 2. **CÓDEX FIEL — CFIPM v1.4.0** — fidelidad e integridad en producción multimodal. Página documental de Notion: [CÓDEX FIEL v1.4.0](https://app.notion.com/p/42ca24396a9081239c2ad22b54c430a0). Ficha: [skills/codex-fiel/SKILL.md](skills/codex-fiel/SKILL.md). Copias: [Fundación](01_FUNDACION/CODEX_FIEL_CFIPM_v1.4.0_LEY.md) · [Gobernanza](00_SISTEMA/GOBERNANZA/CODEX_FIEL_CFIPM_v1.4.0_LEY.md).
+> 3. **Agotamiento de vías v3.0.0** — tercera ley canónica; desarrolla §8.2 del Revisor y se aplica junto a él sin subordinación ni fusión de identidades. Ficha: [skills/agotamiento-vias-revision/SKILL.md](skills/agotamiento-vias-revision/SKILL.md). Copias: [Fundación](01_FUNDACION/AGOTAMIENTO_DE_VIAS_v3.0.0_LEY.md) · [Gobernanza](00_SISTEMA/GOBERNANZA/AGOTAMIENTO_DE_VIAS_v3.0.0_LEY.md).
 >
-> Copias como documento de ley en las carpetas de documentos fundacionales:
-> - [01_FUNDACION/REVISOR_ARQUITECTONICO_Y_DE_PROCESOS_v1.4.0_LEY.md](01_FUNDACION/REVISOR_ARQUITECTONICO_Y_DE_PROCESOS_v1.4.0_LEY.md)
-> - [00_SISTEMA/GOBERNANZA/REVISOR_ARQUITECTONICO_Y_DE_PROCESOS_v1.4.0_LEY.md](00_SISTEMA/GOBERNANZA/REVISOR_ARQUITECTONICO_Y_DE_PROCESOS_v1.4.0_LEY.md)
-
-## CÓDEX FIEL — CFIPM v1.3.0
-
-> **Ley canónica de fidelidad e integridad en producción multimodal, de obligado cumplimiento por orden soberana.** Validada y canonizada por orden soberana de William Mejías Navarro el 6 de diciembre de 2026, a las 21:59, en Barcelona (v1.3.0, que sustituye a la v1.2.0 de las 21:03).
+> Ninguna se registra como plugin ni como norma opcional. Las versiones anteriores se conservan íntegramente como histórico.
 >
-> Documento vigente: [CÓDEX FIEL — CFIPM v1.3.0 en Notion](https://app.notion.com/p/42ca24396a9081239c2ad22b54c430a0).
+> **Reserva soberana:** la regla general de precedencia entre copias GitHub, Notion y Google Drive queda reservada a una decisión soberana separada y no bloquea la entrada en vigor de estas tres leyes.
 >
-> Copias de ley: [skills/codex-fiel/SKILL.md](skills/codex-fiel/SKILL.md) · [01_FUNDACION/CODEX_FIEL_CFIPM_v1.3.0_LEY.md](01_FUNDACION/CODEX_FIEL_CFIPM_v1.3.0_LEY.md) · [00_SISTEMA/GOBERNANZA/CODEX_FIEL_CFIPM_v1.3.0_LEY.md](00_SISTEMA/GOBERNANZA/CODEX_FIEL_CFIPM_v1.3.0_LEY.md).
+> Acta: [canonización de las tres leyes](00_SISTEMA/ACTAS/ACTA_CANONIZACION_TRES_LEYES_v1.0.0_2026-12-24.md).
 >
-> Acta de rectificación y canonización v1.3.0: [00_SISTEMA/ACTAS/ACTA_CANONIZACION_FIEL_CFIPM_v1.3.0_2026-12-06.md](00_SISTEMA/ACTAS/ACTA_CANONIZACION_FIEL_CFIPM_v1.3.0_2026-12-06.md).
->
-> Acta constitutiva v1.2.0 (histórica): [00_SISTEMA/ACTAS/ACTA_CONSTITUTIVA_FIEL_CFIPM_v1.2.0_2026-12-06.md](00_SISTEMA/ACTAS/ACTA_CONSTITUTIVA_FIEL_CFIPM_v1.2.0_2026-12-06.md).
->
-> FIEL mantiene identidad y finalidad propias. Lleva integrado el Revisor Arquitectónico y de Procesos v1.4.0, que se aplica siempre junto a FIEL y conserva su autonomía y jurisdicción como ley canónica transversal independiente.
-
----
 
 ## 🗺️ Mapa del Ecosistema
 
