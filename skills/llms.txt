@@ -1,0 +1,70 @@
+# Skills WAIPL — Will-AI-Project-Lab/skills/
+
+> Índice en texto plano para lectura directa por nodos y modelos de lenguaje.
+> Piloto de 14 días en skills/ (2026-12-24 → 2027-01-07), coste 0 €, alcance: Exclusivamente Will-AI-Project-Lab/skills/.
+> Generado automáticamente por skills/scripts/build_skills_index.py. No editar a mano.
+> Catálogo estructurado: skills/INDEX.json · Índice general: skills/README.md
+
+Leyes canónicas aplicables: CÓDEX FIEL — CFIPM v1.4.0; Revisor Arquitectónico y de Procesos v1.5.0; Agotamiento de vías v3.0.0.
+
+Total de skills: 18
+
+## Skills
+
+- [agotamiento-vias-revision](https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/agotamiento-vias-revision/SKILL.md): LEY CANÓNICA — AGOTAMIENTO DE VÍAS v3.0.0 · v3.0.0 · Ley canónica · v3.0.0
+  - Propósito: Obliga a agotar y documentar todas las vías pertinentes, seguras y autorizadas, incluidas las improbables, antes de activar SEMÁFORO ROJO o declarar ausente un dato. Desarrolla el §8.2 del Revisor Arquitectónico y de Procesos v1.5.0 y se aplica siempre junto a él: en toda revisión, toda autorrevisión, toda falta de acceso y antes de elevar nada al Soberano.
+  - README: https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/agotamiento-vias-revision/README.md
+- [alertas-automaticas](https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/alertas-automaticas/SKILL.md): Alertas automáticas · sin versión declarada · Activa
+  - Propósito: Arma alertas con hora de España, avisos previos y texto listo para el calendario y para Sentinel. Usar cuando William pida un recordatorio, una ventana de trabajo o que algo no se pase de hora.
+- [auditoria-codigo](https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/auditoria-codigo/SKILL.md): Auditoría de Código — Evidencia y trazabilidad · sin versión declarada · Activa
+  - Propósito: Herramientas y flujos de auditoría de código: revisión de cambios, detección de imprecisiones, trazabilidad de estados (IMPLEMENTADO/VALIDADO/PUBLICADO) y separación de evidencia. Úsala ante auditar código, revisar commit, verificar fidelidad de implementación o contrastar repositorio vs. bundle.
+  - Cuándo se usa / alcance: Activar ante revisión de commits, contraste repositorio vs. bundle o verificación de fidelidad de implementación.
+  - README: https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/auditoria-codigo/README.md
+- [co-director-waipl](https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/co-director-waipl/SKILL.md): Co-Director WAIPL — dirección de vídeo por búsqueda creativa · sin versión declarada · Canónica
+  - Propósito: Skill canónica del WAIPL para dirigir un vídeo narrativo por fases: estrategia, modo de relato y look, luego guion, fotogramas clave, clips, audio, montaje y una nota separada por eje. Usar al pedir Co-Director, rodar un corto del ecosistema, storyboard multiplano, dirección creativa de vídeo, bucle de mejora del relato, o adaptar el flujo de Song et al. Activar solo con encargo de vídeo o de dirección de ese flujo. No es un nodo. Canónica desde el 19 de noviembre de 2026, 17:39 h, Barcelona.
+  - Cuándo se usa / alcance: Skill de procedimiento para dirigir un vídeo con relato coherente
+  - README: https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/co-director-waipl/README.md
+- [codex-fiel](https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/codex-fiel/SKILL.md): CÓDEX FIEL — CFIPM v1.4.0 · Ley canónica · v1.4.0 · Ley canónica · v1.4.0
+  - Propósito: CÓDEX FIEL (CFIPM) v1.4.0, ley canónica de obligado cumplimiento de WAIPL por orden soberana: libertad creativa plena en la forma y fidelidad estricta en el contenido factual. Aplicar en toda producción, adaptación o publicación multimodal (imagen, vídeo, sonido, voz, diagramas, narrativa, documentos, presentaciones, interfaces) humana, asistida o generada por IA. Lleva integrado el Revisor Arquitectónico y de Procesos v1.5.0, que es ley independiente.
+  - README: https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/codex-fiel/README.md
+- [creative-technologist-transmedia](https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/creative-technologist-transmedia/SKILL.md): Creative Technologist Transmedia · sin versión declarada · Ejemplar del nodo, sin canonizar
+  - Propósito: Actívala cuando Will-AI Project Lab necesite dirección creativa, conceptos inmersivos o transmedia, narrativas visuales, experiencias de alta resolución, visualización de datos o materiales institucionales y promocionales. Se activa ante peticiones como «actúa como director creativo», «dirige este proyecto inmersivo», «desarrolla una experiencia 8K electropunk» o «visualiza estos datos con estética vanguardista», así como ante cualquier encargo que requiera integrar estrategia, arte y tecnología.
+- [escritura-creativa](https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/escritura-creativa/SKILL.md): Escritura Creativa — Didáctica y Educativa · sin versión declarada · Canonizada
+  - Propósito: Skill didáctica y educativa de técnicas de escritura creativa para Aether. Usar al explorar, enseñar, practicar o aplicar técnicas narrativas, de voz, sensoriales, inmersivas, de restricción o transmedia. Responder siempre con estructura pedagógica, ejemplos concretos y distinción de capas. Activar ante escritura creativa, técnicas narrativas, relato, ficción, voz, inmersión o experimentación formal.
+- [fondo-oscuro-canonico](https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/fondo-oscuro-canonico/SKILL.md): Fondo oscuro canónico WAIPL · sin versión declarada · Activa
+  - Propósito: Orden permanente de William (09-11-2026, in aeternum) — ningún documento que él deba leer puede tener fondo blanco. Estándar #121212 hasta el borde, método Chromium/Playwright o WeasyPrint. Usar al generar PDF, HTML o cualquier informe para lectura de William.
+- [herramientas-diseno](https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/herramientas-diseno/SKILL.md): Herramientas de Diseño — Consistencia y claridad visual · sin versión declarada · Activa
+  - Propósito: Herramientas y flujos de diseño para UI, consistencia visual, dark mode, jerarquía y prompts de imagen. Úsala ante diseño de interfaz, dark mode, estilo visual, componentes del Aula, prompt de imagen, o mejorar la apariencia de una pantalla.
+  - Cuándo se usa / alcance: Activar ante diseño de interfaz, dark mode o componentes del Aula.
+  - README: https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/herramientas-diseno/README.md
+- [herramientas-edicion-video-gratuito](https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/herramientas-edicion-video-gratuito/SKILL.md): Herramientas de edición de vídeo gratuito · sin versión declarada · Activa
+  - Propósito: Herramientas gratuitas de edición de vídeo y cuál usar en cada caso. La de ejecución es FFmpeg, libre y sin marca de agua. Úsala ante editar vídeo gratis, programa de montaje gratuito, FFmpeg, o elegir editor sin pago.
+  - Cuándo se usa / alcance: Activar ante un encargo de edición de vídeo cuando no se ha fijado el programa, o antes de tocar un archivo.
+  - README: https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/herramientas-edicion-video-gratuito/README.md
+- [herramientas-sincronizacion-voz](https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/herramientas-sincronizacion-voz/SKILL.md): Herramientas de Sincronización de Voz — Checklist operativo · sin versión declarada · Activa
+  - Propósito: Herramientas y checklist de sincronización de voz: medición de duración, verificación de uniones, control de voz sintética y registro de limitaciones. Úsala ante herramientas de sincronización, checklist de audio, revisar uniones o auditar continuidad de voz en vídeo.
+  - Cuándo se usa / alcance: Activar ante revisión post-edición de vídeo o auditoría de continuidad acústica.
+  - README: https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/herramientas-sincronizacion-voz/README.md
+- [interpolacion-voz](https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/interpolacion-voz/SKILL.md): Interpolación de Voz — Transiciones suaves · sin versión declarada · Activa
+  - Propósito: Técnicas de interpolación de voz para suavizar transiciones entre locución original y fragmentos sintéticos, control de crossfade y normalización de timbre. Úsala ante interpolar voz, suavizar unión, crossfade de audio, transición voz sintética o continuidad de timbre.
+  - Cuándo se usa / alcance: Activar ante necesidad de suavizar transiciones de voz o continuidad de timbre.
+  - README: https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/interpolacion-voz/README.md
+- [monitoreo-web](https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/monitoreo-web/SKILL.md): Monitoreo web · sin versión declarada · Activa
+  - Propósito: Comprueba páginas públicas —si responden, cuánto tardan, si cambiaron y cuántos días le quedan al candado— y deja un informe de fondo oscuro. Usar para la vigilancia de waipl.dev y de cualquier dirección que William añada.
+- [optimizacion-prompts](https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/optimizacion-prompts/SKILL.md): Optimización de Prompts — Menos créditos, más precisión · sin versión declarada · Activa
+  - Propósito: Optimiza prompts para reducir consumo de créditos y mejorar precisión en Lovable, Claude, Grok y otros agentes. Úsala ante optimizar prompt, reducir créditos, prompt para Lovable, batch de cambios, prompt de construcción, o mejorar instrucciones al agente.
+  - Cuándo se usa / alcance: Activar ante solicitudes de optimización de prompts, reducción de créditos o agrupación de cambios.
+  - README: https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/optimizacion-prompts/README.md
+- [revisor-arquitectonico-procesos](https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/revisor-arquitectonico-procesos/SKILL.md): REVISOR ARQUITECTÓNICO Y DE PROCESOS v1.5.0 · v1.5.0 · Ley canónica · v1.5.0
+  - Propósito: Control transversal de calidad, evidencia, alcance, coherencia y ejecución para trabajos de los nodos WAIPL. Exige inspección directa y recursiva, agotamiento exhaustivo de vías, trazabilidad, contraste y contraverificación. Cada paso requiere verificación, reverificación y contraverificación en VERDE. La autorrevisión es obligatoria y no admite estados de escape. Ante una imposibilidad real, tras agotar y documentar todas las vías, activa SEMÁFORO ROJO, pausa el trabajo y lo eleva al responsable humano.
+  - README: https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/revisor-arquitectonico-procesos/README.md
+- [sincronizacion-voz](https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/sincronizacion-voz/SKILL.md): Sincronización de Voz — Continuidad y control · sin versión declarada · Activa
+  - Propósito: Técnicas de sincronización de voz, alineación labial, continuidad acústica y control de duración en edición de vídeo y locución. Úsala ante sincronizar voz, lip-sync, continuidad de audio, fragmentos con voz sintética, duración del vídeo o revisión acústica.
+  - Cuándo se usa / alcance: Activar ante inserción de fragmentos con voz sintética, problemas de continuidad o revisión de duración.
+  - README: https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/sincronizacion-voz/README.md
+- [superposicion-logos](https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/superposicion-logos/SKILL.md): Superposición de logos — Tapar la marca, no retocar el vídeo · sin versión declarada · Activa
+  - Propósito: Técnica para colocar un logo encima de una marca de agua, al tamaño justo y durante todo el vídeo, sin redibujar el logo ni retocar el resto. Úsala ante superponer logo, tapar marca de agua, blasón sobre HeyGen, overlay de emblema o cubrir un sello.
+  - Cuándo se usa / alcance: Activar ante una orden de tapar una marca con un logo o un blasón ya existente.
+  - README: https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/superposicion-logos/README.md
+- [voice-creator-waipl](https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/voice-creator-waipl/SKILL.md): Voice Creator WAIPL — Corte por IA y carta de presentación · sin versión declarada · Ejemplar del nodo, sin canonizar
+  - Propósito: Skill propia de Aether para Voice Creator Pro y Corte por IA en el WAIPL. Usar al pedir voz, locucion, limpieza de audio o video, tutorial vocal, audiolibro, podcast, carta de presentacion del ecosistema, o al incorporar la guia de Nova.

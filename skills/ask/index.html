@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Pregúntale a tu carpeta — Piloto 14 días (skills/ WAIPL)</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #121212; color: #E8E8E8; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.5; min-height: 100vh; }
+  header, main, footer { max-width: 980px; margin: 0 auto; padding: 16px 20px; }
+  h1 { font-size: 1.5rem; margin: 8px 0 4px; color: #F2F2F2; }
+  .sub { color: #B8B8B8; margin: 0 0 12px; }
+  .meta { color: #B8B8B8; font-size: 0.92rem; }
+  a { color: #8AB4F8; }
+  a:focus, input:focus, select:focus, button:focus { outline: 2px solid #8AB4F8; outline-offset: 2px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0; }
+  input[type="search"], select { background: #1E1E1E; color: #F2F2F2; border: 1px solid #3A3A3A; border-radius: 8px; padding: 10px 12px; font-size: 1rem; }
+  input[type="search"] { flex: 1 1 280px; }
+  input::placeholder { color: #9A9A9A; }
+  .aviso { background: #1E1E1E; border-left: 4px solid #E0B15A; padding: 10px 14px; border-radius: 6px; margin: 12px 0; color: #F2F2F2; }
+  .error { border-left-color: #E57373; }
+  .count { color: #B8B8B8; margin: 6px 0 12px; }
+  ul.skills { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+  li.card { background: #1A1A1A; border: 1px solid #2E2E2E; border-radius: 10px; padding: 14px 16px; }
+  .card h2 { font-size: 1.1rem; margin: 0 0 6px; color: #F2F2F2; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+  .tag { background: #262626; color: #DCDCDC; border: 1px solid #3A3A3A; border-radius: 999px; padding: 2px 10px; font-size: 0.82rem; }
+  .tag.ley { border-color: #8AB4F8; color: #BBD3FB; }
+  .purpose { margin: 4px 0; }
+  .scope { margin: 4px 0; color: #C8C8C8; }
+  .links { margin-top: 8px; display: flex; gap: 14px; flex-wrap: wrap; }
+  footer { color: #9A9A9A; font-size: 0.85rem; border-top: 1px solid #2E2E2E; margin-top: 20px; }
+  code { background: #262626; padding: 1px 5px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Pregúntale a tu carpeta — Piloto 14 días (<code>skills/</code> WAIPL)</h1>
+  <p class="sub">Catálogo de las skills del repositorio madre Will-AI-Project-Lab, carpeta <code>skills/</code>.</p>
+  <p class="meta" id="meta">Piloto de 14 días · 24-12-2026 → 07-01-2027 · coste 0 €</p>
+</header>
+<main>
+  <div id="aviso" class="aviso" hidden></div>
+  <div class="controls">
+    <input type="search" id="q" placeholder="Buscar por palabra clave, nombre o versión…" aria-label="Buscar skills" autocomplete="off">
+    <select id="estado" aria-label="Filtrar por estado"><option value="">Todos los estados</option></select>
+  </div>
+  <p class="count" id="count" aria-live="polite"></p>
+  <ul class="skills" id="lista"></ul>
+</main>
+<footer>
+  Índices generados automáticamente: <a href="../INDEX.json">INDEX.json</a> · <a href="../llms.txt">llms.txt</a> · <a href="../README.md">índice general</a>.
+  Leyes aplicables: CÓDEX FIEL v1.4.0 · Revisor Arquitectónico y de Procesos v1.5.0 · Agotamiento de vías v3.0.0.
+</footer>
+<script>
+(function () {
+  "use strict";
+  var REPO_BLOB = "https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/";
+  var RAW = "https://raw.githubusercontent.com/wmejiasbcn-tech/Will-AI-Project-Lab/main/skills/INDEX.json";
+  var datos = null;
+  var q = document.getElementById("q");
+  var estado = document.getElementById("estado");
+  var lista = document.getElementById("lista");
+  var count = document.getElementById("count");
+  var aviso = document.getElementById("aviso");
+
+  function mostrarAviso(texto, esError) {
+    aviso.textContent = texto;
+    aviso.hidden = false;
+    if (esError) { aviso.classList.add("error"); }
+  }
+
+  function normaliza(s) {
+    return String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  }
+
+  function el(tag, cls, texto) {
+    var e = document.createElement(tag);
+    if (cls) { e.className = cls; }
+    if (texto !== undefined) { e.textContent = texto; }
+    return e;
+  }
+
+  function enlace(texto, href) {
+    var a = el("a", "", texto);
+    a.href = href;
+    a.target = "_blank";
+    a.rel = "noopener";
+    return a;
+  }
+
+  function pinta() {
+    var terminos = normaliza(q.value).split(/\s+/).filter(Boolean);
+    var filtroEstado = estado.value;
+    lista.textContent = "";
+    var visibles = datos.skills.filter(function (s) {
+      if (filtroEstado && s.status !== filtroEstado) { return false; }
+      var heno = normaliza([s.slug, s.name, s.title, s.version, s.version ? "v" + s.version : "", s.purpose, s.scope, s.status].join(" "));
+      return terminos.every(function (t) { return heno.indexOf(t) !== -1; });
+    });
+    visibles.forEach(function (s) {
+      var li = el("li", "card");
+      li.appendChild(el("h2", "", s.title || s.slug));
+      var tags = el("div", "tags");
+      tags.appendChild(el("span", "tag", s.slug));
+      tags.appendChild(el("span", "tag", s.version ? "v" + s.version : "sin versión declarada"));
+      if (s.status) {
+        tags.appendChild(el("span", /ley can|canonizada/i.test(s.status) ? "tag ley" : "tag", s.status));
+      }
+      li.appendChild(tags);
+      if (s.purpose) { li.appendChild(el("p", "purpose", s.purpose)); }
+      if (s.scope) { li.appendChild(el("p", "scope", "Cuándo se usa / alcance: " + s.scope)); }
+      var links = el("div", "links");
+      links.appendChild(enlace("Abrir SKILL.md", s.url_skill_md || REPO_BLOB + s.skill_md));
+      if (s.readme_md) { links.appendChild(enlace("Abrir README.md", s.url_readme_md || REPO_BLOB + s.readme_md)); }
+      li.appendChild(links);
+      lista.appendChild(li);
+    });
+    count.textContent = visibles.length + " de " + datos.skills.length + " skills";
+  }
+
+  function iniciar(d) {
+    datos = d;
+    if (d.piloto) {
+      document.getElementById("meta").textContent = d.piloto.nombre + " · " + d.piloto.inicio + " → " + d.piloto.fin + " · coste " + d.piloto.coste + " · alcance: " + d.piloto.alcance;
+    }
+    var estados = [];
+    d.skills.forEach(function (s) { if (s.status && estados.indexOf(s.status) === -1) { estados.push(s.status); } });
+    estados.sort().forEach(function (e) {
+      var o = el("option", "", e);
+      o.value = e;
+      estado.appendChild(o);
+    });
+    q.addEventListener("input", pinta);
+    estado.addEventListener("change", pinta);
+    pinta();
+  }
+
+  function cargar(url) {
+    return fetch(url, { cache: "no-store" }).then(function (r) {
+      if (!r.ok) { throw new Error("HTTP " + r.status); }
+      return r.json();
+    });
+  }
+
+  if (location.protocol === "file:") {
+    mostrarAviso("Esta página se ha abierto como archivo local (file://) y el navegador no deja leer INDEX.json desde el disco. Ábrela desde GitHub o descárgala y sírvela con un servidor local. Mientras tanto, puedes consultar el índice en GitHub.", false);
+    aviso.appendChild(document.createTextNode(" "));
+    aviso.appendChild(enlace("Ver INDEX.json en GitHub", REPO_BLOB + "skills/INDEX.json"));
+    cargar(RAW).then(iniciar).catch(function () {
+      count.textContent = "";
+    });
+    return;
+  }
+
+  cargar("../INDEX.json").then(iniciar).catch(function () {
+    cargar(RAW).then(iniciar).catch(function () {
+      mostrarAviso("No se pudo cargar INDEX.json. Comprueba la conexión o abre el índice directamente en GitHub.", true);
+      aviso.appendChild(document.createTextNode(" "));
+      aviso.appendChild(enlace("Ver INDEX.json en GitHub", REPO_BLOB + "skills/INDEX.json"));
+    });
+  });
+})();
+</script>
+</body>
+</html>
