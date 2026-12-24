@@ -834,6 +834,8 @@ El Revisor Arquitectónico y de Procesos v1.5.0 se aplica íntegramente, con rig
 
 El Anexo A forma parte del Revisor, obliga igual que sus apartados numerados y se aplica sin selección discrecional.
 
+La condición de aplicación íntegra comprenderá el principio rector 0, los 21 apartados numerados (1–21) y el Anexo A.
+
 No se permite:
 
 - Aplicar solo las partes que resulten cómodas.
