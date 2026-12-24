@@ -3,14 +3,14 @@ name: revisor-arquitectonico-procesos
 description: "Control transversal de calidad, evidencia, alcance, coherencia y ejecución para trabajos de los nodos WAIPL. Exige inspección directa y recursiva, agotamiento exhaustivo de vías, trazabilidad, contraste y contraverificación. Cada paso requiere verificación, reverificación y contraverificación en VERDE. La autorrevisión es obligatoria y no admite estados de escape. Ante una imposibilidad real, tras agotar y documentar todas las vías, activa SEMÁFORO ROJO, pausa el trabajo y lo eleva al responsable humano."
 type: knowledge
 lifecycle: available
-version: 1.4.0
+version: 1.5.0
 ---
 
-# REVISOR ARQUITECTÓNICO Y DE PROCESOS v1.4.0
+# REVISOR ARQUITECTÓNICO Y DE PROCESOS v1.5.0
 
-Validado y canonizado por orden soberana. En Barcelona, a los 4 días del mes de diciembre de 2026, a las 11:15h.
+Validado y canonizado por orden soberana. En Barcelona, a 24 de diciembre de 2026.
 
-Esta nueva versión 1.4.0 no solo sirve de actualización de la antigua y ya en desuso v1.3.0, sino que la actual v1.4.0 también se eleva a la categoría de ley canónica, de obligado cumplimiento por orden soberana.
+Esta nueva versión 1.4.0 no solo sirve de actualización de la antigua y ya en desuso v1.3.0, sino que la actual v1.5.0 también se eleva a la categoría de ley canónica, de obligado cumplimiento por orden soberana.
 
 ## Identidad, procedencia y régimen de aplicación
 
@@ -333,6 +333,22 @@ Antes de actuar o formular una conclusión:
 2. Fuentes: identifica las fuentes primarias y secundarias necesarias y consulta directamente el contenido real de cada fuente pertinente.
 3. Objetivo: identifica qué resultado concreto pidió el usuario. No amplíes el encargo ni sustituyas su intención.
 4. Alcance: fija inclusiones, exclusiones, entregables y límites expresos.
+
+**4 bis. Puerta de especificación verificable.** Antes de iniciar, fiscalizar o analizar sustantivamente cualquier trabajo, el nodo identificará y registrará, de forma proporcionada a su naturaleza y complejidad:
+
+1. **Objetivo verificable:** un criterio observable que permita decidir, con evidencia, si el resultado solicitado se ha alcanzado.
+2. **Invariantes:** los elementos que deben permanecer funcionando, intactos o prohibidos durante y después del trabajo, distinguiéndolos de los aspectos sujetos a libertad creativa o de ejecución.
+3. **Contexto inteligible:** los términos, nombres, antecedentes, decisiones y dependencias necesarios estarán definidos o enlazados a sus fuentes canónicas, de modo que un nodo o colaborador nuevo pueda comprender el encargo sin adivinar.
+
+El registro se realiza antes de la actuación sustantiva, en un lugar visible para quien hizo el encargo, cita literalmente la orden recibida y especifica qué se pidió y qué no. Un «sí» sin contenido verificable equivale a un «no». Precisar la especificación no autoriza a sustituir el encargo: ninguna reformulación puede reducir, ampliar ni cambiar la orden. Una vez fijados el criterio y los invariantes, solo el Soberano, o quien hizo el encargo dentro de su autoridad, puede modificarlos; el cambio se registra junto al texto anterior. Una puerta redactada o retocada después de obtener el resultado no es válida.
+
+Los invariantes incluyen, como mínimo, las condiciones expresas de la orden, el canon aplicable y los fallos ya registrados que afecten a ese tipo de trabajo. La lectura del contexto y de las fuentes necesaria para completar la puerta se realiza antes de la actuación sustantiva, también en revisiones y análisis.
+
+Solo queda eximida del registro escrito la interacción trivial: la que no produce ni modifica nada, no ejecuta ninguna acción y no afirma nada de lo que dependa una decisión. En caso de duda, no es trivial. Las comprobaciones no se eximen nunca.
+
+Si falta alguno de los elementos, no se inicia la actuación sustantiva dependiente: se consulta el contexto, se precisa sin sustituir el encargo y se agotan las vías pertinentes (§8.2). Si, tras ese agotamiento documentado, persiste una imposibilidad real que impide completar alguna de las tres comprobaciones en VERDE, se activa SEMÁFORO ROJO conforme a §8.1–§8.5. Las decisiones estrictamente soberanas se elevan a William; las búsquedas y comprobaciones que el nodo pueda realizar dentro de su autorización no se trasladan al Soberano.
+
+Al cerrar, el resultado se contrasta con evidencia contra el objetivo verificable y contra todos los invariantes declarados. Un criterio incumplido o un invariante roto impide declarar el trabajo hecho. Ese contraste se registra como evidencia de las tres comprobaciones en VERDE (§0) y del POST-FLIGHT (§11).
 5. Autoridad: comprueba si la acción está autorizada. Una autorización se interpreta por su alcance literal.
 6. Jurisdicción: determina si se trata de autorrevisión o revisión externa.
 7. Evidencia: identifica qué afirmaciones requieren respaldo y qué fuente puede demostrar cada una.
@@ -555,6 +571,27 @@ En revisión externa, el auditor tampoco puede cerrar el dictamen aceptando sin 
 Un trabajo propio solo puede entregarse cuando:
 
 1. El alcance está definido y se ha respetado.
+1 bis. Se ha superado la Puerta de especificación verificable (§7.4 bis) antes de la actuación sustantiva y el resultado final se ha contrastado con evidencia contra el objetivo verificable y contra todos los invariantes declarados. Un criterio incumplido o un invariante roto impide declarar el trabajo hecho. El contraste forma parte de la evidencia de las tres comprobaciones en VERDE (§0) y del POST-FLIGHT (§11).
+
+1 ter. Puerta del hecho. Un trabajo solo se declara «hecho», «adjunto», «verificado», «limpio» o equivalente cuando se cumplen, además de los puntos anteriores, estas condiciones:
+
+1. **Encargo cumplido:** el resultado corresponde al encargo literal registrado en §7.4 bis: qué se pidió y qué no, sin añadidos no declarados.
+
+2. **Audiencia y contexto:** se ha tenido en cuenta para quién es el trabajo y qué sabe esa audiencia.
+
+3. **Evidencia de la palabra:** cada afirmación de cierre lleva enlazada su prueba, visible para quien recibe el trabajo, y el nodo la reabre y contraverifica antes de afirmar. La prueba no expone datos personales, credenciales ni material privado; si no puede mostrarse, se declara por qué y cómo puede comprobarse.
+
+Si falta la prueba, no se dice «hecho». «Preparado» o «pendiente» solo describen un estado real ajeno al nodo, e indican qué falta, por qué no depende de él, qué vías se agotaron y quién puede resolverlo. Nunca sustituyen una comprobación que el nodo puede hacer, no permiten entregar el trabajo como terminado ni cierran la autorrevisión (§0.2). Si una comprobación exigible es imposible, se activa SEMÁFORO ROJO (§8).
+
+4. **Nombres y formulaciones canónicas:** los nombres se comprueban letra a letra contra su forma canónica, y la frase fundacional «Sin vosotras no hay nosotros.», cuando se cite o corresponda incluirla, se mantiene intacta.
+
+5. **Lo no hecho, declarado:** huecos, límites y lo que falta se declaran, sin rellenar con inferencia. Si algo no se encontró, solo se afirma tras agotar las vías y explicar dónde se buscó (§8).
+
+6. **Siguiente paso con dueño:** se indica quién hace qué después y qué decisión, si alguna, corresponde a William.
+
+7. **Puerta del tipo de tarea:** se cumple la puerta que corresponda del Anexo A.
+
+Solo queda eximido del registro escrito de esta puerta lo que §7.4 bis define como interacción trivial. En caso de duda, no es trivial. Las comprobaciones no se eximen nunca (§1 y §10).
 2. Todas las fuentes pertinentes están inspeccionadas en el nivel que les corresponde.
 3. Los directorios pertinentes se han recorrido recursivamente y los archivos relevantes tienen inspección de contenido acreditada.
 4. Los enlaces, referencias y dependencias pertinentes se han abierto y examinado hasta cerrar su cadena relevante.
@@ -582,6 +619,7 @@ La revisión externa no se declara completa mientras el auditor no haya agotado 
 
 Todo nodo WAIPL, agente o instancia que consuma esta ficha:
 
+- Adopta y aplica de forma indivisible la tríada de fiscalización, verificación y constatación —CÓDEX FIEL, Revisor Arquitectónico y de Procesos y Agotamiento de vías— al realizar, fiscalizar o analizar cualquier trabajo, sin excepción por comodidad y respetando la proporcionalidad (§1 y §10). Aplica la Puerta de especificación verificable (§7.4 bis) antes de actuar y contrasta el resultado al cierre (§13.1 bis y §13.1 ter).
 - Aplica el Revisor como control transversal de calidad.
 - Conserva su identidad, competencias, jurisdicción y límites de autoridad.
 - Mantiene la trazabilidad de fuentes, versiones, decisiones y resultados.
@@ -752,7 +790,16 @@ El SEMÁFORO ROJO no es una decisión de aprobación o rechazo del trabajo. Es l
 
 ## 20. Control de versiones
 
-### v1.4.0 — Actualización propuesta (canonizada)
+### v1.5.0 — Canonizada por orden soberana, 24-12-2026
+
+- Incorpora la Puerta de especificación verificable (§7.4 bis), su condición de cierre (§13.1 bis), la Puerta del hecho (§13.1 ter) y el Anexo A — Puertas por tipo de tarea.
+- Integra la Definición de hecho v1 (14-12-2026) dentro del Revisor, no como cuarta ley ni como plantilla flotante.
+- Incorpora A1–A6, D1–D5 y E1–E4, incluida la restitución de los fragmentos omitidos del original y la referencia cruzada «qué se pidió y qué no».
+- El Anexo A forma parte integrante y vinculante del Revisor; obliga igual que sus apartados numerados y se aplica sin selección discrecional.
+- Actualiza las referencias operativas a v1.5.0. La v1.4.0 y las anteriores se conservan únicamente como trazabilidad histórica.
+- > Inspiración: las tres preguntas proceden del correo de Álvaro Moya (LIDR, lidr.co), «Del ticket al PR: qué construyes en Agentic Engineer», 21-12-2026. La redacción, las condiciones y la integración normativa son propias de WAIPL.  LIDR se cita como fuente de inspiración, no como autoridad normativa ni como autor de la puerta.
+
+### v1.4.0 — Versión histórica (canonizada)
 
 - Incorpora como principio rector inamovible las tres comprobaciones obligatorias: verificación, reverificación y contraverificación.
 - Establece que cada paso debe tener las tres comprobaciones en VERDE antes de avanzar.
@@ -783,7 +830,9 @@ Conserva los controles PRE-FLIGHT, revisión sustantiva, POST-FLIGHT, proporcion
 
 ## 21. Condición de aplicación íntegra
 
-El Revisor Arquitectónico y de Procesos v1.4.0 se aplica íntegramente, con rigor y sin selección discrecional de apartados.
+El Revisor Arquitectónico y de Procesos v1.5.0 se aplica íntegramente, con rigor y sin selección discrecional de apartados.
+
+El Anexo A forma parte del Revisor, obliga igual que sus apartados numerados y se aplica sin selección discrecional.
 
 No se permite:
 
@@ -807,7 +856,32 @@ Ningún paso avanza sin tres VERDES. Ninguna imposibilidad se acepta sin agotar 
 
 ---
 
-**FIN DE LA FICHA OPERATIVA — REVISOR ARQUITECTÓNICO Y DE PROCESOS v1.4.0**
+## Anexo A — Puertas por tipo de tarea
+
+> **Anexo operativo del §13, punto 1 ter.** Forma parte integrante del Revisor, obliga igual que sus apartados numerados y se aplica sin selección discrecional. Se actualiza de forma trazable solo con el sí soberano de William.
+
+- **Entrega a William:** directo en el chat, adjunto y con el contexto entero; texto y audio leído del mismo contenido; tema oscuro, sin fondo blanco. Lo que sea para copiar y pegar va separado, sin ningún comentario pegado, y sin inventar gestos de la interfaz: si no consta que exista «Copiar», no se promete.
+
+- **Publicación exterior:** «Will-AI Project Lab» bien visible, no solo WAIPL; enseñar antes cómo quedaría en cada plataforma; sin tramoya interna; imagen nítida, nunca una versión borrosa de la bonita; enlace comprobado y contexto según la audiencia.
+
+- **Código y repositorios:** cambio en la casa de su dueño, pruebas ejecutadas con su resultado, y nada fusionado ni publicado sin el sí que toque.
+
+- **Vídeo e imagen:** juicio sobre la reconstrucción completa en movimiento, figuras numeradas en la propia pieza, nombres verificados en el rótulo, sin parpadeos y con fundidos suaves.
+
+- **Nota entre nodos:** en su carpeta o canal trazable, re-listada tras subirla para contraverificar que está, y sin afirmar disponibilidad de un nodo sin comprobarla.
+
+- **Encargo permanente:** mecanismo creado en el acto —cron, hook o registro— con su prueba. Sin mecanismo, el encargo no está aceptado: está solo dicho. El mecanismo se crea dentro de la autorización vigente. Si exige una autorización nueva, se pide, y el encargo no se da por aceptado hasta tenerlo creado y probado.
+
+### Prueba de las reglas entre sí
+Cada versión de este anexo se prueba contra casos reales ya fallados antes de adoptarse.
+
+Una regla que nunca cambia una decisión, o una excepción sin efecto, puede proponerse para su retirada o reescritura; una excepción que lo tapa todo, para acotarla por escrito. Una salvaguarda no es superflua por no haberse activado todavía. Ningún nodo borra, reescribe, resume recortando, deja de aplicar ni declara sin efecto una regla canónica. Toda propuesta queda trazada con el texto anterior, y la regla sigue vigente hasta el sí soberano de William (§19).
+
+---
+
+---
+
+**FIN DE LA FICHA OPERATIVA — REVISOR ARQUITECTÓNICO Y DE PROCESOS v1.5.0**
 
 **Estado documental: VALIDADA Y CANONIZADA POR ORDEN SOBERANA**
 
