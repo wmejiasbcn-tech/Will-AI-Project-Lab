@@ -23,6 +23,10 @@ Por SÍ soberano de William Mejías Navarro, las tres normas siguientes son leye
 
 La regla general de precedencia entre copias de GitHub, Notion y Google Drive queda reservada a una decisión soberana separada. Las versiones anteriores se preservan como histórico y no se reescriben.
 
+## Piloto de 14 días (24-12-2026 → 07-01-2027)
+
+Piloto a coste 0 € acotado a esta carpeta, por decisión soberana de William Mejías Navarro (24-12-2026). Ficha: [PILOTO_14_DIAS_2026-12-24.md](PILOTO_14_DIAS_2026-12-24.md). Índices automáticos para nodos: [INDEX.json](INDEX.json) y [llms.txt](llms.txt). Consulta en modo oscuro: [Pregúntale a tu carpeta](ask/index.html).
+
 | Skill | Estado | Descripción breve |
 |---|---|---|
 | [fondo-oscuro-canonico](fondo-oscuro-canonico/SKILL.md) | Activa | Orden permanente: documentos para William con fondo `#121212` hasta el borde; método Chromium/WeasyPrint. |
