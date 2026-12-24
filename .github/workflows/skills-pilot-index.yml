@@ -1,0 +1,48 @@
+name: Índice del piloto de skills
+
+# Piloto de 14 días en skills/ (24-12-2026 → 07-01-2027), coste 0 €.
+# Regenera skills/INDEX.json y skills/llms.txt cuando cambia algo en skills/.
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "skills/**"
+      - "!skills/INDEX.json"
+      - "!skills/llms.txt"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: skills-pilot-index
+  cancel-in-progress: false
+
+jobs:
+  indice:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Generar INDEX.json y llms.txt
+        run: python3 skills/scripts/build_skills_index.py
+
+      - name: Comprobar que el JSON es válido
+        run: python3 -c "import json; json.load(open('skills/INDEX.json', encoding='utf-8'))"
+
+      - name: Commit solo si cambiaron los índices
+        run: |
+          if [ -z "$(git status --porcelain -- skills/INDEX.json skills/llms.txt)" ]; then
+            echo "INDEX.json y llms.txt ya están al día. Sin commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add skills/INDEX.json skills/llms.txt
+          git commit -m "chore(skills): actualiza INDEX.json y llms.txt del piloto"
+          git pull --rebase origin main
+          git push origin HEAD:main
