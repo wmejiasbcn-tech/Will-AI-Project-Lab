@@ -34,9 +34,9 @@
 ### 📁 **Carpetas del Sistema**
 1. **.github/**: Infraestructura técnica del repositorio (workflows, configuraciones GitHub).
 2. **00_SISTEMA**: Documentos de gobernanza, actas, checklists, informes y protocolos de integración.
-   - **GOBERNANZA/**: Directrices transversales de preservación del canon y control consensuado de cambios. Incluye la ley del Revisor Arquitectónico v1.4.0.
+   - **GOBERNANZA/**: Directrices transversales de preservación del canon y control consensuado de cambios. Incluye las tres leyes canónicas: Revisor Arquitectónico y de Procesos v1.5.0, CÓDEX FIEL — CFIPM v1.4.0 y Agotamiento de vías v3.0.0.
    - **VERIFICACION/**: Canon transversal del **WAIPL Verification System v1.0**. Registra el sistema de verificación como componente del ecosistema; las implementaciones operativas permanecen en sus repositorios respectivos.
-3. **01_FUNDACION**: Documentos constituyentes y principios del Lab. Incluye `WAIPL_Principios_Inteligencia_Hibrida.pdf`, `Tabla_de_nodos_funcion_e_importancia.pdf`, `organismo-operativo.csv` y la ley del Revisor Arquitectónico v1.4.0.
+3. **01_FUNDACION**: Documentos constituyentes y principios del Lab. Incluye `WAIPL_Principios_Inteligencia_Hibrida.pdf`, `Tabla_de_nodos_funcion_e_importancia.pdf`, `organismo-operativo.csv` y las tres leyes canónicas vigentes: Revisor Arquitectónico y de Procesos v1.5.0, CÓDEX FIEL — CFIPM v1.4.0 y Agotamiento de vías v3.0.0.
 4. **02_ADMINISTRACION**: Registros operativos y diarios de evolución.
 5. **03_PERSONAS_IA**: Perfiles y protocolos de identidad **exclusivamente de los nodos del Núcleo**. Solo los 11 nodos artificiales del Núcleo pertenecen a esta carpeta.
 6. **04_DOCUMENTACION**: Archivo técnico y bases de conocimiento.
