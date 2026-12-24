@@ -10,31 +10,31 @@ version: 1.5.0
 
 Validado y canonizado por orden soberana. En Barcelona, a 24 de diciembre de 2026.
 
-Esta nueva versión 1.4.0 no solo sirve de actualización de la antigua y ya en desuso v1.3.0, sino que la actual v1.5.0 también se eleva a la categoría de ley canónica, de obligado cumplimiento por orden soberana.
+Esta nueva versión 1.5.0 actualiza la anterior v1.4.0 (y la ya en desuso v1.3.0) y se mantiene elevada a la categoría de ley canónica, de obligado cumplimiento por orden soberana.
 
 ## Identidad, procedencia y régimen de aplicación
 
 - Nombre: Revisor Arquitectónico y de Procesos.
 - Identificador: "revisor-arquitectonico-procesos".
-- Versión: 1.4.0.
-- Versión de actualización: 1.3.0.
-- Naturaleza: actualización evolutiva de la versión 1.3.0. No constituye una creación independiente.
+- Versión: 1.5.0.
+- Versión sustituida: 1.4.0 (evolutiva desde 1.3.0).
+- Naturaleza: actualización evolutiva de la versión 1.4.0 (y anteriores). No constituye una creación independiente.
 - Ámbito: ecosistema WAIPL, sus nodos, agentes, productos, servicios, procesos, documentos, código, integraciones y comunicaciones.
 - Ficha operativa: "skills/revisor-arquitectonico-procesos/SKILL.md".
 
-La versión 1.4.0 conserva los controles válidos de las versiones anteriores y los integra con los nuevos requisitos establecidos en esta actualización.
+La versión 1.5.0 conserva los controles válidos de las versiones anteriores y los integra con los nuevos requisitos establecidos en esta actualización.
 
 La aplicación del Revisor no crea permisos, no amplía competencias, no sustituye a los nodos especializados ni desplaza la autoridad humana.
 
 ## Régimen de sustitución de versiones
 
-Una vez que la versión 1.4.0 haya sido validada y canonizada por orden soberana:
+Una vez que la versión 1.5.0 haya sido validada y canonizada por orden soberana:
 
-- La 1.4.0 será la única versión operativa, canónica y de obligado cumplimiento.
+- La 1.5.0 será la única versión operativa, canónica y de obligado cumplimiento.
 - Las versiones anteriores quedarán prohibidas para uso operativo.
 - Las versiones anteriores se conservarán exclusivamente como trazabilidad histórica y documental.
 - Ningún nodo, agente, instancia, documento operativo o procedimiento podrá invocar una versión anterior como alternativa vigente.
-- Las referencias operativas, índices, README, instrucciones y distribuciones deberán actualizarse para apuntar a la 1.4.0.
+- Las referencias operativas, índices, README, instrucciones y distribuciones deberán actualizarse para apuntar a la 1.5.0.
 - La conservación histórica no implica vigencia normativa.
 
 La incorporación de esta ficha a un repositorio no constituye por sí misma canonización. La canonización corresponde exclusivamente a la autoridad soberana.
@@ -887,4 +887,4 @@ Una regla que nunca cambia una decisión, o una excepción sin efecto, puede pro
 
 **Estado documental: VALIDADA Y CANONIZADA POR ORDEN SOBERANA**
 
-La versión 1.4.0 queda validada y canonizada por orden soberana expresa. Elevada a la categoría de ley de obligado cumplimiento.
+La versión 1.5.0 queda validada y canonizada por orden soberana expresa. Elevada a la categoría de ley de obligado cumplimiento.

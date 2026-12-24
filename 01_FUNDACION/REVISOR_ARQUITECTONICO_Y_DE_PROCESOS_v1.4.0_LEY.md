@@ -2,9 +2,11 @@
 name: revisor-arquitectonico-procesos
 description: "Control transversal de calidad, evidencia, alcance, coherencia y ejecución para trabajos de los nodos WAIPL. Exige inspección directa y recursiva, agotamiento exhaustivo de vías, trazabilidad, contraste y contraverificación. Cada paso requiere verificación, reverificación y contraverificación en VERDE. La autorrevisión es obligatoria y no admite estados de escape. Ante una imposibilidad real, tras agotar y documentar todas las vías, activa SEMÁFORO ROJO, pausa el trabajo y lo eleva al responsable humano."
 type: knowledge
-lifecycle: available
+lifecycle: deprecated
 version: 1.4.0
 ---
+
+> **ESTADO: HISTÓRICO / TRAZABILIDAD — NO VIGENTE.** Sustituida el 24-12-2026 por Revisor Arquitectónico y de Procesos v1.5.0 (`01_FUNDACION/REVISOR_ARQUITECTONICO_Y_DE_PROCESOS_v1.5.0_LEY.md`). No aplicar como canon activo.
 
 # REVISOR ARQUITECTÓNICO Y DE PROCESOS v1.4.0
 
@@ -809,6 +811,6 @@ Ningún paso avanza sin tres VERDES. Ninguna imposibilidad se acepta sin agotar 
 
 **FIN DE LA FICHA OPERATIVA — REVISOR ARQUITECTÓNICO Y DE PROCESOS v1.4.0**
 
-**Estado documental: VALIDADA Y CANONIZADA POR ORDEN SOBERANA**
+**Estado documental: HISTÓRICO / TRAZABILIDAD — NO VIGENTE (sustituida el 24-12-2026 por Revisor Arquitectónico y de Procesos v1.5.0)**
 
 La versión 1.4.0 queda validada y canonizada por orden soberana expresa. Elevada a la categoría de ley de obligado cumplimiento.

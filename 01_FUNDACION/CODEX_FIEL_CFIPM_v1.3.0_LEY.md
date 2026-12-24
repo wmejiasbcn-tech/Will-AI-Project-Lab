@@ -1,3 +1,5 @@
+> **ESTADO: HISTÓRICO / TRAZABILIDAD — NO VIGENTE.** Sustituida el 24-12-2026 por CÓDEX FIEL — CFIPM v1.4.0 (`01_FUNDACION/CODEX_FIEL_CFIPM_v1.4.0_LEY.md`). No aplicar como canon activo.
+
 # CÓDEX FIEL — CFIPM v1.3.0 · Ley canónica
 
 Códex de Fidelidad e Integridad en la Producción Multimodal (CFIPM). Validado y canonizado por orden soberana de William Mejías Navarro. En Barcelona, a 6 de diciembre de 2026, a las 21:59 h.
@@ -18,7 +20,7 @@ Códex de Fidelidad e Integridad en la Producción Multimodal (CFIPM). Validado 
 Nombre de invocación: CÓDEX FIEL (FIEL).  
 Denominación oficial: Códex de Fidelidad e Integridad en la Producción Multimodal (CFIPM).  
 Versión: v1.3.0 — revisión menor de precisión normativa, trazabilidad y rectificación.  
-Estado: LEY CANÓNICA DE OBLIGADO CUMPLIMIENTO, VALIDADA Y CANONIZADA POR ORDEN SOBERANA.  
+Estado: HISTÓRICO / TRAZABILIDAD — NO VIGENTE (sustituida el 24-12-2026 por CÓDEX FIEL — CFIPM v1.4.0).  
 Fecha de canonización: 6 de diciembre de 2026, 21:59, Barcelona.  
 Ámbito: Will-AI Project Lab (WAIPL) y sus nodos, agentes, productos, servicios, procesos y comunicaciones.
 
@@ -221,7 +223,7 @@ La revisión independiente de Ada sobre FIEL v1.1.0 emitió el dictamen «FAVORA
 
 La decisión soberana de William Mejías Navarro valida y canoniza FIEL v1.3.0 el 6 de diciembre de 2026, a las 21:59, en Barcelona. La canonización se refiere exclusivamente a FIEL v1.3.0 y no modifica la identidad ni la vigencia independiente del Revisor v1.4.0.
 
-Estado: FIEL v1.3.0 — VALIDADA Y CANONIZADA POR ORDEN SOBERANA. FIEL v1.2.0 y v1.1.0 se conservan como antecedentes históricos.
+Estado: FIEL v1.3.0 — HISTÓRICO / TRAZABILIDAD — NO VIGENTE (sustituida el 24-12-2026 por CÓDEX FIEL — CFIPM v1.4.0). FIEL v1.2.0 y v1.1.0 se conservan como antecedentes históricos.
 
 ## 13. Control de cierre y presentación a la Tríada
 
@@ -257,7 +259,7 @@ Rectificaciones de Ada a su dictamen anterior: retira sus puntos 1, 5 y 7, y acl
 
 ### 13.4 Estado de presentación
 
-> CANONIZADO — CÓDEX FIEL CFIPM v1.3.0.
+> HISTÓRICO / TRAZABILIDAD — NO VIGENTE (sustituida el 24-12-2026 por CÓDEX FIEL — CFIPM v1.4.0).
 
 > Por orden soberana expresa de William Mejías Navarro, FIEL v1.3.0 queda validado y canonizado el 6 de diciembre de 2026, a las 21:59, en Barcelona. Esta decisión no modifica, absorbe ni revalida el Revisor Arquitectónico y de Procesos v1.4.0, que conserva su propia identidad y vigencia canónica.
 

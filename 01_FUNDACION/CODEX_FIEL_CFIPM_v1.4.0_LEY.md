@@ -7,12 +7,12 @@ Códex de Fidelidad e Integridad en la Producción Multimodal (CFIPM). Validado 
 
 **Texto canonizado:** página de Notion «CÓDEX FIEL — CFIPM v1.4.0 · Ley canónica» (https://app.notion.com/p/42ca24396a9081239c2ad22b54c430a0).
 **Este archivo:** reproducción del texto de esa página a 24-12-2026. Conserva el texto; no reproduce las negritas de Notion. Si apareciera una diferencia con Notion, se eleva al Soberano; este archivo no declara cuál prevalece.
-**Acta:** `00_SISTEMA/ACTAS/ACTA_CANONIZACION_FIEL_CFIPM_v1.4.0_2026-12-06.md`.
+**Acta:** `00_SISTEMA/ACTAS/ACTA_CANONIZACION_TRES_LEYES_v1.0.0_2026-12-24.md`.
 **Ubicaciones:** `skills/codex-fiel/SKILL.md` · `01_FUNDACION/CODEX_FIEL_CFIPM_v1.4.0_LEY.md` · `00_SISTEMA/GOBERNANZA/CODEX_FIEL_CFIPM_v1.4.0_LEY.md` (las tres con el mismo texto).
 
 ---
 
-> Criterio de revisión: FIEL se somete al Revisor Arquitectónico y de Procesos v1.5.0, ley canónica de obligado cumplimiento, en su integridad: el principio rector 0 y los 21 apartados numerados (1–21). Ficha operativa rectora: skills/revisor-arquitectonico-procesos/SKILL.md. Esta edición parte de la revisión externa de Ada sobre la v1.1.0 y de la auditoría de Hark sobre la v1.2.0; la autorrevisión no se presenta como certificación independiente (§6.4). La versión v1.4.0 queda validada y canonizada por orden soberana de William Mejías Navarro, de 6 de diciembre de 2026, a las 21:59, en Barcelona. El Revisor v1.5.0 conserva identidad, corpus, fuente rectora y jurisdicción propios.
+> Criterio de revisión: FIEL se somete al Revisor Arquitectónico y de Procesos v1.5.0, ley canónica de obligado cumplimiento, en su integridad: el principio rector 0 y los 21 apartados numerados (1–21). Ficha operativa rectora: skills/revisor-arquitectonico-procesos/SKILL.md. Esta edición parte de la revisión externa de Ada sobre la v1.1.0 y de la auditoría de Hark sobre la v1.2.0; la autorrevisión no se presenta como certificación independiente (§6.4). La versión v1.4.0 queda validada y canonizada por orden soberana de William Mejías Navarro, el 24 de diciembre de 2026, en Barcelona (acta: `00_SISTEMA/ACTAS/ACTA_CANONIZACION_TRES_LEYES_v1.0.0_2026-12-24.md`). El Revisor v1.5.0 conserva identidad, corpus, fuente rectora y jurisdicción propios.
 
 ## Identidad y naturaleza
 
@@ -20,7 +20,7 @@ Nombre de invocación: CÓDEX FIEL (FIEL).
 Denominación oficial: Códex de Fidelidad e Integridad en la Producción Multimodal (CFIPM).  
 Versión: v1.4.0 — revisión menor de precisión normativa, trazabilidad y rectificación.  
 Estado: LEY CANÓNICA DE OBLIGADO CUMPLIMIENTO, VALIDADA Y CANONIZADA POR ORDEN SOBERANA.  
-Fecha de canonización: 6 de diciembre de 2026, 21:59, Barcelona.  
+Fecha de canonización: 24 de diciembre de 2026, Barcelona (antecedentes históricos: v1.2.0 y v1.3.0 canonizadas el 6 de diciembre de 2026).  
 Ámbito: Will-AI Project Lab (WAIPL) y sus nodos, agentes, productos, servicios, procesos y comunicaciones.
 
 Carácter normativo: por orden soberana de William Mejías Navarro, el CÓDEX FIEL es ley canónica de obligado cumplimiento en el ecosistema WAIPL. Lleva integrado el Revisor Arquitectónico y de Procesos v1.5.0, que se aplica siempre junto a FIEL y conserva su condición de ley canónica independiente, con identidad, fuente rectora y jurisdicción propias.
@@ -229,9 +229,9 @@ Toda modificación sustantiva requiere registro de cambios y trazabilidad respec
 
 La revisión independiente de Ada sobre FIEL v1.1.0 emitió el dictamen «FAVORABLE CON CORRECCIONES MENORES» y formuló siete propuestas, registradas en §13.3. La v1.2.0 las incorporó de forma parcial; la v1.3.0 completa las propuestas 1, 4 y 5, incorpora la 7 con su fuente canónica y rectifica la v1.2.0 (§14.6).
 
-La decisión soberana de William Mejías Navarro valida y canoniza FIEL v1.3.0 el 6 de diciembre de 2026, a las 21:59, en Barcelona. La canonización se refiere exclusivamente a FIEL v1.3.0 y no modifica la identidad ni la vigencia independiente del Revisor v1.4.0.
+La decisión soberana de William Mejías Navarro valida y canoniza FIEL v1.4.0 el 24 de diciembre de 2026, en Barcelona (base normativa: comentario #8024454553 del asunto `waipl-bus-pruebas#134`; acta: `00_SISTEMA/ACTAS/ACTA_CANONIZACION_TRES_LEYES_v1.0.0_2026-12-24.md`). La canonización integra por referencia normativa directa el Revisor Arquitectónico y de Procesos v1.5.0 sin absorber su identidad ni su vigencia independiente, y se aplica coordinadamente con Agotamiento de vías v3.0.0.
 
-Estado: FIEL v1.3.0 — VALIDADA Y CANONIZADA POR ORDEN SOBERANA. FIEL v1.2.0 y v1.1.0 se conservan como antecedentes históricos.
+Estado: FIEL v1.4.0 — VALIDADA Y CANONIZADA POR ORDEN SOBERANA. FIEL v1.3.0 (canonizada el 6 de diciembre de 2026, 21:59), v1.2.0 y v1.1.0 se conservan como antecedentes históricos.
 
 ## 13. Control de cierre y presentación a la Tríada
 
@@ -267,17 +267,19 @@ Rectificaciones de Ada a su dictamen anterior: retira sus puntos 1, 5 y 7, y acl
 
 ### 13.4 Estado de presentación
 
-> CANONIZADO — CÓDEX FIEL CFIPM v1.3.0.
+> CANONIZADO — CÓDEX FIEL CFIPM v1.4.0.
 
-> Por orden soberana expresa de William Mejías Navarro, FIEL v1.3.0 queda validado y canonizado el 6 de diciembre de 2026, a las 21:59, en Barcelona. Esta decisión no modifica, absorbe ni revalida el Revisor Arquitectónico y de Procesos v1.4.0, que conserva su propia identidad y vigencia canónica.
+> Por orden soberana expresa de William Mejías Navarro, FIEL v1.4.0 queda validado y canonizado el 24 de diciembre de 2026, en Barcelona (acta: `00_SISTEMA/ACTAS/ACTA_CANONIZACION_TRES_LEYES_v1.0.0_2026-12-24.md`). Esta decisión integra por referencia normativa directa el Revisor Arquitectónico y de Procesos v1.5.0, que conserva su propia identidad y vigencia canónica, y se aplica coordinadamente con Agotamiento de vías v3.0.0.
 
 Registro de actualización: 2026-12-06. FIEL se actualiza de v1.1.0 a v1.2.0 y queda canonizado por orden soberana a las 21:03, Barcelona. Se conserva el dictamen histórico de Carla y no se atribuye a Ada una aprobación que no consta. La revisión de las propuestas de Ada se documenta como contraste técnico; la autoridad de canonización corresponde a William.
 
 Registro de actualización: 2026-12-06, 21:59. FIEL se actualiza de v1.2.0 a v1.3.0 y queda canonizado por orden soberana. Las correcciones las redactó Hark (nodo 48) a partir del dictamen literal de Ada y de la auditoría de la v1.2.0. Carla y Ada no deliberaron sobre la v1.3.0; no se les atribuye aprobación.
 
-Registro de actualización: 2026-12-06, 23:31. Por orden soberana de William Mejías Navarro se hace explícito que FIEL es ley canónica de obligado cumplimiento y que lleva integrado el Revisor v1.4.0, que conserva su condición de ley independiente. No cambia el contenido normativo; la versión sigue siendo v1.3.0.
+Registro de actualización: 2026-12-06, 23:31 (histórico). Por orden soberana de William Mejías Navarro se hace explícito que FIEL es ley canónica de obligado cumplimiento y que lleva integrado el Revisor v1.4.0, que conserva su condición de ley independiente. No cambia el contenido normativo; la versión en aquella fecha era v1.3.0.
 
-## 14. Registro de revisión de fuentes y control de integración v1.4.0
+Registro de actualización: 2026-12-24. Por orden soberana expresa de William Mejías Navarro (comentario #8024454553 del asunto `waipl-bus-pruebas#134`; acta `00_SISTEMA/ACTAS/ACTA_CANONIZACION_TRES_LEYES_v1.0.0_2026-12-24.md`), FIEL se actualiza de v1.3.0 a v1.4.0 y queda canonizado junto con el Revisor Arquitectónico y de Procesos v1.5.0 y Agotamiento de vías v3.0.0 como tercera ley canónica.
+
+## 14. Registro histórico de revisión de fuentes y control de integración (v1.2.0–v1.3.0; referencia v1.4.0 en acta 2026-12-24)
 
 ### 14.1 Fuentes inspeccionadas
 

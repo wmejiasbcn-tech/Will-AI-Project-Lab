@@ -1,3 +1,5 @@
+> **ESTADO: HISTÓRICO / TRAZABILIDAD — NO VIGENTE.** Sustituida el 24-12-2026 por Revisor Arquitectónico y de Procesos v1.5.0 (`00_SISTEMA/GOBERNANZA/REVISOR_ARQUITECTONICO_Y_DE_PROCESOS_v1.5.0_LEY.md`). No aplicar como canon activo.
+
 # LEY CANÓNICA — REVISOR ARQUITECTÓNICO Y DE PROCESOS v1.4.0
 
 **Documento de ley de obligado cumplimiento.** Elevado a categoría de ley por orden soberana de William Mejías Navarro, 4 de diciembre de 2026, 11:15 h, Barcelona.
@@ -8,7 +10,7 @@ El contenido íntegro de la ficha v1.4.0 se encuentra en la ficha operativa can�
 
 ---
 
-**Estado documental: VALIDADA Y CANONIZADA POR ORDEN SOBERANA**
+**Estado documental: HISTÓRICO / TRAZABILIDAD — NO VIGENTE (sustituida el 24-12-2026 por Revisor Arquitectónico y de Procesos v1.5.0)**
 
 La versión 1.4.0 queda validada y canonizada por orden soberana expresa. Elevada a la categoría de ley de obligado cumplimiento.
 
