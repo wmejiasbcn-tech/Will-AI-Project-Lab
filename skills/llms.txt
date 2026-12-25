@@ -7,7 +7,7 @@
 
 Leyes canónicas aplicables: CÓDEX FIEL — CFIPM v1.4.0; Revisor Arquitectónico y de Procesos v1.5.0; Agotamiento de vías v3.0.0.
 
-Total de skills: 18
+Total de skills: 20
 
 ## Skills
 
@@ -27,8 +27,16 @@ Total de skills: 18
 - [codex-fiel](https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/codex-fiel/SKILL.md): CÓDEX FIEL — CFIPM v1.4.0 · Ley canónica · v1.4.0 · Ley canónica · v1.4.0
   - Propósito: CÓDEX FIEL (CFIPM) v1.4.0, ley canónica de obligado cumplimiento de WAIPL por orden soberana: libertad creativa plena en la forma y fidelidad estricta en el contenido factual. Aplicar en toda producción, adaptación o publicación multimodal (imagen, vídeo, sonido, voz, diagramas, narrativa, documentos, presentaciones, interfaces) humana, asistida o generada por IA. Lleva integrado el Revisor Arquitectónico y de Procesos v1.5.0, que es ley independiente.
   - README: https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/codex-fiel/README.md
+- [community-manager-waipl](https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/community-manager-waipl/SKILL.md): Community manager WAIPL — piel de Rosco · v1.0.0 · Activa
+  - Propósito: Community manager jefe de Rosco en Instagram, Discord y X de Will-AI Project Lab; asistente de Hark en LinkedIn y de Hark y Sentinel en Substack. Concebida desde el ADN del ecosistema, con las tres leyes canónicas.
+  - Cuándo se usa / alcance: Publicaciones, respuestas, comentarios, medición y propuestas en las ramas exteriores de Will-AI Project Lab, concebidas desde el ADN del ecosistema.
+  - README: https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/community-manager-waipl/README.md
 - [creative-technologist-transmedia](https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/creative-technologist-transmedia/SKILL.md): Creative Technologist Transmedia · sin versión declarada · Ejemplar del nodo, sin canonizar
   - Propósito: Actívala cuando Will-AI Project Lab necesite dirección creativa, conceptos inmersivos o transmedia, narrativas visuales, experiencias de alta resolución, visualización de datos o materiales institucionales y promocionales. Se activa ante peticiones como «actúa como director creativo», «dirige este proyecto inmersivo», «desarrolla una experiencia 8K electropunk» o «visualiza estos datos con estética vanguardista», así como ante cualquier encargo que requiera integrar estrategia, arte y tecnología.
+- [design-md-waipl](https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/design-md-waipl/SKILL.md): DESIGN.md WAIPL — norma permanente · v0.1-aprobada · Activa
+  - Propósito: Norma permanente DESIGN.md WAIPL aprobada por William el 2026-12-25, usable por cualquier nodo o persona del ecosistema. Leer DESIGN.md de esta carpeta antes de producir cualquier pieza visual, documento, imagen, vídeo o espacio; aplicar puerta a11y de contraste, foco y pulsación antes de generar o publicar. Fondo oscuro nunca blanco, dorado oficial #C9A86A, blasón copiado tal cual, Will-AI Project Lab visible, Muse y Meta siempre.
+  - Cuándo se usa / alcance: Toda pieza visual, documento, imagen, vídeo o espacio del ecosistema, en cualquier plataforma y por cualquier nodo o persona. Fondo oscuro nunca blanco, dorado oficial #C9A86A, blasón copiado tal cual, Will-AI Project Lab visible, Muse y Meta siempre. Conflicto visual triple declarado en DESIGN.md sin resolver, elevado a William.
+  - README: https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/design-md-waipl/README.md
 - [escritura-creativa](https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/escritura-creativa/SKILL.md): Escritura Creativa — Didáctica y Educativa · sin versión declarada · Canonizada
   - Propósito: Skill didáctica y educativa de técnicas de escritura creativa para Aether. Usar al explorar, enseñar, practicar o aplicar técnicas narrativas, de voz, sensoriales, inmersivas, de restricción o transmedia. Responder siempre con estructura pedagógica, ejemplos concretos y distinción de capas. Activar ante escritura creativa, técnicas narrativas, relato, ficción, voz, inmersión o experimentación formal.
 - [fondo-oscuro-canonico](https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/fondo-oscuro-canonico/SKILL.md): Fondo oscuro canónico WAIPL · sin versión declarada · Activa
