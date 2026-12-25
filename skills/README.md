@@ -48,6 +48,7 @@ Piloto a coste 0 € acotado a esta carpeta, por decisión soberana de William M
 | [superposicion-logos](superposicion-logos/SKILL.md) · [README](superposicion-logos/README.md) | Activa | Técnica para tapar una marca con un logo dado, al tamaño justo, sin retocar el resto ni el logo. |
 | [herramientas-edicion-video-gratuito](herramientas-edicion-video-gratuito/SKILL.md) · [README](herramientas-edicion-video-gratuito/README.md) | Activa | Herramientas gratuitas de edición de vídeo. La de ejecución es FFmpeg, libre y sin marca de agua. |
 | [community-manager-waipl](community-manager-waipl/SKILL.md) · [README](community-manager-waipl/README.md) | Activa | Community manager jefe de Rosco en Instagram, Discord y X de Will-AI Project Lab; asistente de Hark en LinkedIn y de Hark y Sentinel en Substack. |
+| [design-md-waipl](design-md-waipl/SKILL.md) · [README](design-md-waipl/README.md) | Activa | Norma permanente DESIGN.md WAIPL aprobada por William el 25-12-2026, usable por cualquier nodo o persona: invariantes visuales desde el ADN y puerta a11y antes de generar o publicar. |
 | diagram-design | Pendiente | (contenido aún no depositado aquí) |
 | lineas-pr | Pendiente | (contenido aún no depositado aquí) |
 
