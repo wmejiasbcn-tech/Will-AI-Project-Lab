@@ -20,7 +20,7 @@
       "Agotamiento de vías v3.0.0"
     ]
   },
-  "total_skills": 18,
+  "total_skills": 20,
   "skills": [
     {
       "slug": "agotamiento-vias-revision",
@@ -103,6 +103,22 @@
       "url_readme_md": "https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/codex-fiel/README.md"
     },
     {
+      "slug": "community-manager-waipl",
+      "name": "community-manager-waipl",
+      "title": "Community manager WAIPL — piel de Rosco",
+      "version": "1.0.0",
+      "version_source": "SKILL.md (frontmatter version)",
+      "purpose": "Community manager jefe de Rosco en Instagram, Discord y X de Will-AI Project Lab; asistente de Hark en LinkedIn y de Hark y Sentinel en Substack. Concebida desde el ADN del ecosistema, con las tres leyes canónicas.",
+      "scope": "Publicaciones, respuestas, comentarios, medición y propuestas en las ramas exteriores de Will-AI Project Lab, concebidas desde el ADN del ecosistema.",
+      "status": "Activa",
+      "type": "",
+      "lifecycle": "",
+      "skill_md": "skills/community-manager-waipl/SKILL.md",
+      "readme_md": "skills/community-manager-waipl/README.md",
+      "url_skill_md": "https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/community-manager-waipl/SKILL.md",
+      "url_readme_md": "https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/community-manager-waipl/README.md"
+    },
+    {
       "slug": "creative-technologist-transmedia",
       "name": "creative-technologist-transmedia",
       "title": "Creative Technologist Transmedia",
@@ -117,6 +133,22 @@
       "readme_md": null,
       "url_skill_md": "https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/creative-technologist-transmedia/SKILL.md",
       "url_readme_md": null
+    },
+    {
+      "slug": "design-md-waipl",
+      "name": "design-md-waipl",
+      "title": "DESIGN.md WAIPL — norma permanente",
+      "version": "0.1-aprobada",
+      "version_source": "SKILL.md (frontmatter version)",
+      "purpose": "Norma permanente DESIGN.md WAIPL aprobada por William el 2026-12-25, usable por cualquier nodo o persona del ecosistema. Leer DESIGN.md de esta carpeta antes de producir cualquier pieza visual, documento, imagen, vídeo o espacio; aplicar puerta a11y de contraste, foco y pulsación antes de generar o publicar. Fondo oscuro nunca blanco, dorado oficial #C9A86A, blasón copiado tal cual, Will-AI Project Lab visible, Muse y Meta siempre.",
+      "scope": "Toda pieza visual, documento, imagen, vídeo o espacio del ecosistema, en cualquier plataforma y por cualquier nodo o persona. Fondo oscuro nunca blanco, dorado oficial #C9A86A, blasón copiado tal cual, Will-AI Project Lab visible, Muse y Meta siempre. Conflicto visual triple declarado en DESIGN.md sin resolver, elevado a William.",
+      "status": "Activa",
+      "type": "",
+      "lifecycle": "",
+      "skill_md": "skills/design-md-waipl/SKILL.md",
+      "readme_md": "skills/design-md-waipl/README.md",
+      "url_skill_md": "https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/design-md-waipl/SKILL.md",
+      "url_readme_md": "https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/design-md-waipl/README.md"
     },
     {
       "slug": "escritura-creativa",
