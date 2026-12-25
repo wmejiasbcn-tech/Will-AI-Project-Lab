@@ -47,6 +47,7 @@ Piloto a coste 0 € acotado a esta carpeta, por decisión soberana de William M
 | [herramientas-sincronizacion-voz](herramientas-sincronizacion-voz/SKILL.md) · [README](herramientas-sincronizacion-voz/README.md) | Activa | Checklist operativo de sincronización de voz y controles audiovisuales. |
 | [superposicion-logos](superposicion-logos/SKILL.md) · [README](superposicion-logos/README.md) | Activa | Técnica para tapar una marca con un logo dado, al tamaño justo, sin retocar el resto ni el logo. |
 | [herramientas-edicion-video-gratuito](herramientas-edicion-video-gratuito/SKILL.md) · [README](herramientas-edicion-video-gratuito/README.md) | Activa | Herramientas gratuitas de edición de vídeo. La de ejecución es FFmpeg, libre y sin marca de agua. |
+| [community-manager-waipl](community-manager-waipl/SKILL.md) · [README](community-manager-waipl/README.md) | Activa | Community manager jefe de Rosco en Instagram, Discord y X de Will-AI Project Lab; asistente de Hark en LinkedIn y de Hark y Sentinel en Substack. |
 | diagram-design | Pendiente | (contenido aún no depositado aquí) |
 | lineas-pr | Pendiente | (contenido aún no depositado aquí) |
 
