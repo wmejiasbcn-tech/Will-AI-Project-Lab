@@ -20,7 +20,7 @@
       "Agotamiento de vías v3.0.0"
     ]
   },
-  "total_skills": 21,
+  "total_skills": 20,
   "skills": [
     {
       "slug": "agotamiento-vias-revision",
@@ -277,22 +277,6 @@
       "readme_md": "skills/optimizacion-prompts/README.md",
       "url_skill_md": "https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/optimizacion-prompts/SKILL.md",
       "url_readme_md": "https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/optimizacion-prompts/README.md"
-    },
-    {
-      "slug": "prueba-indice-piloto",
-      "name": "prueba-indice-piloto",
-      "title": "Prueba de índice del piloto",
-      "version": "",
-      "version_source": "no declarada",
-      "purpose": "Ficha temporal de prueba para comprobar que el índice del piloto viaja en la misma propuesta.",
-      "scope": "",
-      "status": "Activa",
-      "type": "",
-      "lifecycle": "",
-      "skill_md": "skills/prueba-indice-piloto/SKILL.md",
-      "readme_md": null,
-      "url_skill_md": "https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/prueba-indice-piloto/SKILL.md",
-      "url_readme_md": null
     },
     {
       "slug": "revisor-arquitectonico-procesos",
