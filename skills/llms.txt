@@ -7,7 +7,7 @@
 
 Leyes canónicas aplicables: CÓDEX FIEL — CFIPM v1.4.0; Revisor Arquitectónico y de Procesos v1.5.0; Agotamiento de vías v3.0.0.
 
-Total de skills: 20
+Total de skills: 21
 
 ## Skills
 
@@ -63,6 +63,8 @@ Total de skills: 20
   - Propósito: Optimiza prompts para reducir consumo de créditos y mejorar precisión en Lovable, Claude, Grok y otros agentes. Úsala ante optimizar prompt, reducir créditos, prompt para Lovable, batch de cambios, prompt de construcción, o mejorar instrucciones al agente.
   - Cuándo se usa / alcance: Activar ante solicitudes de optimización de prompts, reducción de créditos o agrupación de cambios.
   - README: https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/optimizacion-prompts/README.md
+- [prueba-indice-piloto](https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/prueba-indice-piloto/SKILL.md): Prueba de índice del piloto · sin versión declarada · Activa
+  - Propósito: Ficha temporal de prueba para comprobar que el índice del piloto viaja en la misma propuesta.
 - [revisor-arquitectonico-procesos](https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/revisor-arquitectonico-procesos/SKILL.md): REVISOR ARQUITECTÓNICO Y DE PROCESOS v1.5.0 · v1.5.0 · Ley canónica · v1.5.0
   - Propósito: Control transversal de calidad, evidencia, alcance, coherencia y ejecución para trabajos de los nodos WAIPL. Exige inspección directa y recursiva, agotamiento exhaustivo de vías, trazabilidad, contraste y contraverificación. Cada paso requiere verificación, reverificación y contraverificación en VERDE. La autorrevisión es obligatoria y no admite estados de escape. Ante una imposibilidad real, tras agotar y documentar todas las vías, activa SEMÁFORO ROJO, pausa el trabajo y lo eleva al responsable humano.
   - README: https://github.com/wmejiasbcn-tech/Will-AI-Project-Lab/blob/main/skills/revisor-arquitectonico-procesos/README.md
