@@ -8,6 +8,9 @@
 >
 > La explicación de un principio no autoriza a sustituir su formulación canónica. Consulta la [Directriz de preservación de principios fundacionales y control consensuado de cambios](00_SISTEMA/GOBERNANZA/DIRECTRIZ_PRESERVACION_PRINCIPIOS_FUNDACIONALES_Y_CAMBIOS_CONSENSUADOS.md). Esta directriz se aplica transversalmente a nodos, agentes, colaboradores, documentos, sistemas y repositorios WAIPL.
 
+> [!CAUTION]
+> AVISO: Toda propuesta a main pasa obligatoriamente el control del índice de skills. Quien cambie skills/ debe regenerar INDEX.json y llms.txt en la misma propuesta con python3 skills/scripts/build_skills_index.py. La propuesta debe estar al día con main. Solo con el sí de William se puede retirar el workflow del índice, y antes de retirarlo hay que quitar el check obligatorio del ruleset; si no, todas las PR quedarán bloqueadas.
+
 > **Principio fundacional. Canónico. Orden soberana de William Mejías Navarro, 25 de noviembre de 2026.**
 >
 > «Nada nace, nada se hace y nada funciona sin haber sido concebido previamente con el ADN del ecosistema.»

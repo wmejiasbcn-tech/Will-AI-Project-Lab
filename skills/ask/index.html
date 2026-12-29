@@ -21,6 +21,7 @@
   input[type="search"] { flex: 1 1 280px; }
   input::placeholder { color: #9A9A9A; }
   .aviso { background: #1E1E1E; border-left: 4px solid #E0B15A; padding: 10px 14px; border-radius: 6px; margin: 12px 0; color: #F2F2F2; }
+  .peligro { background: #3A1212; border: 2px solid #FF5A5A; color: #FFE8E8; padding: 12px 14px; border-radius: 8px; margin: 0 0 14px; font-weight: 600; }
   .error { border-left-color: #E57373; }
   .count { color: #B8B8B8; margin: 6px 0 12px; }
   ul.skills { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
@@ -41,6 +42,7 @@
   <h1>Pregúntale a tu carpeta — Piloto 14 días (<code>skills/</code> WAIPL)</h1>
   <p class="sub">Catálogo de las skills del repositorio madre Will-AI-Project-Lab, carpeta <code>skills/</code>.</p>
   <p class="meta" id="meta">Piloto de 14 días · 24-12-2026 → 07-01-2027 · coste 0 €</p>
+  <div class="peligro" role="alert">AVISO: Toda propuesta a main pasa obligatoriamente el control del índice de skills. Quien cambie skills/ debe regenerar INDEX.json y llms.txt en la misma propuesta con python3 skills/scripts/build_skills_index.py. La propuesta debe estar al día con main. Solo con el sí de William se puede retirar el workflow del índice, y antes de retirarlo hay que quitar el check obligatorio del ruleset; si no, todas las PR quedarán bloqueadas.</div>
 </header>
 <main>
   <div id="aviso" class="aviso" hidden></div>
@@ -52,7 +54,7 @@
   <ul class="skills" id="lista"></ul>
 </main>
 <footer>
-  Índices de la carpeta, regenerados en la misma propuesta que cambia <code>skills/</code>: <a href="../INDEX.json">INDEX.json</a> · <a href="../llms.txt">llms.txt</a> · <a href="../README.md">índice general</a>.
+  Índices de la carpeta: <a href="../INDEX.json">INDEX.json</a> · <a href="../llms.txt">llms.txt</a> · <a href="../README.md">índice general</a>.
   Leyes aplicables: CÓDEX FIEL v1.4.0 · Revisor Arquitectónico y de Procesos v1.5.0 · Agotamiento de vías v3.0.0.
 </footer>
 <script>
