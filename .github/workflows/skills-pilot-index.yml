@@ -1,48 +1,34 @@
 name: Índice del piloto de skills
 
 # Piloto de 14 días en skills/ (24-12-2026 → 07-01-2027), coste 0 €.
-# Regenera skills/INDEX.json y skills/llms.txt cuando cambia algo en skills/.
+# Decisión soberana de William Mejías Navarro, 29-12-2026: el índice va
+# actualizado dentro de la misma propuesta de cada skill, y esta comprobación
+# rechaza esa propuesta si falta.
+# Solo lectura: no escribe en main ni en ninguna otra rama.
 
 on:
-  push:
+  pull_request:
     branches:
       - main
     paths:
       - "skills/**"
-      - "!skills/INDEX.json"
-      - "!skills/llms.txt"
+      - ".github/workflows/skills-pilot-index.yml"
+      - ".github/workflows/validar-skills.yml"
+      - ".github/scripts/validar_skills.py"
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
-  group: skills-pilot-index
-  cancel-in-progress: false
+  group: skills-pilot-index-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
 
 jobs:
-  indice:
+  comprobar-indice:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-        with:
-          ref: main
 
-      - name: Generar INDEX.json y llms.txt
-        run: python3 skills/scripts/build_skills_index.py
-
-      - name: Comprobar que el JSON es válido
-        run: python3 -c "import json; json.load(open('skills/INDEX.json', encoding='utf-8'))"
-
-      - name: Commit solo si cambiaron los índices
-        run: |
-          if [ -z "$(git status --porcelain -- skills/INDEX.json skills/llms.txt)" ]; then
-            echo "INDEX.json y llms.txt ya están al día. Sin commit."
-            exit 0
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add skills/INDEX.json skills/llms.txt
-          git commit -m "chore(skills): actualiza INDEX.json y llms.txt del piloto"
-          git pull --rebase origin main
-          git push origin HEAD:main
+      - name: Comprobar INDEX.json y llms.txt contra el generador
+        run: python3 skills/scripts/build_skills_index.py --check

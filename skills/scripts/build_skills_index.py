@@ -11,6 +11,10 @@ Determinista: no escribe la hora de ejecución ni datos del entorno; el mismo
 contenido de skills/ produce siempre los mismos archivos. La salida solo depende
 del contenido, así que ejecutarla dos veces seguidas no cambia nada.
 
+Los índices viajan en la misma propuesta que cambia skills/. La comprobación
+de solo lectura (.github/workflows/skills-pilot-index.yml) ejecuta --check
+sobre el árbol de la PR y la rechaza si INDEX.json o llms.txt no coinciden.
+
 Uso:
   python3 skills/scripts/build_skills_index.py           # genera/actualiza
   python3 skills/scripts/build_skills_index.py --check   # falla si están desactualizados
@@ -36,7 +40,7 @@ PILOT = {
     "alcance": "Exclusivamente Will-AI-Project-Lab/skills/",
     "coste": "0 €",
     "capas": [
-        "Capa 1 — Índices automáticos: INDEX.json y llms.txt regenerados por GitHub Actions",
+        "Capa 1 — Índices de la carpeta: INDEX.json y llms.txt regenerados en la misma propuesta; una comprobación de solo lectura rechaza la PR si faltan o no coinciden",
         "Capa 2 — «Pregúntale a tu carpeta»: página estática en modo oscuro #121212 (skills/ask/index.html)",
     ],
     "ficha": "skills/PILOTO_14_DIAS_2026-12-24.md",
@@ -265,7 +269,16 @@ def main() -> int:
             if not check:
                 path.write_text(content, encoding="utf-8", newline="\n")
     if check and stale:
-        print("Desactualizados: " + ", ".join(stale), file=sys.stderr)
+        print(
+            "INDEX.json o llms.txt no coinciden exactamente con lo que produce "
+            "el generador sobre este árbol: " + ", ".join(stale) + ".",
+            file=sys.stderr,
+        )
+        print(
+            "Regenera los índices en esta misma propuesta con:",
+            file=sys.stderr,
+        )
+        print("  python3 skills/scripts/build_skills_index.py", file=sys.stderr)
         return 1
     print(f"skills/: {len(skills)} skills indexadas."
           + (f" Actualizados: {', '.join(stale)}." if stale and not check else " Sin cambios."))
