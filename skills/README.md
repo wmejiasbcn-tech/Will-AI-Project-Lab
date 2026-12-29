@@ -9,7 +9,8 @@ Carpeta pública de skills del ecosistema Will-AI Project Lab (WAIPL).
 - Sin secretos, tokens ni datos sensibles (este repositorio es público).
 - El `name` coincide con el nombre de la carpeta: minúsculas y guiones.
 - El índice de abajo enlaza cada ficha que exista. `type`, `lifecycle` y `version` son opcionales: unas fichas los traen y otras no.
-- La comprobación automática está en `.github/workflows/validar-skills.yml`. Corre al cambiar esta carpeta. No publica el sitio.
+- La comprobación de convención está en `.github/workflows/validar-skills.yml`. Corre al cambiar esta carpeta. No publica el sitio.
+- Cada propuesta que cambie esta carpeta incluye `INDEX.json` y `llms.txt` ya regenerados con `python3 skills/scripts/build_skills_index.py`. La comprobación obligatoria `comprobar-indice` está en `.github/workflows/skills-pilot-index.yml`: corre en todas las PR hacia `main` y bloquea la fusión si esos archivos no coinciden exactamente con el generador. El check requerido `comprobar-indice` forma parte del ruleset «WAIPL — Protección de main» por decisión de William del 29-12-2026 06:15 CET; SENTINEL lo configura con esa autorización.
 
 ## Índice
 
@@ -25,7 +26,7 @@ La regla general de precedencia entre copias de GitHub, Notion y Google Drive qu
 
 ## Piloto de 14 días (24-12-2026 → 07-01-2027)
 
-Piloto a coste 0 € acotado a esta carpeta, por decisión soberana de William Mejías Navarro (24-12-2026). Ficha: [PILOTO_14_DIAS_2026-12-24.md](PILOTO_14_DIAS_2026-12-24.md). Índices automáticos para nodos: [INDEX.json](INDEX.json) y [llms.txt](llms.txt). Consulta en modo oscuro: [Pregúntale a tu carpeta](ask/index.html).
+Piloto a coste 0 € acotado a esta carpeta, por decisión soberana de William Mejías Navarro (24-12-2026). Ficha: [PILOTO_14_DIAS_2026-12-24.md](PILOTO_14_DIAS_2026-12-24.md). Índices para nodos, regenerados en la misma propuesta que cambia esta carpeta: [INDEX.json](INDEX.json) y [llms.txt](llms.txt). Consulta en modo oscuro: [Pregúntale a tu carpeta](ask/index.html).
 
 | Skill | Estado | Descripción breve |
 |---|---|---|

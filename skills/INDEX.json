@@ -10,7 +10,7 @@
     "alcance": "Exclusivamente Will-AI-Project-Lab/skills/",
     "coste": "0 €",
     "capas": [
-      "Capa 1 — Índices automáticos: INDEX.json y llms.txt regenerados por GitHub Actions",
+      "Capa 1 — Índices de la carpeta: INDEX.json y llms.txt regenerados en la misma propuesta; el check requerido comprobar-indice forma parte del ruleset por decisión de William del 29-12-2026 06:15 CET, lo configura SENTINEL con esa autorización y bloquea la fusión si faltan o no coinciden",
       "Capa 2 — «Pregúntale a tu carpeta»: página estática en modo oscuro #121212 (skills/ask/index.html)"
     ],
     "ficha": "skills/PILOTO_14_DIAS_2026-12-24.md",
