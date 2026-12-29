@@ -7,7 +7,9 @@ name: Índice del piloto de skills
 # Decisión soberana de William Mejías Navarro, 29-12-2026 06:15 CET: la
 # comprobación es obligatoria y bloquea la fusión. El job corre en todas las
 # PR hacia main, sin filtros de paths, para que el check requerido siempre
-# reporte. El ruleset lo actualiza William después de fusionar este cambio.
+# reporte. El check requerido comprobar-indice forma parte del ruleset
+# «WAIPL — Protección de main» por decisión de William del 29-12-2026 06:15 CET;
+# SENTINEL lo configura con esa autorización.
 # Solo lectura: no escribe en main ni en ninguna otra rama.
 
 on:
