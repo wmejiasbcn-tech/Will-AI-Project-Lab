@@ -1,20 +1,19 @@
 name: Índice del piloto de skills
 
 # Piloto de 14 días en skills/ (24-12-2026 → 07-01-2027), coste 0 €.
-# Decisión soberana de William Mejías Navarro, 29-12-2026: el índice va
-# actualizado dentro de la misma propuesta de cada skill, y esta comprobación
-# rechaza esa propuesta si falta.
+# Decisión soberana de William Mejías Navarro, 29-12-2026 05:15 CET: el índice
+# va actualizado dentro de la misma propuesta de cada skill, y esta
+# comprobación rechaza esa propuesta si falta.
+# Decisión soberana de William Mejías Navarro, 29-12-2026 06:15 CET: la
+# comprobación es obligatoria y bloquea la fusión. El job corre en todas las
+# PR hacia main, sin filtros de paths, para que el check requerido siempre
+# reporte. El ruleset lo actualiza William después de fusionar este cambio.
 # Solo lectura: no escribe en main ni en ninguna otra rama.
 
 on:
   pull_request:
     branches:
       - main
-    paths:
-      - "skills/**"
-      - ".github/workflows/skills-pilot-index.yml"
-      - ".github/workflows/validar-skills.yml"
-      - ".github/scripts/validar_skills.py"
   workflow_dispatch:
 
 permissions:
@@ -26,6 +25,7 @@ concurrency:
 
 jobs:
   comprobar-indice:
+    name: comprobar-indice
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7

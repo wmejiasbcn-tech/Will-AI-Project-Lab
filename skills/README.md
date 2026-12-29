@@ -10,7 +10,7 @@ Carpeta pública de skills del ecosistema Will-AI Project Lab (WAIPL).
 - El `name` coincide con el nombre de la carpeta: minúsculas y guiones.
 - El índice de abajo enlaza cada ficha que exista. `type`, `lifecycle` y `version` son opcionales: unas fichas los traen y otras no.
 - La comprobación de convención está en `.github/workflows/validar-skills.yml`. Corre al cambiar esta carpeta. No publica el sitio.
-- Cada propuesta que cambie esta carpeta incluye `INDEX.json` y `llms.txt` ya regenerados con `python3 skills/scripts/build_skills_index.py`. La comprobación de solo lectura está en `.github/workflows/skills-pilot-index.yml`: corre en las PR hacia `main` que toquen `skills/` (incluidos los propios índices) y falla si esos archivos no coinciden exactamente con el generador.
+- Cada propuesta que cambie esta carpeta incluye `INDEX.json` y `llms.txt` ya regenerados con `python3 skills/scripts/build_skills_index.py`. La comprobación obligatoria `comprobar-indice` está en `.github/workflows/skills-pilot-index.yml`: corre en todas las PR hacia `main` y bloquea la fusión si esos archivos no coinciden exactamente con el generador. El check requerido lo añade William al ruleset «WAIPL — Protección de main» después de fusionar ese cambio.
 
 ## Índice
 

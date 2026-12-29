@@ -10,7 +10,7 @@
     "alcance": "Exclusivamente Will-AI-Project-Lab/skills/",
     "coste": "0 €",
     "capas": [
-      "Capa 1 — Índices de la carpeta: INDEX.json y llms.txt regenerados en la misma propuesta; una comprobación de solo lectura rechaza la PR si faltan o no coinciden",
+      "Capa 1 — Índices de la carpeta: INDEX.json y llms.txt regenerados en la misma propuesta; la comprobación obligatoria comprobar-indice bloquea la fusión si faltan o no coinciden",
       "Capa 2 — «Pregúntale a tu carpeta»: página estática en modo oscuro #121212 (skills/ask/index.html)"
     ],
     "ficha": "skills/PILOTO_14_DIAS_2026-12-24.md",
