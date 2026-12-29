@@ -19,9 +19,11 @@ requerido comprobar-indice forma parte del ruleset «WAIPL — Protección de
 main» por decisión de William del 29-12-2026 06:15 CET; SENTINEL lo
 configura con esa autorización.
 
+AVISO: Toda propuesta a main pasa obligatoriamente el control del índice de skills. Quien cambie skills/ debe regenerar INDEX.json y llms.txt en la misma propuesta con python3 skills/scripts/build_skills_index.py. La propuesta debe estar al día con main. Antes de retirar el workflow del índice hay que quitar el check obligatorio del ruleset, o todas las PR quedarán bloqueadas, siempre con el sí de William.
+
 Uso:
   python3 skills/scripts/build_skills_index.py           # genera/actualiza
-  python3 skills/scripts/build_skills_index.py --check   # falla si están desactualizados
+  python3 skills/scripts/build_skills_index.py --check   # falla si están desactualizados o si faltan los avisos
 """
 
 from __future__ import annotations
@@ -32,9 +34,34 @@ import sys
 from pathlib import Path
 
 SKILLS = Path(__file__).resolve().parents[1]
+ROOT = SKILLS.parent
 REPO = "wmejiasbcn-tech/Will-AI-Project-Lab"
 BRANCH = "main"
 BLOB = f"https://github.com/{REPO}/blob/{BRANCH}/skills"
+
+AVISO = (
+    "AVISO: Toda propuesta a main pasa obligatoriamente el control del índice de skills. "
+    "Quien cambie skills/ debe regenerar INDEX.json y llms.txt en la misma propuesta con "
+    "python3 skills/scripts/build_skills_index.py. La propuesta debe estar al día con main. "
+    "Antes de retirar el workflow del índice hay que quitar el check obligatorio del ruleset, "
+    "o todas las PR quedarán bloqueadas, siempre con el sí de William."
+)
+
+# Sitios donde el aviso tiene que seguir visible. Si uno desaparece, --check falla.
+AVISOS_OBLIGATORIOS = (
+    ROOT / "README.md",
+    ROOT / "AGENTS.md",
+    ROOT / "00_INDEX.md",
+    ROOT / "00_SISTEMA" / "GOBERNANZA" / "README.md",
+    ROOT / ".github" / "pull_request_template.md",
+    ROOT / ".github" / "workflows" / "skills-pilot-index.yml",
+    SKILLS / "README.md",
+    SKILLS / "PILOTO_14_DIAS_2026-12-24.md",
+    SKILLS / "ask" / "index.html",
+    SKILLS / "scripts" / "build_skills_index.py",
+    SKILLS / "INDEX.json",
+    SKILLS / "llms.txt",
+)
 
 PILOT = {
     "nombre": "Piloto de 14 días en skills/",
@@ -43,6 +70,7 @@ PILOT = {
     "fin": "2027-01-07",
     "alcance": "Exclusivamente Will-AI-Project-Lab/skills/",
     "coste": "0 €",
+    "aviso": AVISO,
     "capas": [
         "Capa 1 — Índices de la carpeta: INDEX.json y llms.txt regenerados en la misma propuesta; el check requerido comprobar-indice forma parte del ruleset por decisión de William del 29-12-2026 06:15 CET, lo configura SENTINEL con esa autorización y bloquea la fusión si faltan o no coinciden",
         "Capa 2 — «Pregúntale a tu carpeta»: página estática en modo oscuro #121212 (skills/ask/index.html)",
@@ -236,6 +264,7 @@ def render_llms(skills: list[dict]) -> str:
         f"> {PILOT['nombre']} ({PILOT['inicio']} → {PILOT['fin']}), coste {PILOT['coste']}, alcance: {PILOT['alcance']}.",
         "> Generado automáticamente por skills/scripts/build_skills_index.py. No editar a mano.",
         "> Catálogo estructurado: skills/INDEX.json · Índice general: skills/README.md",
+        "> " + AVISO,
         "",
         "Leyes canónicas aplicables: " + "; ".join(PILOT["leyes_aplicables"]) + ".",
         "",
@@ -256,6 +285,17 @@ def render_llms(skills: list[dict]) -> str:
             out.append(f"  - README: {s['url_readme_md']}")
     out.append("")
     return "\n".join(out)
+
+
+def avisos_ausentes() -> list[str]:
+    faltan: list[str] = []
+    for path in AVISOS_OBLIGATORIOS:
+        if not path.is_file():
+            faltan.append(str(path.relative_to(ROOT)) + " (no existe)")
+            continue
+        if AVISO not in path.read_text(encoding="utf-8"):
+            faltan.append(str(path.relative_to(ROOT)))
+    return faltan
 
 
 def main() -> int:
@@ -284,6 +324,20 @@ def main() -> int:
         )
         print("  python3 skills/scripts/build_skills_index.py", file=sys.stderr)
         return 1
+    if check:
+        faltan = avisos_ausentes()
+        if faltan:
+            print(
+                "Falta el AVISO obligatorio del índice de skills en: "
+                + ", ".join(faltan)
+                + ".",
+                file=sys.stderr,
+            )
+            print(
+                "Sin ese aviso visible, comprobar-indice rechaza la propuesta.",
+                file=sys.stderr,
+            )
+            return 1
     print(f"skills/: {len(skills)} skills indexadas."
           + (f" Actualizados: {', '.join(stale)}." if stale and not check else " Sin cambios."))
     return 0

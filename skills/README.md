@@ -1,5 +1,8 @@
 # Skills propias WAIPL
 
+> [!CAUTION]
+> AVISO: Toda propuesta a main pasa obligatoriamente el control del índice de skills. Quien cambie skills/ debe regenerar INDEX.json y llms.txt en la misma propuesta con python3 skills/scripts/build_skills_index.py. La propuesta debe estar al día con main. Antes de retirar el workflow del índice hay que quitar el check obligatorio del ruleset, o todas las PR quedarán bloqueadas, siempre con el sí de William.
+
 Carpeta pública de skills del ecosistema Will-AI Project Lab (WAIPL).
 
 ## Convención
@@ -10,7 +13,7 @@ Carpeta pública de skills del ecosistema Will-AI Project Lab (WAIPL).
 - El `name` coincide con el nombre de la carpeta: minúsculas y guiones.
 - El índice de abajo enlaza cada ficha que exista. `type`, `lifecycle` y `version` son opcionales: unas fichas los traen y otras no.
 - La comprobación de convención está en `.github/workflows/validar-skills.yml`. Corre al cambiar esta carpeta. No publica el sitio.
-- Cada propuesta que cambie esta carpeta incluye `INDEX.json` y `llms.txt` ya regenerados con `python3 skills/scripts/build_skills_index.py`. La comprobación obligatoria `comprobar-indice` está en `.github/workflows/skills-pilot-index.yml`: corre en todas las PR hacia `main` y bloquea la fusión si esos archivos no coinciden exactamente con el generador. El check requerido `comprobar-indice` forma parte del ruleset «WAIPL — Protección de main» por decisión de William del 29-12-2026 06:15 CET; SENTINEL lo configura con esa autorización.
+- El control obligatorio del índice es `comprobar-indice`, en `.github/workflows/skills-pilot-index.yml`. El check requerido forma parte del ruleset «WAIPL — Protección de main» por decisión de William del 29-12-2026 06:15 CET; SENTINEL lo configura con esa autorización.
 
 ## Índice
 
