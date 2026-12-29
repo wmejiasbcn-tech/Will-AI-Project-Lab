@@ -1,8 +1,5 @@
 # Skills propias WAIPL
 
-> [!CAUTION]
-> AVISO: Toda propuesta a main pasa obligatoriamente el control del índice de skills. Quien cambie skills/ debe regenerar INDEX.json y llms.txt en la misma propuesta con python3 skills/scripts/build_skills_index.py. La propuesta debe estar al día con main. Antes de retirar el workflow del índice hay que quitar el check obligatorio del ruleset, o todas las PR quedarán bloqueadas, siempre con el sí de William.
-
 Carpeta pública de skills del ecosistema Will-AI Project Lab (WAIPL).
 
 ## Convención
@@ -26,6 +23,9 @@ Por SÍ soberano de William Mejías Navarro, las tres normas siguientes son leye
 - **Agotamiento de vías v3.0.0:** tercera ley canónica; desarrolla §8.2 del Revisor y se aplica junto a él sin subordinación ni fusión de identidades. Ficha: [SKILL.md](agotamiento-vias-revision/SKILL.md).
 
 La regla general de precedencia entre copias de GitHub, Notion y Google Drive queda reservada a una decisión soberana separada. Las versiones anteriores se preservan como histórico y no se reescriben.
+
+> [!CAUTION]
+> AVISO: Toda propuesta a main pasa obligatoriamente el control del índice de skills. Quien cambie skills/ debe regenerar INDEX.json y llms.txt en la misma propuesta con python3 skills/scripts/build_skills_index.py. La propuesta debe estar al día con main. Solo con el sí de William se puede retirar el workflow del índice, y antes de retirarlo hay que quitar el check obligatorio del ruleset; si no, todas las PR quedarán bloqueadas.
 
 ## Piloto de 14 días (24-12-2026 → 07-01-2027)
 

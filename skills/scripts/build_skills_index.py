@@ -19,7 +19,7 @@ requerido comprobar-indice forma parte del ruleset «WAIPL — Protección de
 main» por decisión de William del 29-12-2026 06:15 CET; SENTINEL lo
 configura con esa autorización.
 
-AVISO: Toda propuesta a main pasa obligatoriamente el control del índice de skills. Quien cambie skills/ debe regenerar INDEX.json y llms.txt en la misma propuesta con python3 skills/scripts/build_skills_index.py. La propuesta debe estar al día con main. Antes de retirar el workflow del índice hay que quitar el check obligatorio del ruleset, o todas las PR quedarán bloqueadas, siempre con el sí de William.
+AVISO: Toda propuesta a main pasa obligatoriamente el control del índice de skills. Quien cambie skills/ debe regenerar INDEX.json y llms.txt en la misma propuesta con python3 skills/scripts/build_skills_index.py. La propuesta debe estar al día con main. Solo con el sí de William se puede retirar el workflow del índice, y antes de retirarlo hay que quitar el check obligatorio del ruleset; si no, todas las PR quedarán bloqueadas.
 
 Uso:
   python3 skills/scripts/build_skills_index.py           # genera/actualiza
@@ -43,21 +43,27 @@ AVISO = (
     "AVISO: Toda propuesta a main pasa obligatoriamente el control del índice de skills. "
     "Quien cambie skills/ debe regenerar INDEX.json y llms.txt en la misma propuesta con "
     "python3 skills/scripts/build_skills_index.py. La propuesta debe estar al día con main. "
-    "Antes de retirar el workflow del índice hay que quitar el check obligatorio del ruleset, "
-    "o todas las PR quedarán bloqueadas, siempre con el sí de William."
+    "Solo con el sí de William se puede retirar el workflow del índice, y antes de retirarlo "
+    "hay que quitar el check obligatorio del ruleset; si no, todas las PR quedarán bloqueadas."
 )
+BLOQUE_MARKDOWN = f"> [!CAUTION]\n> {AVISO}"
+CABECERA_LINEAS = 50
 
-# Sitios donde el aviso tiene que seguir visible. Si uno desaparece, --check falla.
-AVISOS_OBLIGATORIOS = (
+# Sitios donde el aviso tiene que seguir visible. Si uno desaparece o se esconde, --check falla.
+AVISOS_MARKDOWN = (
     ROOT / "README.md",
     ROOT / "AGENTS.md",
     ROOT / "00_INDEX.md",
     ROOT / "00_SISTEMA" / "GOBERNANZA" / "README.md",
     ROOT / ".github" / "pull_request_template.md",
-    ROOT / ".github" / "workflows" / "skills-pilot-index.yml",
+    ROOT / "graph" / "AGENTS.md",
     SKILLS / "README.md",
     SKILLS / "PILOTO_14_DIAS_2026-12-24.md",
-    SKILLS / "ask" / "index.html",
+)
+AVISOS_HTML = (SKILLS / "ask" / "index.html",)
+AVISOS_CABECERA = (
+    ROOT / ".github" / "workflows" / "skills-pilot-index.yml",
+    ROOT / ".github" / "workflows" / "validar-skills.yml",
     SKILLS / "scripts" / "build_skills_index.py",
     SKILLS / "INDEX.json",
     SKILLS / "llms.txt",
@@ -287,14 +293,48 @@ def render_llms(skills: list[dict]) -> str:
     return "\n".join(out)
 
 
+def sin_comentarios_html(text: str) -> str:
+    return re.sub(r"<!--.*?-->", "", text, flags=re.S)
+
+
+def cabecera(text: str) -> str:
+    return "\n".join(text.splitlines()[:CABECERA_LINEAS])
+
+
+def markdown_visible(text: str) -> bool:
+    return BLOQUE_MARKDOWN in cabecera(sin_comentarios_html(text))
+
+
+def html_visible(text: str) -> bool:
+    visible = sin_comentarios_html(text)
+    match = re.search(
+        r'<div\s+class="peligro"(?![^>]*\bhidden\b)[^>]*>\s*'
+        + re.escape(AVISO)
+        + r"\s*</div>",
+        visible,
+    )
+    return match is not None and match.group(0) in cabecera(visible)
+
+
+def cabecera_visible(text: str) -> bool:
+    return AVISO in cabecera(sin_comentarios_html(text))
+
+
 def avisos_ausentes() -> list[str]:
     faltan: list[str] = []
-    for path in AVISOS_OBLIGATORIOS:
-        if not path.is_file():
-            faltan.append(str(path.relative_to(ROOT)) + " (no existe)")
-            continue
-        if AVISO not in path.read_text(encoding="utf-8"):
-            faltan.append(str(path.relative_to(ROOT)))
+    comprobaciones = (
+        (AVISOS_MARKDOWN, markdown_visible),
+        (AVISOS_HTML, html_visible),
+        (AVISOS_CABECERA, cabecera_visible),
+    )
+    for paths, visible in comprobaciones:
+        for path in paths:
+            rel = str(path.relative_to(ROOT))
+            if not path.is_file():
+                faltan.append(rel + " (no existe)")
+                continue
+            if not visible(path.read_text(encoding="utf-8")):
+                faltan.append(rel)
     return faltan
 
 
@@ -313,6 +353,7 @@ def main() -> int:
             if not check:
                 path.write_text(content, encoding="utf-8", newline="\n")
     if check and stale:
+        print(f"::error::{AVISO}")
         print(
             "INDEX.json o llms.txt no coinciden exactamente con lo que produce "
             "el generador sobre este árbol: " + ", ".join(stale) + ".",
@@ -327,6 +368,7 @@ def main() -> int:
     if check:
         faltan = avisos_ausentes()
         if faltan:
+            print(f"::error::{AVISO}")
             print(
                 "Falta el AVISO obligatorio del índice de skills en: "
                 + ", ".join(faltan)

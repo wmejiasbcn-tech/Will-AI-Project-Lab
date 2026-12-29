@@ -1,8 +1,5 @@
 # 00_SISTEMA/GOBERNANZA
 
-> [!CAUTION]
-> AVISO: Toda propuesta a main pasa obligatoriamente el control del índice de skills. Quien cambie skills/ debe regenerar INDEX.json y llms.txt en la misma propuesta con python3 skills/scripts/build_skills_index.py. La propuesta debe estar al día con main. Antes de retirar el workflow del índice hay que quitar el check obligatorio del ruleset, o todas las PR quedarán bloqueadas, siempre con el sí de William.
-
 Normas de gobernanza del ecosistema Will-AI Project Lab (WAIPL).
 
 ## Las tres leyes canónicas transversales
@@ -18,6 +15,9 @@ Por orden soberana de William Mejías Navarro, de 24 de diciembre de 2026, queda
 El Revisor incorpora §7.4 bis, §13.1 bis, §13.1 ter y el Anexo A vinculante. FIEL lo integra por referencia normativa directa, sin absorber su identidad ni jurisdicción. Agotamiento de vías desarrolla §8.2 del Revisor y es una ley distinta que se aplica siempre junto a él.
 
 La regla general de precedencia entre copias documentales de GitHub, Notion y Google Drive queda reservada a una decisión soberana separada; no bloquea la entrada en vigor ni la aplicación de estas leyes.
+
+> [!CAUTION]
+> AVISO: Toda propuesta a main pasa obligatoriamente el control del índice de skills. Quien cambie skills/ debe regenerar INDEX.json y llms.txt en la misma propuesta con python3 skills/scripts/build_skills_index.py. La propuesta debe estar al día con main. Solo con el sí de William se puede retirar el workflow del índice, y antes de retirarlo hay que quitar el check obligatorio del ruleset; si no, todas las PR quedarán bloqueadas.
 
 ## Otras normas
 
