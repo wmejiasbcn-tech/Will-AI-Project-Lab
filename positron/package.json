@@ -35,6 +35,6 @@
     "typescript": "^7.0.2"
   },
   "overrides": {
-    "mysql2": "3.24.4"
+    "mysql2": "3.25.0"
   }
 }
